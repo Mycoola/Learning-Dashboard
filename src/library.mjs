@@ -2,10 +2,11 @@
 // Book files live in learning/library/books/ (gitignored, private). Progress writes are atomic (tmp + rename), keep one .bak, and are revision-checked so a stale tab cannot clobber newer data.
 import { readFileSync, writeFileSync, renameSync, copyFileSync, existsSync, mkdirSync, realpathSync, statSync } from 'node:fs';
 import { join, dirname, sep } from 'node:path';
+import { canonUrl, needsLicenseReview } from './catalog-import.mjs';
 
 export const STATUSES = ['not_started', 'reading', 'completed', 'on_hold'];
 const NOTE_MAX = 20000, MARKS_MAX = 200;
-const int = (v) => (Number.isFinite(Number(v)) && Number(v) >= 0 ? Math.floor(Number(v)) : null);
+const int = (v) => (v != null && v !== '' && Number.isFinite(Number(v)) && Number(v) >= 0 ? Math.floor(Number(v)) : null); // blank/null = unknown, not 0
 const text = (v, n) => (typeof v === 'string' ? v.slice(0, n) : '');
 
 // Validate one book's progress record; returns a clean copy or throws.
@@ -22,14 +23,29 @@ export const percent = (r) => (r.status === 'completed' ? 100 : r.totalPages ? M
 
 export function createLibrary({ dir }) {
   const catalogPath = join(dir, 'library', 'catalog.json'), booksDir = join(dir, 'library', 'books'), progressPath = join(dir, 'progress', 'library.json');
-  const catalog = () => JSON.parse(readFileSync(catalogPath, 'utf8')).books;
+  const cached = (path, parse, fallback) => { // re-parse only when the file changed (the catalog holds thousands of entries)
+    let st; try { st = statSync(path); } catch { return fallback; }
+    const c = cache.get(path); if (c && c.m === st.mtimeMs && c.s === st.size) return c.v;
+    const v = parse(readFileSync(path, 'utf8')); cache.set(path, { m: st.mtimeMs, s: st.size, v }); return v;
+  };
+  const cache = new Map(), linkPath = join(dir, 'library', 'link-status.json');
+  const catalog = () => cached(catalogPath, (t) => JSON.parse(t).books, []);
+  const links = () => cached(linkPath, (t) => JSON.parse(t).results || {}, {});
   const load = () => { if (!existsSync(progressPath)) return { rev: 0, books: {} }; const d = JSON.parse(readFileSync(progressPath, 'utf8')); return { rev: d.rev || 0, books: d.books || {} }; }; // corrupt file throws: never silently start empty and overwrite
   const save = (d) => { mkdirSync(dirname(progressPath), { recursive: true }); if (existsSync(progressPath)) copyFileSync(progressPath, `${progressPath}.bak`); const tmp = `${progressPath}.${process.pid}.tmp`; writeFileSync(tmp, JSON.stringify({ app: 'learning-library', rev: d.rev, books: d.books }, null, 1) + '\n'); renameSync(tmp, progressPath); };
   const localFile = (b) => { // first format file present in the private books dir, confined to it
     for (const f of b.files) { try { const p = realpathSync(join(booksDir, f)); if (p.startsWith(realpathSync(booksDir) + sep) && statSync(p).isFile()) return p; } catch { /* not present */ } }
     return null;
   };
-  const view = () => { const p = load(); return { rev: p.rev, books: catalog().map((b) => ({ ...b, available: !!localFile(b), progress: p.books[b.id] ? { ...p.books[b.id], percent: percent(p.books[b.id]) } : null })) }; };
+  // availability: local (private file present) | external (link) | unavailable (link checked dead, no local copy) | catalog-only (metadata, no link or file)
+  const view = () => {
+    const p = load(), ls = links();
+    return { rev: p.rev, books: catalog().map((b) => {
+      const available = !!localFile(b), link = b.url ? (ls[canonUrl(b.url)] || null) : null, alsoFrom = (b.alsoFrom || []).map(({ key, ...r }) => r);
+      const availability = available ? 'local' : link && link.s === 'dead' ? 'unavailable' : b.url ? 'external' : 'catalog-only';
+      return { ...b, alsoFrom, available, availability, licenseReview: needsLicenseReview(b), linkStatus: link ? link.s : null, sources: [b.source.name, ...alsoFrom.map((x) => x.name)].filter((n, i, a) => a.indexOf(n) === i), progress: p.books[b.id] ? { ...p.books[b.id], percent: percent(p.books[b.id]) } : null };
+    }) };
+  };
   const put = (id, rec, rev) => { // rev = revision the client last saw; mismatch means another tab/browser wrote since
     if (!catalog().some((b) => b.id === id)) throw Object.assign(new Error('unknown book'), { code: 404 });
     const d = load(); if (rev !== d.rev) throw Object.assign(new Error('progress changed elsewhere; reload'), { code: 409 });
@@ -38,9 +54,9 @@ export function createLibrary({ dir }) {
   const exportAll = () => ({ app: 'learning-library', exportedAt: new Date().toISOString(), books: load().books });
   const importMerge = (data) => { // merge-only: adds books/bookmarks the file lacks, never overwrites or deletes existing records
     if (!data || data.app !== 'learning-library' || typeof data.books !== 'object') throw new Error('not a learning-library export');
-    const d = load(); let added = 0, merged = 0, skipped = 0;
+    const d = load(), known = new Set(catalog().map((b) => b.id)); let added = 0, merged = 0, skipped = 0;
     for (const [id, r] of Object.entries(data.books)) {
-      if (!catalog().some((b) => b.id === id)) { skipped++; continue; }
+      if (!known.has(id)) { skipped++; continue; }
       let c; try { c = cleanRecord(r, r); c.lastOpenedAt = r.lastOpenedAt || c.lastOpenedAt; c.completedAt = r.completedAt || c.completedAt; } catch { skipped++; continue; }
       const cur = d.books[id];
       if (!cur) { d.books[id] = c; added++; continue; }

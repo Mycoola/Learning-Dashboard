@@ -3,7 +3,7 @@
 Nav: **Learning Library** (`#library`, `#library/<bookId>`). Code: `src/library.mjs`, `public/library.js`. Tests: `tests/library.test.mjs`.
 
 ## Layout
-- `learning/library/catalog.json`: committed catalog (54 books imported from `iamindian/References_Books` @ `71177c0`): title, author, category, topics, formats, files, source, license. `totalPagesHint` is null until known; total pages are entered in the UI.
+- `learning/library/catalog.json`: committed catalog, one canonical record per resource (books, courses, tutorials, roadmaps, references): title, author, category, type, topics, formats, `files` (private local copies), `url` (external link), `source` (first source) + `alsoFrom` (other sources), `altUrls`, `versionOf` (other edition), license. `totalPagesHint` is null until known; total pages are entered in the UI.
 - `learning/library/books/`: private local files, gitignored. Any file named as in `files[]` makes the book "available" and openable (resume jumps to `#page=N` in the browser PDF viewer).
 - `learning/progress/library.json` (+ `.bak`): reading status, current/total pages, percent, last opened, completion date, notes, bookmarks. Commit it yourself when you want a checkpoint.
 - Env: `LEARNING_LIBRARY_DIR` overrides `learning/`.
@@ -21,3 +21,15 @@ Writes are atomic (temp file + rename), keep one `.bak`, and need the revision t
 
 ## Adding a book
 Add an entry to `catalog.json` (unique `id`, `files`), run `npm test`, then optionally drop the file into `books/`.
+
+## Import pipeline (GitHub sources)
+- Registry: `learning/library/sources.json` (16 repos + 5 GitHub topic pages, which are discovery-only and never imported). Categories: `categories.json` (canonical names + aliases + keywords).
+- Run: `node scripts/import-github.mjs` previews every source (no writes); `--apply` writes. `--source <id>` or `--repo <github-url>` for one (an unregistered repo is added to `sources.json` on `--apply`; default parse is README links + pdf/epub files).
+- Fetch is resumable: repo tree and files are cached per commit in `learning/library/.import-cache/` (gitignored) and pinned to a commit; only the tree (1 API call) and README files are fetched, never the books. Rate limits are reported per source (`interrupted`) without aborting the others. Uses `GITHUB_TOKEN`/`gh auth token` if present.
+- Outputs: `catalog.json`, `snapshots/<owner>__<repo>.json` (parsed metadata per source, survives repo deletion), `review-queue.json`, `import-report.json` (per-source counts/status).
+- Dedup (`src/catalog-import.mjs`): canonical URL (scheme/www/slash/tracking/archive.org wrapper/GitHub ref), source path, ISBN, normalized title (no edition/format noise) + author surnames + edition. Same work, compatible author/edition = duplicate (adds attribution only). Different edition = new record with `versionOf`. Same title with a different/unknown author, one-sided edition info, or >=80% token overlap = **review queue** (not merged). Set `decision` to `merge` or `separate` on a queue item and re-run to resolve it. Merging repeats until stable, so results do not depend on source order; a second run changes nothing.
+- Existing ids, titles, files and progress are never touched; duplicates only add `alsoFrom`, `altUrls`, `formats`, `alsoIn`.
+- Link check: `node scripts/check-links.mjs` (resumable, `learning/library/link-status.json`). `dead` links show as "Unavailable"; `blocked`/`error` (bot-blocking, timeouts) stay "External link".
+
+## Availability and licensing states
+Local (private file present) · External link · Unavailable (link dead) · Catalog entry only. "License review" = link-only or unverified-copyright entries. Nothing is `redistributable`; no book files or third-party share links (e.g. Baidu pan) are stored. `forthespada/CS-Books` is imported by title only for that reason.
