@@ -24,6 +24,7 @@ export function buildQaTrack(srcPath, outDir) {
   const [pdataRaw] = between(html, '<script id="pdata" type="application/json">', '</script>');
   const PD = JSON.parse(pdataRaw);
   const [meta] = between(html, '<div class="pmeta" id="pmeta">', '</div>');
+  const [pprog] = between(html, '<main id="pmain">', '<section class="ps"');
   const [portalJs] = between(html, '<script>(function () {', '})();\n</script>');
   const libStart = html.indexOf('<div id="lib" hidden>'), libJsAt = html.indexOf('<script>\nconst tabs=');
   const [libJs] = between(html, '<script>\nconst tabs=', '</script></body>', libJsAt - 1);
@@ -60,8 +61,7 @@ html body.lib{max-width:1000px!important;padding:12px!important;background:var(-
 html[data-theme=dark] body.lib{color:var(--p-fg)!important}
 #portal{display:block!important;margin:0!important;padding:12px}
 .ps{margin:0}
-.pnext label,#exp,#rst,#lnk{display:none!important}
-.pnext{justify-content:flex-end}
+#exp,#rst,#lnk{display:none!important} /* library export/reset/file-link need a top-level page; the track page offers Export/Reset */
 .pmeta{margin:0 0 12px}
 `);
   writeFileSync(join(outDir, 'lessons', 'qa-shim.js'), readFileSync(join(HERE, 'qa-shim.js'), 'utf8'));
@@ -72,13 +72,15 @@ html[data-theme=dark] body.lib{color:var(--p-fg)!important}
   ids.forEach((id, i) => {
     const file = `${String(i + 1).padStart(2, '0')}-${id}.html`, sec = sections[id];
     const note = id === 'start' ? `<div class="pmeta">${meta.replace(/\.\.\/\.\.\/qa-dashboard\//g, CODE_BASE)}</div>` : '';
-    writeFileSync(join(outDir, 'lessons', file), page(sec.title, 'portal-on', `${note}<div id="portal"><main id="pmain">${sec.html.replace('class="ps"', 'class="ps on"')}</main></div>`, id, 'qa-portal.js'));
+    writeFileSync(join(outDir, 'lessons', file), page(sec.title, 'portal-on', `${note}<div id="portal"><main id="pmain">${pprog}${sec.html.replace('class="ps"', 'class="ps on"')}</main></div>`, id, 'qa-portal.js'));
     files.push(file);
   });
   const libFile = `${String(ids.length + 1).padStart(2, '0')}-resources.html`;
   writeFileSync(join(outDir, 'lessons', libFile), page('Resource library: articles, videos, courses', 'lib', libHtml, 'resources', 'qa-library.js'));
   files.push(libFile);
 
+  const lessonOf = (id) => files[ids.indexOf(id)];
+  writeFileSync(join(outDir, 'GROUPS.json'), JSON.stringify([...PD.groups.map(([n, g]) => [n, g.map(lessonOf)]), ['Resource library', [libFile]]]));
   const hrefFix = (h) => h.replace(/href="(?:\.\.\/)+qa-dashboard\/([^"]*)"/g, `href="${CODE_BASE}$1"`); // static code links -> /code viewer
   for (const f of files) { const p = join(outDir, 'lessons', f); writeFileSync(p, hrefFix(readFileSync(p, 'utf8'))); }
 

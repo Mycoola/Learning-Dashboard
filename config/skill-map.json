@@ -1,0 +1,28 @@
+{
+  "javascript": {
+    "note": "Node/JavaScript code in the QA Dashboard: languages, reading and debugging the code.",
+    "lessons": [
+      {
+        "track": "qa-dashboard",
+        "lesson": "04-langs.html"
+      },
+      {
+        "track": "qa-dashboard",
+        "lesson": "10-read.html"
+      },
+      {
+        "track": "qa-dashboard",
+        "lesson": "11-debug.html"
+      }
+    ]
+  },
+  "rest-apis": {
+    "note": "HTTP routes and endpoints of the dashboard server.",
+    "lessons": [
+      {
+        "track": "qa-dashboard",
+        "lesson": "06-routing.html"
+      }
+    ]
+  }
+}
