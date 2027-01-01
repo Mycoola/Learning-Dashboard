@@ -1,2 +1,6 @@
 node_modules/
 *.log
+# Private book files are never committed (see learning/library/README.md)
+learning/library/books/*
+!learning/library/books/.gitkeep
+*.tmp
