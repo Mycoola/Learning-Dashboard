@@ -1,1 +1,65 @@
-{}
+{
+  "javascript": {
+    "note": "Node/JavaScript code in the QA Dashboard: languages, reading and debugging the code.",
+    "lessons": [
+      {
+        "track": "qa-dashboard",
+        "lesson": "04-langs.html"
+      },
+      {
+        "track": "qa-dashboard",
+        "lesson": "10-read.html"
+      },
+      {
+        "track": "qa-dashboard",
+        "lesson": "11-debug.html"
+      }
+    ]
+  },
+  "rest-apis": {
+    "note": "HTTP routes and endpoints of the dashboard server.",
+    "lessons": [
+      {
+        "track": "qa-dashboard",
+        "lesson": "06-routing.html"
+      }
+    ]
+  },
+  "apex-testing": {
+    "note": "Loosest match: teaches test-case creation and selection for the QA Dashboard (Node), not Apex itself. Remove if you prefer Apex-specific coverage only.",
+    "lessons": [
+      {
+        "track": "qa-dashboard",
+        "lesson": "12-tc-sources.html"
+      },
+      {
+        "track": "qa-dashboard",
+        "lesson": "13-tc-ai.html"
+      },
+      {
+        "track": "qa-dashboard",
+        "lesson": "14-tc-example.html"
+      },
+      {
+        "track": "qa-dashboard",
+        "lesson": "15-tc-walk.html"
+      },
+      {
+        "track": "qa-dashboard",
+        "lesson": "16-tc-first.html"
+      },
+      {
+        "track": "qa-dashboard",
+        "lesson": "17-tc-select.html"
+      },
+      {
+        "track": "qa-dashboard",
+        "lesson": "18-tc-future.html"
+      },
+      {
+        "track": "qa-dashboard",
+        "lesson": "19-tc-check.html"
+      }
+    ]
+  }
+}

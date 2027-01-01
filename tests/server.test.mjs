@@ -43,5 +43,7 @@ test('QA track builds from the portal source: 21 lessons + library, code links p
   assert.equal(buildQaTrack(QA_SRC, out).lessons, 22);
   const [t] = loadTracks(join(out, '..')); assert.equal(t.title, 'QA Dashboard'); assert.equal(t.lessons.length, 22);
   assert.ok(readdirSync(join(out, 'lessons')).includes('qa-portal.js'));
+  assert.deepEqual(t.groups.map((g) => g[0]), ['Start', 'Understand', 'Run and find', 'Practice', 'Create QA tests', 'Review', 'Resource library']);
+  assert.equal(t.groups.flatMap((g) => g[1]).length, 22); assert.equal(t.embed, true);
   assert.ok(!/href="(\.\.\/)+qa-dashboard\//.test(t.lessons.map((l) => l.file).join()));
 });

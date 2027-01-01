@@ -30,7 +30,7 @@ export function loadTracks(base) {
 }
 
 // Read-only code viewer for lesson code references: /code/<root>/<path>#L<line>. Roots come from env (QA_DASHBOARD_DIR), never from the URL.
-const BLOCKED = /(^|\/)(\.git|node_modules|\.env[^/]*|[^/]*\.(pem|key|p12)|[^/]*(secret|credential)[^/]*)(\/|$)/i;
+const BLOCKED = /(^|\/)(\.git|node_modules|\.env(?!\.(?:example|sample)(?:\/|$))[^/]*|[^/]*\.(pem|key|p12)|[^/]*(secret|credential)[^/]*)(\/|$)/i;
 const codePage = (name, text) => `<!doctype html><meta charset="utf-8"><title>${name}</title><style>body{margin:0;font:13px/1.5 ui-monospace,Menlo,monospace;background:#fcfcfb;color:#0b0b0b}@media(prefers-color-scheme:dark){body{background:#1a1a19;color:#fff}}h1{font:600 14px system-ui;margin:0;padding:10px 16px;border-bottom:1px solid #8884;position:sticky;top:0;background:inherit}pre{margin:0;padding:8px 0}pre span{display:block;padding:0 16px 0 64px;position:relative;white-space:pre-wrap}pre span::before{content:attr(data-n);position:absolute;left:0;width:48px;text-align:right;opacity:.5}pre span:target{background:#3987e54d}</style><h1>${name}</h1><pre>${text.split('\n').map((l, i) => `<span id="L${i + 1}" data-n="${i + 1}">${l.replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c])) || ' '}</span>`).join('')}</pre>`;
 
 export function createApp(base, { codeRoots = {}, career = null, trustedOrigins = [] } = {}) {
@@ -50,7 +50,7 @@ export function createApp(base, { codeRoots = {}, career = null, trustedOrigins 
     if (c) {
       let rel, root = codeRoots[c[1]], p;
       try { rel = decodeURIComponent(c[2]); root = root && realpathSync(root); p = root && realpathSync(join(root, rel)); } catch { /* missing root or file */ }
-      if (!p || rel.includes('\0') || !p.startsWith(root + sep) || BLOCKED.test(rel) || BLOCKED.test(p.slice(root.length)) || !statSync(p).isFile() || statSync(p).size > 2e6) return send(404, '{"error":"not found"}');
+      if (!p || rel.includes('\0') || !p.startsWith(root + sep) || BLOCKED.test(rel) || BLOCKED.test(p.slice(root.length)) || !statSync(p).isFile() || statSync(p).size > 5e6) return send(404, '{"error":"not found"}');
       return send(200, codePage(rel.replace(/[<&]/g, ''), readFileSync(p, 'utf8')), 'text/html; charset=utf-8', { 'content-security-policy': "default-src 'none'; style-src 'unsafe-inline'" });
     }
     const f = url.pathname.match(/^\/api\/file\/([\w.-]+)\/(lessons|learning-records)\/([\w.-]+)$/);
