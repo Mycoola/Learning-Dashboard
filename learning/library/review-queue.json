@@ -59,7 +59,7 @@
   },
   {
    "key": "algs4.cs.princeton.edu/home",
-   "status": "pending",
+   "status": "resolved",
    "title": "Algorithms, 4th Edition",
    "author": "Robert Sedgewick, Kevin Wayne",
    "url": "https://algs4.cs.princeton.edu/home/",
@@ -83,7 +83,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "goalkicker.com/AlgorithmsBook",
@@ -146,7 +148,7 @@
   },
   {
    "key": "dotnetslackers.com/Community/files/folders/data-structures-and-algorithms/entry30283.aspx",
-   "status": "pending",
+   "status": "resolved",
    "title": "Data Structures and Algorithms: Annotated Reference with Examples",
    "author": "G. Barnett, L. Del Tongo",
    "url": "https://web.archive.org/web/20170715160229/http://dotnetslackers.com/Community/files/folders/data-structures-and-algorithms/entry30283.aspx",
@@ -170,7 +172,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "www8.cs.umu.se/kurser/TDBAfl/VT06/algorithms/BOOK/BOOK/BOOK.HTM",
@@ -229,7 +233,7 @@
   },
   {
    "key": "courses.csail.mit.edu/6.034f/ai3/rest.pdf",
-   "status": "pending",
+   "status": "resolved",
    "title": "Artificial Intelligence, 3rd Edition (1993)",
    "author": "Patrick Henry Winston",
    "url": "https://courses.csail.mit.edu/6.034f/ai3/rest.pdf",
@@ -253,11 +257,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "artint.info/aifca1e.html",
-   "status": "pending",
+   "status": "resolved",
    "title": "Artificial Intelligence: Foundations of Computational Agents (2010), 1st Edition",
    "author": "David L. Poole, Alan K. Mackworth @ Cambridge University Press",
    "url": "https://artint.info/aifca1e.html",
@@ -281,11 +287,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "szeliski.org/Book",
-   "status": "pending",
+   "status": "resolved",
    "title": "Computer Vision: Algorithms and Applications",
    "author": "Richard Szeliski",
    "url": "https://szeliski.org/Book/",
@@ -309,11 +317,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "vision.stanford.edu/teaching/cs131_fall1718/files/cs131-class-notes.pdf",
-   "status": "pending",
+   "status": "resolved",
    "title": "Computer Vision: Foundations and Applications",
    "author": "Ranjay Krishna",
    "url": "http://vision.stanford.edu/teaching/cs131_fall1718/files/cs131-class-notes.pdf",
@@ -337,11 +347,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "computervisionmodels.com",
-   "status": "pending",
+   "status": "resolved",
    "title": "Computer Vision: Models, Learning, and Inference",
    "author": "Simon J.D. Prince",
    "url": "http://www.computervisionmodels.com",
@@ -365,7 +377,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "tutorialspoint.com/docker",
@@ -426,7 +440,7 @@
   },
   {
    "key": "mml-book.github.io",
-   "status": "pending",
+   "status": "resolved",
    "title": "Mathematics for Machine Learning",
    "author": "Marc Peter Deisenroth, A Aldo Faisal, Cheng Soon Ong",
    "url": "https://mml-book.github.io",
@@ -450,7 +464,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "djm.cc/library/Differential_Equations_Phillips_edited.pdf",
@@ -484,7 +500,7 @@
   },
   {
    "key": "cseweb.ucsd.edu/~gill/BWLectSite",
-   "status": "pending",
+   "status": "resolved",
    "title": "Discrete Mathematics: First and Second Course",
    "author": "Edward A. Bender, S. Gill Williamson",
    "url": "https://cseweb.ucsd.edu/~gill/BWLectSite/",
@@ -508,7 +524,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "math.gordon.edu/ntic",
@@ -542,7 +560,7 @@
   },
   {
    "key": "joshua.smcvt.edu/linearalgebra",
-   "status": "pending",
+   "status": "resolved",
    "title": "Linear Algebra",
    "author": "Jim Hefferon",
    "url": "http://joshua.smcvt.edu/linearalgebra/",
@@ -566,7 +584,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "oreilly.com/radar/2016-software-development-salary-survey-report",
@@ -598,7 +618,7 @@
   },
   {
    "key": "pages.cs.wisc.edu/~remzi/OSTEP",
-   "status": "pending",
+   "status": "resolved",
    "title": "Operating Systems: Three Easy Pieces",
    "author": "Remzi H. Arpaci",
    "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
@@ -622,7 +642,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "pages.tacc.utexas.edu/~eijkhout/istc/istc.html",
@@ -653,7 +675,7 @@
   },
   {
    "key": "cse.iitd.ernet.in/~suban/CSL102",
-   "status": "pending",
+   "status": "resolved",
    "title": "Introduction to Computer Science",
    "author": "Subhashis Banerjee, IIT Delhi",
    "url": "https://www.cse.iitd.ernet.in/~suban/CSL102/",
@@ -677,11 +699,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "promptingguide.ai",
-   "status": "pending",
+   "status": "resolved",
    "title": "Prompt Engineering Guide",
    "author": "DAIR.AI",
    "url": "https://www.promptingguide.ai",
@@ -705,11 +729,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "people.cs.uchicago.edu/~blume/classes/aut2008/proglang/text/offline.pdf",
-   "status": "pending",
+   "status": "resolved",
    "title": "Programming Languages: Theory and Practice",
    "author": "Robert Harper",
    "url": "http://people.cs.uchicago.edu/~blume/classes/aut2008/proglang/text/offline.pdf",
@@ -733,11 +759,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "cse.unl.edu/~cbourke/gitTutorial.pdf",
-   "status": "pending",
+   "status": "resolved",
    "title": "Introduction to Git and Github - Tutorial",
    "author": "Chris Bourke",
    "url": "https://cse.unl.edu/~cbourke/gitTutorial.pdf",
@@ -761,11 +789,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "github.com/bobbyiliev/introduction-to-git-and-github-ebook",
-   "status": "pending",
+   "status": "resolved",
    "title": "Introduction to Git and GitHub eBook",
    "author": "Bobby Iliev",
    "url": "https://github.com/bobbyiliev/introduction-to-git-and-github-ebook",
@@ -789,11 +819,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "book.mercurial-scm.org",
-   "status": "pending",
+   "status": "resolved",
    "title": "Mercurial: The Definitive Guide 2nd edition",
    "author": "Bryan O'Sullivan",
    "url": "https://book.mercurial-scm.org",
@@ -817,7 +849,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "aka.ms/webappebook",
@@ -849,7 +883,7 @@
   },
   {
    "key": "programming-books.io/essential/c",
-   "status": "pending",
+   "status": "resolved",
    "title": "Essential C",
    "author": "Krzysztof Kowalczyk, StackOverflow Contributors",
    "url": "https://www.programming-books.io/essential/c/",
@@ -873,11 +907,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "freetechbooks.com/programming-in-c-t1337.html",
-   "status": "pending",
+   "status": "resolved",
    "title": "Programming in C",
    "author": "Kishori Mundargi",
    "url": "https://www.freetechbooks.com/programming-in-c-t1337.html",
@@ -901,7 +937,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "goalkicker.com/CSharpBook",
@@ -934,7 +972,7 @@
   },
   {
    "key": "en.wikibooks.org/wiki/C++_Programming/Code/Design_Patterns",
-   "status": "pending",
+   "status": "resolved",
    "title": "C++ Programming: Code patterns design",
    "author": "WikiBooks",
    "url": "https://en.wikibooks.org/wiki/C%2B%2B_Programming/Code/Design_Patterns",
@@ -958,7 +996,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "samypesse.gitbook.io/how-to-create-an-operating-system",
@@ -1045,7 +1085,7 @@
   },
   {
    "key": "web.stanford.edu/class/me200c/tutorial_90",
-   "status": "pending",
+   "status": "resolved",
    "title": "Fortran 90 Tutorial",
    "author": "Sarah T. Whitlock, Paul H. Hargrove, Stanford University",
    "url": "https://web.stanford.edu/class/me200c/tutorial_90/",
@@ -1069,7 +1109,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "tour.golang.org",
@@ -1130,7 +1172,7 @@
   },
   {
    "key": "math.hws.edu/eck/cs124/javanotes5",
-   "status": "pending",
+   "status": "resolved",
    "title": "Introduction to Programming Using Java (5th Edition - final version, 2010 Jun)",
    "author": "David J. Eck",
    "url": "https://math.hws.edu/eck/cs124/javanotes5",
@@ -1154,7 +1196,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "greenteapress.com/wp/think-java-2e",
@@ -1354,7 +1398,7 @@
   },
   {
    "key": "inf.ethz.ch/personal/wirth/AD.pdf",
-   "status": "pending",
+   "status": "resolved",
    "title": "Algorithms and Data-Structures",
    "author": "Niklaus Wirth",
    "url": "https://inf.ethz.ch/personal/wirth/AD.pdf",
@@ -1378,7 +1422,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "goalkicker.com/PostgreSQLBook",
@@ -1438,7 +1484,7 @@
   },
   {
    "key": "greenteapress.com/wp/learning-with-python",
-   "status": "pending",
+   "status": "resolved",
    "title": "How to Think Like a Computer Scientist: Learning with Python 1st Edition",
    "author": "Allen B. Downey, Jeff Elkner, Chris Meyers",
    "url": "https://greenteapress.com/wp/learning-with-python/",
@@ -1462,7 +1508,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "openstax.org/details/books/introduction-python-programming",
@@ -2129,7 +2177,7 @@
   },
   {
    "key": "src:haidar47x/curated-fullstack-books::inside the python virtual machine",
-   "status": "pending",
+   "status": "resolved",
    "title": "Inside the Python Virtual Machine",
    "author": "Obi Ike Nwosu",
    "url": null,
@@ -2153,7 +2201,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "src:haidar47x/curated-fullstack-books::python cookbook",
@@ -2240,7 +2290,7 @@
   },
   {
    "key": "src:haidar47x/curated-fullstack-books::kafka the definitive guide",
-   "status": "pending",
+   "status": "resolved",
    "title": "Kafka: The Definitive Guide",
    "author": "Gwen Shapira",
    "url": null,
@@ -2264,7 +2314,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "src:haidar47x/curated-fullstack-books::explore flask",
@@ -2352,7 +2404,7 @@
   },
   {
    "key": "github.com/pavith19/cs-and-programming-books/blob/*/algorithm/simply logical- intelligent reasoning by example.pdf",
-   "status": "pending",
+   "status": "resolved",
    "title": "Simply Logical- Intelligent Reasoning",
    "author": "Example",
    "url": "https://github.com/Pavith19/CS-and-Programming-Books/blob/main/Algorithm/Simply%20Logical-%20Intelligent%20Reasoning%20by%20Example.pdf",
@@ -2376,7 +2428,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "github.com/pavith19/cs-and-programming-books/blob/*/database/fundamentals of database systems [elmasri, navathe] (7).pdf",
@@ -3408,7 +3462,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLwCMLs3sjOY4UQq4vXgGPwGLVX1Y5faaS",
-   "status": "pending",
+   "status": "resolved",
    "title": "Data Structure&rlm;",
    "author": "Hard",
    "url": "https://www.youtube.com/playlist?list=PLwCMLs3sjOY4UQq4vXgGPwGLVX1Y5faaS",
@@ -3432,7 +3486,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PL3X--QIIK-OFIRbOHbOXbcfSAvw198lUy",
@@ -3464,7 +3520,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLnrlZUDQofUv7JE4QIahAyztrQU9bnJmd",
-   "status": "pending",
+   "status": "resolved",
    "title": "CS50 In Arabic&rlm;",
    "author": "Coders Camp",
    "url": "https://www.youtube.com/playlist?list=PLnrlZUDQofUv7JE4QIahAyztrQU9bnJmd",
@@ -3488,11 +3544,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLV1fXIAyjeuZjLghr9X4NcpnOvhAmtTZq",
-   "status": "pending",
+   "status": "resolved",
    "title": "Object Oriented Programming - OOP Using Dart \\|&rlm; بالعربي",
    "author": "Usama Elgendy&rlm;",
    "url": "https://www.youtube.com/playlist?list=PLV1fXIAyjeuZjLghr9X4NcpnOvhAmtTZq",
@@ -3516,11 +3574,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLkzDzmo9y3VHDFKp7LuXd-FwbefvTL5o0",
-   "status": "pending",
+   "status": "resolved",
    "title": "Database Design",
    "author": "تخاريف مبرمج",
    "url": "https://www.youtube.com/playlist?list=PLkzDzmo9y3VHDFKp7LuXd-FwbefvTL5o0",
@@ -3544,11 +3604,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLsECTUuTGe7okDiRTQjUOilwYssOyx-t4",
-   "status": "pending",
+   "status": "resolved",
    "title": "Java Programming - Eng. Marwa Radwan&rlm;",
    "author": "Techs Experts&rlm;",
    "url": "https://www.youtube.com/playlist?list=PLsECTUuTGe7okDiRTQjUOilwYssOyx-t4",
@@ -3572,11 +3634,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PL1DUmTEdeA6Icttz-O9C3RPRF8R8Px5vk",
-   "status": "pending",
+   "status": "resolved",
    "title": "Programming 2 - Object Oriented Programming With Java",
    "author": "&rlm;محمد الدسوقى",
    "url": "https://www.youtube.com/playlist?list=PL1DUmTEdeA6Icttz-O9C3RPRF8R8Px5vk",
@@ -3600,11 +3664,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLsV97AQt78NRT1GmH2EJ-o-2_ILFM9feq",
-   "status": "pending",
+   "status": "resolved",
    "title": "SOLID Principles&rlm;",
    "author": "Passionate Coders \\|&rlm; محمد المهدي",
    "url": "https://www.youtube.com/playlist?list=PLsV97AQt78NRT1GmH2EJ-o-2_ILFM9feq",
@@ -3628,11 +3694,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLrDxN3bRTRn0MuyOVcJi016T7i1LTOPRm",
-   "status": "pending",
+   "status": "resolved",
    "title": "C Programming Bangla Tutorial for Beginners 2023 - Full Course",
    "author": "TechDev Point",
    "url": "https://www.youtube.com/playlist?list=PLrDxN3bRTRn0MuyOVcJi016T7i1LTOPRm",
@@ -3656,11 +3724,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLy0nhnjSE4irkzR9mbo70J2iKbf4a36y5",
-   "status": "pending",
+   "status": "resolved",
    "title": "Dart Bangla Tutorial",
    "author": "Afran Sarkar",
    "url": "https://www.youtube.com/playlist?list=PLy0nhnjSE4irkzR9mbo70J2iKbf4a36y5",
@@ -3684,11 +3754,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLg87mxEuu8-68krJBfgF3yjIPAwdgz1T2",
-   "status": "pending",
+   "status": "resolved",
    "title": "Dart Bangla Tutorial",
    "author": "Techno BD XYZ",
    "url": "https://www.youtube.com/playlist?list=PLg87mxEuu8-68krJBfgF3yjIPAwdgz1T2",
@@ -3712,7 +3784,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLSNRR4BKcowAuPUEja_ZZUE5Szn1rx90f",
@@ -3746,7 +3820,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLg87mxEuu8-692INeEsxudyVifz7M3efy",
-   "status": "pending",
+   "status": "resolved",
    "title": "Flutter Bangla Tutorial",
    "author": "Techno BD XYZ",
    "url": "https://www.youtube.com/playlist?list=PLg87mxEuu8-692INeEsxudyVifz7M3efy",
@@ -3770,11 +3844,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLZJlOXxGEkuyZQ-vA7B5vpvvtWU3Upo6p",
-   "status": "pending",
+   "status": "resolved",
    "title": "Flutter Tutorial Bangla",
    "author": "Soykot Hosen",
    "url": "https://www.youtube.com/playlist?list=PLZJlOXxGEkuyZQ-vA7B5vpvvtWU3Upo6p",
@@ -3798,11 +3874,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/watch?v=oe21Nlq8GS4",
-   "status": "pending",
+   "status": "resolved",
    "title": "Crash Course - সহজ বাংলায় Git & GitHub - Bangla ( বাংলা ) Tutorial",
    "author": "Sumit Saha",
    "url": "https://www.youtube.com/watch?v=oe21Nlq8GS4",
@@ -3826,7 +3904,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLHiZ4m8vCp9M6HVQv7a36cp8LKzyHIePr",
@@ -3915,7 +3995,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLv9sD0fPjvSHqIOLTIvHJWjkdH0IdzmXT",
-   "status": "pending",
+   "status": "resolved",
    "title": "Advanced Data Structures",
    "author": "Uzair Javed Akhtar",
    "url": "https://www.youtube.com/playlist?list=PLv9sD0fPjvSHqIOLTIvHJWjkdH0IdzmXT",
@@ -3939,7 +4019,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLDN4rrl48XKpZkf03iYFl-O29szjTrs_O",
@@ -4003,7 +4085,7 @@
   },
   {
    "key": "stepik.org/course/579/syllabus",
-   "status": "pending",
+   "status": "resolved",
    "title": "Data Structures",
    "author": "Niema Moshiri, Liz Izhikevich",
    "url": "https://stepik.org/course/579/syllabus",
@@ -4027,7 +4109,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLBlnK6fEyqRj9lld8sWIUNwlKfdUoPd1Y",
@@ -4091,7 +4175,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLBZBJbE_rGRV8D7XZ08LK6z-4zPoWzu5H",
-   "status": "pending",
+   "status": "resolved",
    "title": "Data Structures and Algorithms",
    "author": "CS Dojo",
    "url": "https://www.youtube.com/playlist?list=PLBZBJbE_rGRV8D7XZ08LK6z-4zPoWzu5H",
@@ -4115,11 +4199,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLdo5W4Nhv31bbKJzrsKfMpo_grxuLl8LU",
-   "status": "pending",
+   "status": "resolved",
    "title": "Data Structures and Algorithms",
    "author": "Jenny's lectures CS/IT NET&JRF",
    "url": "https://www.youtube.com/playlist?list=PLdo5W4Nhv31bbKJzrsKfMpo_grxuLl8LU",
@@ -4143,11 +4229,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "techdevguide.withgoogle.com/paths/data-structures-and-algorithms?no-filter=true",
-   "status": "pending",
+   "status": "resolved",
    "title": "Data Structures and Algorithms",
    "author": "Tech Dev Guide by Google",
    "url": "https://techdevguide.withgoogle.com/paths/data-structures-and-algorithms/?no-filter=true",
@@ -4171,11 +4259,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "nptel.ac.in/courses/106102064",
-   "status": "pending",
+   "status": "resolved",
    "title": "Data Structures and Algorithms",
    "author": "Naveen Garg",
    "url": "https://nptel.ac.in/courses/106102064",
@@ -4199,7 +4289,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLDV1Zeh2NRsAsbafOroUBnNV8fhZa7P4u",
@@ -4233,7 +4325,7 @@
   },
   {
    "key": "ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-046j-design-and-analysis-of-algorithms-spring-2015",
-   "status": "pending",
+   "status": "resolved",
    "title": "MIT's Design and Analysis of Algorithms (Spring 2015)",
    "author": "Erik Demaine, Srini Devadas, Nancy Lynch",
    "url": "https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-046j-design-and-analysis-of-algorithms-spring-2015",
@@ -4257,7 +4349,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLzgPDYo_3xunyLTJlmoH8IAUvet4-Ka0y",
@@ -4318,7 +4412,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PL5cGuSxneHHd7X4ZbHs8DPbRnoiYixpBA",
-   "status": "pending",
+   "status": "resolved",
    "title": "Introduction To Soft Computing",
    "author": "Introduction To Soft Computing",
    "url": "https://www.youtube.com/playlist?list=PL5cGuSxneHHd7X4ZbHs8DPbRnoiYixpBA",
@@ -4342,7 +4436,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "google-developer-training.github.io/android-developer-fundamentals-course-concepts-v2/index.html",
@@ -4400,7 +4496,7 @@
   },
   {
    "key": "alison.com/course/assembly-language-programming",
-   "status": "pending",
+   "status": "resolved",
    "title": "Assembly Language Programming",
    "author": "Alison",
    "url": "https://alison.com/course/assembly-language-programming",
@@ -4424,11 +4520,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PL7B7FA4E693D8E790",
-   "status": "pending",
+   "status": "resolved",
    "title": "Shell Scripting Tutorial",
    "author": "The Bad Tutorials",
    "url": "https://www.youtube.com/playlist?list=PL7B7FA4E693D8E790",
@@ -4452,7 +4550,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLBlnK6fEyqRggZZgYpPMUxdY1CYkZtARR",
@@ -4545,7 +4645,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLsyeobzWxl7oBxHp43xQTFrw9f1CDPR6C",
-   "status": "pending",
+   "status": "resolved",
    "title": "C Programming Tutorial for Beginners",
    "author": "Telusko",
    "url": "https://www.youtube.com/playlist?list=PLsyeobzWxl7oBxHp43xQTFrw9f1CDPR6C",
@@ -4569,11 +4669,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLdo5W4Nhv31a8UcMN9-35ghv8qyFWD9_S",
-   "status": "pending",
+   "status": "resolved",
    "title": "Programming in C",
    "author": "Jenny's lectures CS/IT NET&JRF",
    "url": "https://www.youtube.com/playlist?list=PLdo5W4Nhv31a8UcMN9-35ghv8qyFWD9_S",
@@ -4597,7 +4699,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "udacity.com/course/c-for-programmers--ud210",
@@ -4631,7 +4735,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLBlnK6fEyqRh6isJ01MBnbNpV3ZsktSyS",
-   "status": "pending",
+   "status": "resolved",
    "title": "C++ Programming",
    "author": "Neso Academy",
    "url": "https://www.youtube.com/playlist?list=PLBlnK6fEyqRh6isJ01MBnbNpV3ZsktSyS",
@@ -4655,11 +4759,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLfu_Bpi_zcDOtpXhhxL-P1wu0VkwNRXwC",
-   "status": "pending",
+   "status": "resolved",
    "title": "C++ Programming",
    "author": "Kody Simpson",
    "url": "https://www.youtube.com/playlist?list=PLfu_Bpi_zcDOtpXhhxL-P1wu0VkwNRXwC",
@@ -4683,7 +4789,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PL_RGaFnxSHWoVZWSN-ze3VVtIfZfXwAGM",
@@ -4717,7 +4825,7 @@
   },
   {
    "key": "youtube.com/watch?v=vLnPwxZdW4Y",
-   "status": "pending",
+   "status": "resolved",
    "title": "C++ Tutorial for Beginners - Full Course",
    "author": "Mike Dane",
    "url": "https://www.youtube.com/watch?v=vLnPwxZdW4Y",
@@ -4741,11 +4849,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/watch?v=ZzaPdXTrSb8",
-   "status": "pending",
+   "status": "resolved",
    "title": "C++ Tutorial for Beginners - Learn C++ in 1 Hour",
    "author": "Programming with Mosh",
    "url": "https://www.youtube.com/watch?v=ZzaPdXTrSb8",
@@ -4769,7 +4879,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "edx.org/course/introduction-to-c-3",
@@ -4945,7 +5057,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLBlnK6fEyqRgJU3EsOYDTW7m6SUmW6kII",
-   "status": "pending",
+   "status": "resolved",
    "title": "Cryptography & Network Security",
    "author": "Neso Academy",
    "url": "https://www.youtube.com/playlist?list=PLBlnK6fEyqRgJU3EsOYDTW7m6SUmW6kII",
@@ -4969,11 +5081,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/watch?v=c-ydMfJNfyY",
-   "status": "pending",
+   "status": "resolved",
    "title": "Dart Programming Tutorial - Full Course - Project Based",
    "author": "Mahdi Mirzadeh",
    "url": "https://www.youtube.com/watch?v=c-ydMfJNfyY",
@@ -4997,7 +5111,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "udemy.com/course/an-introduction-to-data-science",
@@ -5056,7 +5172,7 @@
   },
   {
    "key": "alison.com/course/introduction-to-data-science-revised",
-   "status": "pending",
+   "status": "resolved",
    "title": "Introduction to Data Science",
    "author": "Alison",
    "url": "https://alison.com/course/introduction-to-data-science-revised",
@@ -5080,11 +5196,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "simplilearn.com/data-science-free-course-for-beginners-skillup",
-   "status": "pending",
+   "status": "resolved",
    "title": "Introduction to Data Science",
    "author": "SkillUp by Simplilearn",
    "url": "https://www.simplilearn.com/data-science-free-course-for-beginners-skillup",
@@ -5108,7 +5226,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "cs.waikato.ac.nz/ml/weka/mooc/moredataminingwithweka",
@@ -5139,7 +5259,7 @@
   },
   {
    "key": "youtube.com/watch?v=LHBE6Q9XlzI",
-   "status": "pending",
+   "status": "resolved",
    "title": "Python for Data Science - Course for Beginners",
    "author": "freeCodeCamp.org",
    "url": "https://www.youtube.com/watch?v=LHBE6Q9XlzI",
@@ -5163,11 +5283,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLZ2ps__7DhBYc4jkUk_yQAjYEVFzVzhdU",
-   "status": "pending",
+   "status": "resolved",
    "title": "Database Management Systems",
    "author": "Partha Pratim Das",
    "url": "https://www.youtube.com/playlist?list=PLZ2ps__7DhBYc4jkUk_yQAjYEVFzVzhdU",
@@ -5191,11 +5313,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLBlnK6fEyqRi_CUQ-FXxgzKQ1dwr_ZJWZ",
-   "status": "pending",
+   "status": "resolved",
    "title": "Database Management Systems",
    "author": "Neso Academy",
    "url": "https://www.youtube.com/playlist?list=PLBlnK6fEyqRi_CUQ-FXxgzKQ1dwr_ZJWZ",
@@ -5219,7 +5343,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/watch?v=4cWkVbC2bNE",
@@ -5532,7 +5658,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PL6gx4Cwl9DGBkvpSIgwchk0glHLz7CQ-7",
-   "status": "pending",
+   "status": "resolved",
    "title": "Docker Tutorial for Beginners",
    "author": "Thenewboston",
    "url": "https://www.youtube.com/playlist?list=PL6gx4Cwl9DGBkvpSIgwchk0glHLz7CQ-7",
@@ -5556,11 +5682,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/watch?v=fqMOX6JJhGo",
-   "status": "pending",
+   "status": "resolved",
    "title": "Docker Tutorial for Beginners",
    "author": "Mumshad Mannambeth",
    "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
@@ -5584,11 +5712,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/watch?v=17Bl31rlnRM",
-   "status": "pending",
+   "status": "resolved",
    "title": "Docker Tutorial for Beginners - What is Docker? Introduction to Containers",
    "author": "Kunal Kushwaha",
    "url": "https://www.youtube.com/watch?v=17Bl31rlnRM",
@@ -5612,11 +5742,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PL4cUxeGkcC9jLYyp2Aoh6hcWuxFDX6PBJ",
-   "status": "pending",
+   "status": "resolved",
    "title": "Flutter Tutorial for Beginners",
    "author": "The Net Ninja",
    "url": "https://www.youtube.com/playlist?list=PL4cUxeGkcC9jLYyp2Aoh6hcWuxFDX6PBJ",
@@ -5640,11 +5772,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "solutelabs.com/blog/flutter-tutorial-for-beginners-step-by-step-guide",
-   "status": "pending",
+   "status": "resolved",
    "title": "Flutter Tutorial for Beginners",
    "author": "Solute Labs",
    "url": "https://www.solutelabs.com/blog/flutter-tutorial-for-beginners-step-by-step-guide",
@@ -5668,7 +5802,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLlN_VAm6znTLUlWobSsMPjgiIgcPnVkQp",
@@ -5702,7 +5838,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLhQjrBD2T383Vx9-4vJYFsJbvZ_D17Qzh",
-   "status": "pending",
+   "status": "resolved",
    "title": "CS50's Introduction to Game Development 2018",
    "author": "David J. Malan",
    "url": "https://www.youtube.com/playlist?list=PLhQjrBD2T383Vx9-4vJYFsJbvZ_D17Qzh",
@@ -5726,7 +5862,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLPRT_JORnIuosvhfax2TQTEmN7OYTcSvK",
@@ -5817,7 +5955,7 @@
   },
   {
    "key": "youtube.com/watch?v=8JJ101D3knE",
-   "status": "pending",
+   "status": "resolved",
    "title": "Git Tutorial for Beginners: Learn Git in 1 Hour",
    "author": "Moshfegh Hamedani",
    "url": "https://www.youtube.com/watch?v=8JJ101D3knE",
@@ -5841,11 +5979,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "coursera.org/learn/introduction-git-github",
-   "status": "pending",
+   "status": "resolved",
    "title": "Introduction to Git and GitHub",
    "author": "Google",
    "url": "https://www.coursera.org/learn/introduction-git-github",
@@ -5869,11 +6009,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "github.com/jeffotoni/goworkshopdevops",
-   "status": "pending",
+   "status": "resolved",
    "title": "DevOps BootCamp",
    "author": "Jefferson Otoni Lima, et al",
    "url": "https://github.com/jeffotoni/goworkshopdevops",
@@ -5897,7 +6039,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLZ6w_oR8t_Pw4P3t5be9WMhj1ISH7yFWI",
@@ -5982,7 +6126,7 @@
   },
   {
    "key": "scrimba.com/learn/htmlcss",
-   "status": "pending",
+   "status": "resolved",
    "title": "HTML and CSS Crash Course",
    "author": "Kevin Powell",
    "url": "https://scrimba.com/learn/htmlcss",
@@ -6006,11 +6150,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PL6n9fhu94yhXd4xnk-j5FGhHjUv1LsF0V",
-   "status": "pending",
+   "status": "resolved",
    "title": "Bootstrap tutorial for beginners",
    "author": "kudvenkat",
    "url": "https://www.youtube.com/playlist?list=PL6n9fhu94yhXd4xnk-j5FGhHjUv1LsF0V",
@@ -6034,7 +6180,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLDN4rrl48XKoOSTnq72gar56u7XspkCfe",
@@ -6188,7 +6336,7 @@
   },
   {
    "key": "udemy.com/course/java-programming-basics",
-   "status": "pending",
+   "status": "resolved",
    "title": "Java Programming Basics",
    "author": "Charles Mulic",
    "url": "https://www.udemy.com/course/java-programming-basics/",
@@ -6212,7 +6360,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "coursera.org/learn/java-programming",
@@ -6243,7 +6393,7 @@
   },
   {
    "key": "youtube.com/watch?v=eIrMbAQSU34",
-   "status": "pending",
+   "status": "resolved",
    "title": "Java Tutorial for Beginners",
    "author": "Programming with Mosh",
    "url": "https://www.youtube.com/watch?v=eIrMbAQSU34",
@@ -6267,11 +6417,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLsyeobzWxl7oZ-fxDYkOToURHhMuWD1BK",
-   "status": "pending",
+   "status": "resolved",
    "title": "Java Tutorial For Beginners",
    "author": "Telusko",
    "url": "https://www.youtube.com/playlist?list=PLsyeobzWxl7oZ-fxDYkOToURHhMuWD1BK",
@@ -6295,11 +6447,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "udemy.com/course/learn-java-programming-a",
-   "status": "pending",
+   "status": "resolved",
    "title": "Learn Java Programming - Java for Testers and Developers",
    "author": "Pavan Kumar",
    "url": "https://www.udemy.com/course/learn-java-programming-a/",
@@ -6323,7 +6477,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "leetcode.com/studyplan/30-days-of-javascript",
@@ -6384,7 +6540,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLK8cqdr55Tsva3vMrKZ9u2eAuGo0wIJ46",
-   "status": "pending",
+   "status": "resolved",
    "title": "JavaScript Tutorial for Beginners",
    "author": "ProgrammingWithHarry",
    "url": "https://www.youtube.com/playlist?list=PLK8cqdr55Tsva3vMrKZ9u2eAuGo0wIJ46",
@@ -6408,11 +6564,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PL4cUxeGkcC9i9Ae2D9Ee1RvylH38dKuET",
-   "status": "pending",
+   "status": "resolved",
    "title": "JavaScript Tutorial for Beginners",
    "author": "The Net Ninja",
    "url": "https://www.youtube.com/playlist?list=PL4cUxeGkcC9i9Ae2D9Ee1RvylH38dKuET",
@@ -6436,11 +6594,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/watch?v=W6NZfCO5SIk",
-   "status": "pending",
+   "status": "resolved",
    "title": "JavaScript Tutorial for beginners",
    "author": "Moshfegh Hamedani",
    "url": "https://www.youtube.com/watch?v=W6NZfCO5SIk",
@@ -6464,11 +6624,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLgBH1CvjOA636I8hnHSyuOnX341XQrBth",
-   "status": "pending",
+   "status": "resolved",
    "title": "Learn JavaScript",
    "author": "Florin Pop",
    "url": "https://www.youtube.com/playlist?list=PLgBH1CvjOA636I8hnHSyuOnX341XQrBth",
@@ -6492,11 +6654,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/watch?v=PkZNo7MFNFg",
-   "status": "pending",
+   "status": "resolved",
    "title": "Learn JavaScript - Full Course for Beginners",
    "author": "Beau Carnes, freeCodeCamp.org",
    "url": "https://www.youtube.com/watch?v=PkZNo7MFNFg",
@@ -6520,11 +6684,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "programiz.com/javascript",
-   "status": "pending",
+   "status": "resolved",
    "title": "Learn JavaScript - Programiz",
    "author": "Programiz",
    "url": "https://www.programiz.com/javascript",
@@ -6548,11 +6714,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/watch?v=AAu8bjj6-UI",
-   "status": "pending",
+   "status": "resolved",
    "title": "Angular Tutorial for Beginners - Web Framework with Typescript Course",
    "author": "Slobodan Gajic, freeCodeCamp",
    "url": "https://www.youtube.com/watch?v=AAu8bjj6-UI",
@@ -6576,7 +6744,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLvZkOAgBYrsS_ugyamsNpCgLSmtIXZGiz",
@@ -6636,7 +6806,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PL4cUxeGkcC9g9gP2onazU5-2M-AzA8eBw",
-   "status": "pending",
+   "status": "resolved",
    "title": "Next.js Tutorial for Beginners",
    "author": "Net Ninja",
    "url": "https://www.youtube.com/playlist?list=PL4cUxeGkcC9g9gP2onazU5-2M-AzA8eBw",
@@ -6660,11 +6830,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/watch?v=TlB_eWDSMt4",
-   "status": "pending",
+   "status": "resolved",
    "title": "Node.js Tutorial for Beginners: Learn Node in 1 Hour",
    "author": "Moshfegh Hamedani",
    "url": "https://www.youtube.com/watch?v=TlB_eWDSMt4",
@@ -6688,11 +6860,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLC3y8-rFHvwgg3vaYJgHGnModB54rxOk3",
-   "status": "pending",
+   "status": "resolved",
    "title": "ReactJS Tutorial for Beginners",
    "author": "Codevolution",
    "url": "https://www.youtube.com/playlist?list=PLC3y8-rFHvwgg3vaYJgHGnModB54rxOk3",
@@ -6716,11 +6890,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/watch?v=vhGiGqZ78Rs",
-   "status": "pending",
+   "status": "resolved",
    "title": "Svelte Tutorial",
    "author": "Beau Carnes, freeCodeCamp",
    "url": "https://www.youtube.com/watch?v=vhGiGqZ78Rs",
@@ -6744,11 +6920,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PL4cUxeGkcC9hlbrVO_2QFVqVPhlZmz7tO",
-   "status": "pending",
+   "status": "resolved",
    "title": "Svelte Tutorial for Beginners",
    "author": "The Net Ninja",
    "url": "https://www.youtube.com/playlist?list=PL4cUxeGkcC9hlbrVO_2QFVqVPhlZmz7tO",
@@ -6772,7 +6950,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "scrimba.com/learn/typescript",
@@ -6830,7 +7010,7 @@
   },
   {
    "key": "developer.android.com/courses/kotlin-bootcamp/overview",
-   "status": "pending",
+   "status": "resolved",
    "title": "Kotlin Bootcamp for Programmers",
    "author": "Developer Android",
    "url": "https://developer.android.com/courses/kotlin-bootcamp/overview",
@@ -6854,7 +7034,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLmtsMNDRU0BwGCBDIKKQNLYycRTnQzMfp",
@@ -6888,7 +7070,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PL9ooVrP1hQOF907pPru97cKY9nKwOrDTP",
-   "status": "pending",
+   "status": "resolved",
    "title": "Kubernetes Tutorial for Beginners",
    "author": "edureka!",
    "url": "https://www.youtube.com/playlist?list=PL9ooVrP1hQOF907pPru97cKY9nKwOrDTP",
@@ -6912,11 +7094,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "udemy.com/course/command-line",
-   "status": "pending",
+   "status": "resolved",
    "title": "Linux Command Line",
    "author": "Adam Eubankas",
    "url": "https://www.udemy.com/course/command-line/",
@@ -6940,7 +7124,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLxgtJR7f0RBKGid7F2dfv7qc-xWwSee2O",
@@ -7004,7 +7190,7 @@
   },
   {
    "key": "openlearninglibrary.mit.edu/courses/course-v1:MITx+6.036+1T2019/about",
-   "status": "pending",
+   "status": "resolved",
    "title": "Introduction to Machine Learning",
    "author": "MIT Open Learning Library",
    "url": "https://openlearninglibrary.mit.edu/courses/course-v1:MITx+6.036+1T2019/about",
@@ -7028,7 +7214,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PL7T06JEc5PF5Vuz1U7lEEaFPOExDbKVEh",
@@ -7086,7 +7274,7 @@
   },
   {
    "key": "cognitiveclass.ai/courses/machine-learning-with-python",
-   "status": "pending",
+   "status": "resolved",
    "title": "Machine Learning with Python",
    "author": "Saeed Aghabozorgi",
    "url": "https://cognitiveclass.ai/courses/machine-learning-with-python",
@@ -7110,7 +7298,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "edx.org/learn/machine-learning/massachusetts-institute-of-technology-machine-learning-with-python-from-linear-models-to-deep-learning",
@@ -7168,7 +7358,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLiiljHvN6z1_o1ztXTKWPrShrMrBLo5P3",
-   "status": "pending",
+   "status": "resolved",
    "title": "Mathematics for Machine Learning - Linear Algebra",
    "author": "Imperial College London, Dr David Dye, Dr Sam Cooper",
    "url": "https://www.youtube.com/playlist?list=PLiiljHvN6z1_o1ztXTKWPrShrMrBLo5P3",
@@ -7192,11 +7382,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLiiljHvN6z193BBzS0Ln8NnqQmzimTW23",
-   "status": "pending",
+   "status": "resolved",
    "title": "Mathematics for Machine Learning - Multivariate Calclus",
    "author": "Imperial College London, Dr David Dye, Dr Sam Cooper",
    "url": "https://www.youtube.com/playlist?list=PLiiljHvN6z193BBzS0Ln8NnqQmzimTW23",
@@ -7220,7 +7412,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "gaia.cs.umass.edu/kurose_ross/online_lectures.htm",
@@ -7341,7 +7535,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLeo1K3hjS3uu_n_a__MI_KktGTLYopZ12",
-   "status": "pending",
+   "status": "resolved",
    "title": "Data Structures And Algorithms In Python",
    "author": "codebasics",
    "url": "https://www.youtube.com/playlist?list=PLeo1K3hjS3uu_n_a__MI_KktGTLYopZ12",
@@ -7365,11 +7559,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLrk5tgtnMN6TYBW0-U4YhIRyYEVpqVEnJ",
-   "status": "pending",
+   "status": "resolved",
    "title": "Data Structures And Algorithms In Python",
    "author": "Coding Ninjas",
    "url": "https://www.youtube.com/playlist?list=PLrk5tgtnMN6TYBW0-U4YhIRyYEVpqVEnJ",
@@ -7393,7 +7589,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "docs.microsoft.com/en-us/learn/modules/intro-to-python",
@@ -7452,7 +7650,7 @@
   },
   {
    "key": "programiz.com/python-programming",
-   "status": "pending",
+   "status": "resolved",
    "title": "Learn Python Programming",
    "author": "Programiz",
    "url": "https://www.programiz.com/python-programming",
@@ -7476,11 +7674,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/watch?v=f79MRyMsjrQ",
-   "status": "pending",
+   "status": "resolved",
    "title": "Learn Python Programming - Python Course",
    "author": "Programming With Mosh",
    "url": "https://www.youtube.com/watch?v=f79MRyMsjrQ",
@@ -7504,7 +7704,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "coursera.org/learn/learn-to-program",
@@ -7769,7 +7971,7 @@
   },
   {
    "key": "youtube.com/watch?v=rHux0gMZ3Eg",
-   "status": "pending",
+   "status": "resolved",
    "title": "Django Tutorial for Beginners (2021)",
    "author": "Moshfegh Hamedani",
    "url": "https://www.youtube.com/watch?v=rHux0gMZ3Eg",
@@ -7793,7 +7995,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLzMcBGfZo4-n4vJJybUVV3Un_NFS5EOgX",
@@ -7827,7 +8031,7 @@
   },
   {
    "key": "datacamp.com/courses/free-introduction-to-r",
-   "status": "pending",
+   "status": "resolved",
    "title": "Introduction to R",
    "author": "DataCamp",
    "url": "https://www.datacamp.com/courses/free-introduction-to-r",
@@ -7851,7 +8055,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "coursera.org/course/rprog",
@@ -7909,7 +8115,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLzMcBGfZo4-nyLTlSRBvo0zjSnCnqjHYQ",
-   "status": "pending",
+   "status": "resolved",
    "title": "Rust Programming Tutorial",
    "author": "Tech With Tim",
    "url": "https://www.youtube.com/playlist?list=PLzMcBGfZo4-nyLTlSRBvo0zjSnCnqjHYQ",
@@ -7933,7 +8139,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "udemy.com/course/ethical-hacking-basics-kali-20211",
@@ -7997,7 +8205,7 @@
   },
   {
    "key": "youtube.com/watch?v=ipwxYa-F1uY",
-   "status": "pending",
+   "status": "resolved",
    "title": "Solidity Tutorial - A Full Course on Ethereum, Blockchain Development, Smart Contracts, and the EVM",
    "author": "Gregory McCubbin @ freeCodeCamp.org & Dapp University",
    "url": "https://www.youtube.com/watch?v=ipwxYa-F1uY",
@@ -8021,7 +8229,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX",
@@ -8142,7 +8352,7 @@
   },
   {
    "key": "campusvirtual.ull.es/ocw/course/view.php?id=130",
-   "status": "pending",
+   "status": "resolved",
    "title": "Introducción a la programación Android",
    "author": "Cándido Caballero Gil, Jezabel Molina Gil",
    "url": "https://campusvirtual.ull.es/ocw/course/view.php?id=130",
@@ -8166,11 +8376,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "pildorasinformaticas.es/course/curso-de-git-github",
-   "status": "pending",
+   "status": "resolved",
    "title": "Git & GitHub",
    "author": "Juan Díaz",
    "url": "https://www.pildorasinformaticas.es/course/curso-de-git-github",
@@ -8194,11 +8406,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLPl81lqbj-4I8i-x2b5_MG58tZfgKmJls",
-   "status": "pending",
+   "status": "resolved",
    "title": "Git & GitHub",
    "author": "Ignacio Gutiérrez, BlueWeb",
    "url": "https://www.youtube.com/playlist?list=PLPl81lqbj-4I8i-x2b5_MG58tZfgKmJls",
@@ -8222,11 +8436,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "andros.dev/cursos/34b809b2/django-rest-framework/1/introduccion",
-   "status": "pending",
+   "status": "resolved",
    "title": "Django REST Framework",
    "author": "Andros Fenollosa",
    "url": "https://andros.dev/cursos/34b809b2/django-rest-framework/1/introduccion/",
@@ -8250,7 +8466,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "andros.dev/cursos/0b34f378/prompt-engineering/1/introduccion",
@@ -8395,7 +8613,7 @@
   },
   {
    "key": "udemy.com/course/vscode-mejora-tu-velocidad-para-codificar",
-   "status": "pending",
+   "status": "resolved",
    "title": "Visual Studio Code: Mejora tu velocidad para codificar",
    "author": "Fernando Herrera",
    "url": "https://www.udemy.com/course/vscode-mejora-tu-velocidad-para-codificar/",
@@ -8419,11 +8637,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "elementsofai.com/fi",
-   "status": "pending",
+   "status": "resolved",
    "title": "Elements of AI",
    "author": "Tekoälykurssi",
    "url": "https://www.elementsofai.com/fi/",
@@ -8447,7 +8667,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLjwdMgw5TTLVDv-ceONHM_C19dPW1MAMD",
@@ -8481,7 +8703,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLyMom0n-MBrpakdIZvnhd6PFUCKNAyKo1",
-   "status": "pending",
+   "status": "resolved",
    "title": "Data Structures and Algorithms in Python",
    "author": "Jovian",
    "url": "https://www.youtube.com/playlist?list=PLyMom0n-MBrpakdIZvnhd6PFUCKNAyKo1",
@@ -8505,11 +8727,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PL1QH9gyQXfgs7foRxIbIH8wmJyDh5QzAm",
-   "status": "pending",
+   "status": "resolved",
    "title": "Design and Analysis of Algorithms",
    "author": "The Gatehub",
    "url": "https://www.youtube.com/playlist?list=PL1QH9gyQXfgs7foRxIbIH8wmJyDh5QzAm",
@@ -8533,7 +8757,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLxCzCOWd7aiG0M5FqjyoqB20Edk0tyzVt",
@@ -8681,7 +8907,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PL_obO5Qb5QTEM_GVn5E45F3Z8-SIRBDL-",
-   "status": "pending",
+   "status": "resolved",
    "title": "Application of soft computing",
    "author": "LS Academy for Technical Education",
    "url": "https://www.youtube.com/playlist?list=PL_obO5Qb5QTEM_GVn5E45F3Z8-SIRBDL-",
@@ -8705,7 +8931,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PL8p2I9GklV45--5t7_N4lveUI6Y31vQ6C",
@@ -8737,7 +8965,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLxLRoXCDIalcosmDOQizh31EIHEK1njfO",
-   "status": "pending",
+   "status": "resolved",
    "title": "Bash Scripting tutorial",
    "author": "Fortify Solutions",
    "url": "https://www.youtube.com/playlist?list=PLxLRoXCDIalcosmDOQizh31EIHEK1njfO",
@@ -8761,11 +8989,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PL0tP8lerTbX3MeIyMxGW2sLhWnPdn_xhd",
-   "status": "pending",
+   "status": "resolved",
    "title": "SHELL SCRIPTING Tutorial For Beginners",
    "author": "M Prashant",
    "url": "https://www.youtube.com/playlist?list=PL0tP8lerTbX3MeIyMxGW2sLhWnPdn_xhd",
@@ -8789,11 +9019,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLRlT7xBRpp9MiMN25XJjUVz01rGFQohq2",
-   "status": "pending",
+   "status": "resolved",
    "title": "Blockchain Full Course in Hindi",
    "author": "Innovate India",
    "url": "https://www.youtube.com/playlist?list=PLRlT7xBRpp9MiMN25XJjUVz01rGFQohq2",
@@ -8817,11 +9049,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLDA2q3s0-n15yszaZ2yRKEoxY-WWkuAt4",
-   "status": "pending",
+   "status": "resolved",
    "title": "C++ Programming in Hindi",
    "author": "Sumit Bisht",
    "url": "https://www.youtube.com/playlist?list=PLDA2q3s0-n15yszaZ2yRKEoxY-WWkuAt4",
@@ -8845,11 +9079,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLbGui_ZYuhijXuOfBSdQgK296Y7wUDWLn",
-   "status": "pending",
+   "status": "resolved",
    "title": "C++ Programming in Hindi",
    "author": "Rajesh Kumar, Geeky Shows",
    "url": "https://www.youtube.com/playlist?list=PLbGui_ZYuhijXuOfBSdQgK296Y7wUDWLn",
@@ -8873,11 +9109,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLQEaRBV9gAFujcBWJhBT2XXsuMlIfETBy",
-   "status": "pending",
+   "status": "resolved",
    "title": "Object Oriented Programming in C++",
    "author": "Coder Army",
    "url": "https://www.youtube.com/playlist?list=PLQEaRBV9gAFujcBWJhBT2XXsuMlIfETBy",
@@ -8901,7 +9139,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLDN4rrl48XKqNsrDogCpHsul3UHMC0Wdq",
@@ -9055,7 +9295,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLxCzCOWd7aiEKtKSIHYusizkESC42diyc",
-   "status": "pending",
+   "status": "resolved",
    "title": "Compiler Design (Complete Playlist)",
    "author": "Gate Smashers",
    "url": "https://www.youtube.com/playlist?list=PLxCzCOWd7aiEKtKSIHYusizkESC42diyc",
@@ -9079,7 +9319,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLYwpaL_SFmcAtxMe7ahYC4ZYjQHun_b-T",
@@ -9110,7 +9352,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLxCzCOWd7aiHMonh3G6QNKq53C6oNXGrX",
-   "status": "pending",
+   "status": "resolved",
    "title": "Computer Organization and Architecture",
    "author": "Gate Smashers",
    "url": "https://www.youtube.com/playlist?list=PLxCzCOWd7aiHMonh3G6QNKq53C6oNXGrX",
@@ -9134,7 +9376,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/watch?v=gwWKnnCMQ5c",
@@ -9165,7 +9409,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLfqMhTWNBTe3H6c9OGXb5_6wcc1Mca52n",
-   "status": "pending",
+   "status": "resolved",
    "title": "Web Development Course",
    "author": "Apna College",
    "url": "https://www.youtube.com/playlist?list=PLfqMhTWNBTe3H6c9OGXb5_6wcc1Mca52n",
@@ -9189,11 +9433,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/watch?v=vpAJ0s5S2t0",
-   "status": "pending",
+   "status": "resolved",
    "title": "Bootstrap Tutorial In Hindi",
    "author": "CodeWithHarry",
    "url": "https://www.youtube.com/watch?v=vpAJ0s5S2t0",
@@ -9217,7 +9463,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLu71SKxNbfoBuX3f4EOACle2y-tRC5Q37",
@@ -9307,7 +9555,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLvN7nvnjkvpQribRyQ4r0FYZxKsPLGciy",
-   "status": "pending",
+   "status": "resolved",
    "title": "React Native Tutorial In Hindi - 2023",
    "author": "Code Diggers",
    "url": "https://www.youtube.com/playlist?list=PLvN7nvnjkvpQribRyQ4r0FYZxKsPLGciy",
@@ -9331,11 +9579,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLwGdqUZWnOp354xMD8u0hxX-1qmCvfLiY",
-   "status": "pending",
+   "status": "resolved",
    "title": "React Native Tutorial in Hindi 2022",
    "author": "Thapa Technical",
    "url": "https://www.youtube.com/playlist?list=PLwGdqUZWnOp354xMD8u0hxX-1qmCvfLiY",
@@ -9359,11 +9609,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/watch?v=_tCY-c-sPZc",
-   "status": "pending",
+   "status": "resolved",
    "title": "Linux Tutorial For Beginners in Hindi",
    "author": "CodeWithHarry",
    "url": "https://www.youtube.com/watch?v=_tCY-c-sPZc",
@@ -9387,7 +9639,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLYwpaL_SFmcBhOEPwf5cFwqo5B-cP9G4P",
@@ -9418,7 +9672,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLQDioScEMUhkcqbgJ4ap2k4zg3sT_-Bbc",
-   "status": "pending",
+   "status": "resolved",
    "title": "MongoDB Tutorial in Hindi 2022",
    "author": "Programming Experience",
    "url": "https://www.youtube.com/playlist?list=PLQDioScEMUhkcqbgJ4ap2k4zg3sT_-Bbc",
@@ -9442,7 +9696,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PL0b6OzIxLPbyrzCMJOFzLnf_-_5E_dkzs",
@@ -9474,7 +9730,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PL4_As-_ROQH2OIE5uILfodqSNQzUfAqFs",
-   "status": "pending",
+   "status": "resolved",
    "title": "Codeigniter 4 Tutorial in Hindi",
    "author": "Cs Krish",
    "url": "https://www.youtube.com/playlist?list=PL4_As-_ROQH2OIE5uILfodqSNQzUfAqFs",
@@ -9498,11 +9754,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLwgFb6VsUj_lQTpQKDtLXKXElQychT_2j",
-   "status": "pending",
+   "status": "resolved",
    "title": "Complete Python Tutorial in Hindi (2020)",
    "author": "Harshit Vashisth",
    "url": "https://www.youtube.com/playlist?list=PLwgFb6VsUj_lQTpQKDtLXKXElQychT_2j",
@@ -9526,7 +9784,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLHjOos34ty4GYwKO-CFTdJKfVNd50tajF",
@@ -9590,7 +9850,7 @@
   },
   {
    "key": "youtube.com/watch?list=PLnSDvcENZlwAcFgFLD5bzt5Zh428yzQXT&v=FStwWUkW5RQ",
-   "status": "pending",
+   "status": "resolved",
    "title": "Python Tutorial For Beginners in Hindi",
    "author": "Micro Solution",
    "url": "https://www.youtube.com/watch?v=FStwWUkW5RQ&list=PLnSDvcENZlwAcFgFLD5bzt5Zh428yzQXT",
@@ -9614,7 +9874,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLBx2L_ikudBO7s6SQZaMDCtbyrjQ-04a8",
@@ -9675,7 +9937,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLYwpaL_SFmcCRFzBkZ-b92Hdg-qCUfx48",
-   "status": "pending",
+   "status": "resolved",
    "title": "R Tutorial for Beginners",
    "author": "5 Minutes Engineering",
    "url": "https://www.youtube.com/playlist?list=PLYwpaL_SFmcCRFzBkZ-b92Hdg-qCUfx48",
@@ -9699,11 +9961,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLinedj3B30sA_M0oxCRgFzPzEMX3CSfT5",
-   "status": "pending",
+   "status": "resolved",
    "title": "Rust Programming Language",
    "author": "Piyush Garg",
    "url": "https://www.youtube.com/playlist?list=PLinedj3B30sA_M0oxCRgFzPzEMX3CSfT5",
@@ -9727,11 +9991,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PL9FuOtXibFjV77w2eyil4Xzp8eooqsPp8",
-   "status": "pending",
+   "status": "resolved",
    "title": "Cryptography and network security",
    "author": "Abhishek Sharma",
    "url": "https://www.youtube.com/playlist?list=PL9FuOtXibFjV77w2eyil4Xzp8eooqsPp8",
@@ -9755,7 +10021,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLxCzCOWd7aiEed7SKZBnC6ypFDWYLRvB2",
@@ -9819,7 +10087,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLi81x6d2Os_8Sa8HifiFruWK6wmgG3Wrg",
-   "status": "pending",
+   "status": "resolved",
    "title": "System Analysis and Design",
    "author": "Gursimran Singh Dhillon",
    "url": "https://www.youtube.com/playlist?list=PLi81x6d2Os_8Sa8HifiFruWK6wmgG3Wrg",
@@ -9843,11 +10111,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLjpp5kBQLNTTEggPfaWMAL_yv7FYiBClc",
-   "status": "pending",
+   "status": "resolved",
    "title": "WordPress Tutorials in Hindi",
    "author": "Tech Gun",
    "url": "https://www.youtube.com/playlist?list=PLjpp5kBQLNTTEggPfaWMAL_yv7FYiBClc",
@@ -9871,7 +10141,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLZS-MHyEIRo7-RC_-hkL9gu0_ofABw862",
@@ -9905,7 +10177,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLFIM0718LjIVknj6sgsSceMqlq242-jNf",
-   "status": "pending",
+   "status": "resolved",
    "title": "GIT & GITHUB",
    "author": "Sandhika Galih, Web Programming UNPAS",
    "url": "https://www.youtube.com/playlist?list=PLFIM0718LjIVknj6sgsSceMqlq242-jNf",
@@ -9929,11 +10201,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PL-CtdCApEFH_lYGV8hxqjtKmFA_xeLupq",
-   "status": "pending",
+   "status": "resolved",
    "title": "Git Tutorial - Bahasa Indonesia",
    "author": "Eko Kurniawan Khannedy, Programmer Zaman Now",
    "url": "https://www.youtube.com/playlist?list=PL-CtdCApEFH_lYGV8hxqjtKmFA_xeLupq",
@@ -9957,11 +10231,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PL-CtdCApEFH-0i9dzMzLw6FKVrFWv3QvQ",
-   "status": "pending",
+   "status": "resolved",
    "title": "Golang Tutorial - Bahasa Indonesia",
    "author": "Eko Kurniawan Khannedy, Programmer Zaman Now",
    "url": "https://www.youtube.com/playlist?list=PL-CtdCApEFH-0i9dzMzLw6FKVrFWv3QvQ",
@@ -9985,7 +10261,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLFIM0718LjIXmbwX0dEsoRVX-PC16vmuw",
@@ -10049,7 +10327,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PL0-7Xi0GB3teW5TsBQmD2MzLU5ryjXkVE",
-   "status": "pending",
+   "status": "resolved",
    "title": "HTML5 Canvas",
    "author": "Idr Corner",
    "url": "https://www.youtube.com/playlist?list=PL0-7Xi0GB3teW5TsBQmD2MzLU5ryjXkVE",
@@ -10073,7 +10351,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLZS-MHyEIRo6V4_vk1s1NcM2HoW5KFG7i",
@@ -10107,7 +10387,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PL-CtdCApEFH-p_Q2GyK4K3ORoAT0Yt7CX",
-   "status": "pending",
+   "status": "resolved",
    "title": "JAVA TUTORIAL - BAHASA INDONESIA",
    "author": "Eko Kurniawan Khannedy, Programmer Zaman Now",
    "url": "https://www.youtube.com/playlist?list=PL-CtdCApEFH-p_Q2GyK4K3ORoAT0Yt7CX",
@@ -10131,11 +10411,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PL2O3HdJI4voGs6CiEUPXwt1fhLLqu30E_",
-   "status": "pending",
+   "status": "resolved",
    "title": "Belajar MySQL",
    "author": "Indonesia Belajar",
    "url": "https://www.youtube.com/playlist?list=PL2O3HdJI4voGs6CiEUPXwt1fhLLqu30E_",
@@ -10159,7 +10441,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "codesaya.com/python",
@@ -10193,7 +10477,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLrEMgOSrS_3cFJpM2gdw8EGFyRBZOyAKY",
-   "status": "pending",
+   "status": "resolved",
    "title": "Corso di programmazione in C",
    "author": "Salvatore Sanfilippo",
    "url": "https://www.youtube.com/playlist?list=PLrEMgOSrS_3cFJpM2gdw8EGFyRBZOyAKY",
@@ -10217,7 +10501,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "freecodecamp.org/japanese",
@@ -10455,7 +10741,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLBKJGko2JEdG8FUKu2hUF6K7irvbT8hIM",
-   "status": "pending",
+   "status": "resolved",
    "title": "React js malayalam tutorial",
    "author": "Tintu Vlogger",
    "url": "https://youtube.com/playlist?list=PLBKJGko2JEdG8FUKu2hUF6K7irvbT8hIM",
@@ -10479,11 +10765,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLI74-7rtCb9BRUw6JzCm_wwLdQJc3jSwO",
-   "status": "pending",
+   "status": "resolved",
    "title": "Computer Networks - S5",
    "author": "Eduline CSE Knowledge Sharing Platform",
    "url": "https://www.youtube.com/playlist?list=PLI74-7rtCb9BRUw6JzCm_wwLdQJc3jSwO",
@@ -10507,7 +10795,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLwe8bwPXjlLveEHvTbKMXJOPkFdXnu4xi",
@@ -10571,7 +10861,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLNUHhIfQzCNcVcVbMDI8jmjxbZ9u3QSUY",
-   "status": "pending",
+   "status": "resolved",
    "title": "Database Management System",
    "author": "Dnyaneshwar Cholke",
    "url": "https://youtube.com/playlist?list=PLNUHhIfQzCNcVcVbMDI8jmjxbZ9u3QSUY",
@@ -10595,7 +10885,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLckS_N3kOwFH-GCqCd6i-vPo-Z75DcOnc",
@@ -10683,7 +10975,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLp9WLfHXxbccTjbdEqf79zE5eJ9n6aaPW",
-   "status": "pending",
+   "status": "resolved",
    "title": "Kurs Java od podstaw (2024)",
    "author": "Jak nauczyć się programowania",
    "url": "https://www.youtube.com/playlist?list=PLp9WLfHXxbccTjbdEqf79zE5eJ9n6aaPW",
@@ -10707,7 +10999,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PL_dDQ_G9rdI6dQsDkwqSQyAeXY3uUrWzp",
@@ -10876,7 +11170,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLCUSYmPGwekcXnzf6_UtgRM0OsOEGoiG_",
-   "status": "pending",
+   "status": "resolved",
    "title": "Estrutura de Dados com Java",
    "author": "Matheus Leandro Ferreira",
    "url": "https://www.youtube.com/playlist?list=PLCUSYmPGwekcXnzf6_UtgRM0OsOEGoiG_",
@@ -10900,7 +11194,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PL3HEMC6Di0YwaP7p4G2CVkU9pGtmr47--",
@@ -10964,7 +11260,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLPs3nlHFeKTr-aDDvUxU971rPSVTyQ6Bn",
-   "status": "pending",
+   "status": "resolved",
    "title": "Curso de Kotlin 2020 \\| Básico",
    "author": "Douglas Motta",
    "url": "https://www.youtube.com/playlist?list=PLPs3nlHFeKTr-aDDvUxU971rPSVTyQ6Bn",
@@ -10988,7 +11284,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLHz_AreHm4dlIXleu20uwPWFOSswqLYbV",
@@ -11052,7 +11350,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLsGmTzb4NxK3r0_sMLyHKaYX97tPN2QPm",
-   "status": "pending",
+   "status": "resolved",
    "title": "Programação para Iniciantes",
    "author": "LuizTools",
    "url": "https://www.youtube.com/playlist?list=PLsGmTzb4NxK3r0_sMLyHKaYX97tPN2QPm",
@@ -11076,7 +11374,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLesCEcYj003QxPQ4vTXkt22-E11aQvoVj",
@@ -11377,7 +11677,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLqeCu_1ZdDl63h6YR3QsxcGOB7yDS7i3b",
-   "status": "pending",
+   "status": "resolved",
    "title": "Object Oriented Programming",
    "author": "LankaDroid Programming Kuppiya",
    "url": "https://youtube.com/playlist?list=PLqeCu_1ZdDl63h6YR3QsxcGOB7yDS7i3b",
@@ -11401,7 +11701,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?feature=shared&list=PL68g11dFe-_VDZNEjp3E4lD_OWaEEj0PY",
@@ -11495,7 +11797,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLmAmHQ-_5ySx_dXmOwSuGGGyE8XsbYT0n",
-   "status": "pending",
+   "status": "resolved",
    "title": "Cryptography & Network security",
    "author": "Trouble",
    "url": "https://www.youtube.com/playlist?list=PLmAmHQ-_5ySx_dXmOwSuGGGyE8XsbYT0n",
@@ -11519,11 +11821,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PL1eBtGPYeYXXVme45jaTpG3RiRYyPbGoT",
-   "status": "pending",
+   "status": "resolved",
    "title": "Cryptography & Network security",
    "author": "Won the ARREARS",
    "url": "https://www.youtube.com/playlist?list=PL1eBtGPYeYXXVme45jaTpG3RiRYyPbGoT",
@@ -11547,7 +11851,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLYM2_EX_xVvX7_AmNY-Deacp3rT3MIXnE",
@@ -11578,7 +11884,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLUGtexIdLo5iGD_0Ds5-a-itWxMCF8r0E",
-   "status": "pending",
+   "status": "resolved",
    "title": "Flutter Tamil Tutorial 2021",
    "author": "Theory Or Practical",
    "url": "https://www.youtube.com/playlist?list=PLUGtexIdLo5iGD_0Ds5-a-itWxMCF8r0E",
@@ -11602,11 +11908,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLIFRUdRwOM08fR11AtNx674tXpUmgy7lD",
-   "status": "pending",
+   "status": "resolved",
    "title": "Java Programming in Tamil",
    "author": "SANTRA TECHSPOT",
    "url": "https://www.youtube.com/playlist?list=PLIFRUdRwOM08fR11AtNx674tXpUmgy7lD",
@@ -11630,7 +11938,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLYM2_EX_xVvWA3nMtsoLclwDtVS_rLk6O",
@@ -11661,7 +11971,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PL3uLubnzL2TnWzEtapD1w5ypl8tMR9N08",
-   "status": "pending",
+   "status": "resolved",
    "title": "Machine Learning In Tamil",
    "author": "Shriram Vasudevan",
    "url": "https://www.youtube.com/playlist?list=PL3uLubnzL2TnWzEtapD1w5ypl8tMR9N08",
@@ -11685,11 +11995,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLJtSFa-YIedYu2QfQaHJJBLT096RxtMHD",
-   "status": "pending",
+   "status": "resolved",
    "title": "Machine Learning in Tamil",
    "author": "Majaa Matrix",
    "url": "https://www.youtube.com/playlist?list=PLJtSFa-YIedYu2QfQaHJJBLT096RxtMHD",
@@ -11713,11 +12025,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLOmHrZkA584-YEDX_2CMGnY2Xvj6B4Lf-",
-   "status": "pending",
+   "status": "resolved",
    "title": "Machine Learning in Tamil",
    "author": "4G Silver Academy தமிழ்",
    "url": "https://www.youtube.com/playlist?list=PLOmHrZkA584-YEDX_2CMGnY2Xvj6B4Lf-",
@@ -11741,11 +12055,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PL5itdT07Pm8wxRaPWljPntnBmnOs4ExDM",
-   "status": "pending",
+   "status": "resolved",
    "title": "Machine Learning in Tamil",
    "author": "Nithya Duraisamy",
    "url": "https://youtube.com/playlist?list=PL5itdT07Pm8wxRaPWljPntnBmnOs4ExDM",
@@ -11769,7 +12085,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PL7BQ4lqtgECTVwBbEjQ63FPx76WYDbiwh&si=PxoLxQoXVCqi1zav",
@@ -12095,7 +12413,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLyyEwPZh6aHpCAaG6dot5xXrlEK73oF4J",
-   "status": "pending",
+   "status": "resolved",
    "title": "Natural Language Processing 2023",
    "author": "อรรถพล ธำรงรัตนฤทธิ์",
    "url": "https://www.youtube.com/playlist?list=PLyyEwPZh6aHpCAaG6dot5xXrlEK73oF4J",
@@ -12119,7 +12437,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLKnjBHu2xXNPkeQtMOJczzEO6LK5OV35K",
@@ -12271,7 +12591,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLejKBGxF74J7pEMNf4hAJkssDSef73H7c",
-   "status": "pending",
+   "status": "resolved",
    "title": "Python Tutorial For Beginners",
    "author": "Cyber Warriors",
    "url": "https://www.youtube.com/playlist?list=PLejKBGxF74J7pEMNf4hAJkssDSef73H7c",
@@ -12295,11 +12615,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLn9lhDYvf_3FDMIcSTSuXZIAB1NJuPuaS",
-   "status": "pending",
+   "status": "resolved",
    "title": "Lập trình Android cơ bản - v2022",
    "author": "Anh Nguyen Ngoc",
    "url": "https://www.youtube.com/playlist?list=PLn9lhDYvf_3FDMIcSTSuXZIAB1NJuPuaS",
@@ -12323,7 +12645,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLE9xJNSB3lTFBf2zj0Mp4gBhGqSDJxj0z",
@@ -12442,7 +12766,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLux-_phi0Rz2TB5D16sJzy3MgOht3IlND",
-   "status": "pending",
+   "status": "resolved",
    "title": "Ngôn Ngữ Lập Trình C",
    "author": "28tech",
    "url": "https://www.youtube.com/playlist?list=PLux-_phi0Rz2TB5D16sJzy3MgOht3IlND",
@@ -12466,11 +12790,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLzQuu4-Qxlh6xm5_uswCkfkudKs00dsNK",
-   "status": "pending",
+   "status": "resolved",
    "title": "Khóa học Lập trình C++ từ cơ bản đến nâng cao",
    "author": "Học Công Nghệ",
    "url": "https://www.youtube.com/playlist?list=PLzQuu4-Qxlh6xm5_uswCkfkudKs00dsNK",
@@ -12494,11 +12820,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLjnaYcKy3HzOq4SkNVvXQ1FaXk9QlEkaq",
-   "status": "pending",
+   "status": "resolved",
    "title": "Lập trình C++ từ cơ bản tới nâng cao",
    "author": "Minh Quang",
    "url": "https://www.youtube.com/playlist?list=PLjnaYcKy3HzOq4SkNVvXQ1FaXk9QlEkaq",
@@ -12522,11 +12850,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLanHRxSQZoQEs0ApO55id4KGyXUjPReQA",
-   "status": "pending",
+   "status": "resolved",
    "title": "Lập trình Dart",
    "author": "Coder Studio",
    "url": "https://www.youtube.com/playlist?list=PLanHRxSQZoQEs0ApO55id4KGyXUjPReQA",
@@ -12550,11 +12880,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLFcgubjtcw5U-Y6z1gpR02ebF-jyLoyga",
-   "status": "pending",
+   "status": "resolved",
    "title": "Flutter Tutorial 2021 for Beginners: English App \\| Flutter Lab",
    "author": "200Lab",
    "url": "https://www.youtube.com/playlist?list=PLFcgubjtcw5U-Y6z1gpR02ebF-jyLoyga",
@@ -12578,7 +12910,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLl4nkmb3a8w1cnIhegAj5_mE8w_mbYvY4",
@@ -12730,7 +13064,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLjjB_k3ljmLRu_Xvtq7pxOEhgikS6xonm",
-   "status": "pending",
+   "status": "resolved",
    "title": "Học jQuery từ cơ bản đến nâng cao",
    "author": "Ngọc Hoàng IT",
    "url": "https://www.youtube.com/playlist?list=PLjjB_k3ljmLRu_Xvtq7pxOEhgikS6xonm",
@@ -12754,7 +13088,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLJz8fm2GRwfX7ZbZGuOSpsdQ1BBdzsPeN",
@@ -12993,7 +13329,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLFoXG6w6FhAp8WtQ7GicFWfILjdegaNET",
-   "status": "pending",
+   "status": "resolved",
    "title": "Học Ruby on Rails Căn Bản",
    "author": "Luân Nguyễn Thành",
    "url": "https://www.youtube.com/playlist?list=PLFoXG6w6FhAp8WtQ7GicFWfILjdegaNET",
@@ -13017,7 +13353,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLbVzvoeVj6gTQvZq46tqqvDQ8d5WZbBPT",
@@ -13048,7 +13386,7 @@
   },
   {
    "key": "codehub.com.vn/Hoc-SQL",
-   "status": "pending",
+   "status": "resolved",
    "title": "Học SQL Cơ Bản",
    "author": "Codehub",
    "url": "https://www.codehub.com.vn/Hoc-SQL",
@@ -13072,7 +13410,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLiyVagO7GfBEOReFCMbcffzkgfWaGl-AN",
@@ -13161,7 +13501,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PL33lvabfss1xyYt5jGWqGlITZQCrNwHd6",
-   "status": "pending",
+   "status": "resolved",
    "title": "Học Lập Trình Game Unity3D - Doge Game",
    "author": "K team",
    "url": "https://www.youtube.com/playlist?list=PL33lvabfss1xyYt5jGWqGlITZQCrNwHd6",
@@ -13185,11 +13525,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PL33lvabfss1x9P0eiUcr8f-3g2mG-PNTz",
-   "status": "pending",
+   "status": "resolved",
    "title": "Học Lập Trình Game Unity3D - Flappy Bird",
    "author": "K team",
    "url": "https://www.youtube.com/playlist?list=PL33lvabfss1x9P0eiUcr8f-3g2mG-PNTz",
@@ -13213,11 +13555,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PL33lvabfss1zGxMf1P-ReSoOoFN7L_jo0",
-   "status": "pending",
+   "status": "resolved",
    "title": "Học Lập Trình Game Unity3D - Zombie Hunter",
    "author": "K team",
    "url": "https://www.youtube.com/playlist?list=PL33lvabfss1zGxMf1P-ReSoOoFN7L_jo0",
@@ -13241,7 +13585,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/playlist?list=PLv6GftO355As7yY0I6-fDZOHKatBjq9jI",
@@ -13389,7 +13735,7 @@
   },
   {
    "key": "youtube.com/playlist?list=PLZVwXPbHD1KMsiA7ahRSbIwS3QMsQ0SbL",
-   "status": "pending",
+   "status": "resolved",
    "title": "Domain-Driven Design",
    "author": "Codely.TV",
    "url": "https://www.youtube.com/playlist?list=PLZVwXPbHD1KMsiA7ahRSbIwS3QMsQ0SbL",
@@ -13413,7 +13759,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "anchor.fm/radiojadi",
@@ -13498,7 +13846,7 @@
   },
   {
    "key": "geeksforgeeks.org/angular-cheat-sheet-a-basic-guide-to-angular",
-   "status": "pending",
+   "status": "resolved",
    "title": "Angular Cheat Sheet – A Basic Guide to Angular",
    "author": "GeeksforGeeks",
    "url": "https://www.geeksforgeeks.org/angular-cheat-sheet-a-basic-guide-to-angular/",
@@ -13522,7 +13870,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "sites.ualberta.ca/~ygu/courses/geoph624/codes/C.CheatSheet.pdf",
@@ -13757,7 +14107,7 @@
   },
   {
    "key": "medium.com/edureka/ansible-cheat-sheet-guide-5fe615ad65c0",
-   "status": "pending",
+   "status": "resolved",
    "title": "Ansible Cheat Sheet — A DevOps Quick Start Guide",
    "author": "edureka",
    "url": "https://medium.com/edureka/ansible-cheat-sheet-guide-5fe615ad65c0",
@@ -13781,11 +14131,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "low-orbit.net/docker-cheat-sheet",
-   "status": "pending",
+   "status": "resolved",
    "title": "Docker Cheat Sheet",
    "author": "Anthony Rioux, Low Orbit Flux",
    "url": "https://low-orbit.net/docker-cheat-sheet",
@@ -13809,11 +14161,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "docker.com/wp-content/uploads/2022/03/docker-cheat-sheet.pdf",
-   "status": "pending",
+   "status": "resolved",
    "title": "Docker Cheat Sheet",
    "author": "Docker Inc., Solomon Hykes",
    "url": "https://web.archive.org/web/20220925022529/https://www.docker.com/wp-content/uploads/2022/03/docker-cheat-sheet.pdf",
@@ -13837,11 +14191,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "intellipaat.com/blog/tutorial/devops-tutorial/docker-cheat-sheet",
-   "status": "pending",
+   "status": "resolved",
    "title": "Docker Cheat Sheet",
    "author": "IntelliPaat",
    "url": "https://intellipaat.com/blog/tutorial/devops-tutorial/docker-cheat-sheet/",
@@ -13865,11 +14221,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "swissarmydevops.com/wp-content/uploads/2021/02/Docker_Cheat_Sheet-2.pdf",
-   "status": "pending",
+   "status": "resolved",
    "title": "Docker Cheat Sheet",
    "author": "Nikko Pedersen, Swiss Army DevOps",
    "url": "https://web.archive.org/web/20210516172426/https://swissarmydevops.com/wp-content/uploads/2021/02/Docker_Cheat_Sheet-2.pdf",
@@ -13893,11 +14251,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "github.com/wsargent/docker-cheat-sheet",
-   "status": "pending",
+   "status": "resolved",
    "title": "Docker Cheat Sheet",
    "author": "Will Sargent, et al",
    "url": "https://github.com/wsargent/docker-cheat-sheet",
@@ -13921,11 +14281,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "cheatgrid.com/containers-orchestration/0119-docker-cheat-sheet",
-   "status": "pending",
+   "status": "resolved",
    "title": "Docker Cheat Sheet",
    "author": "CheatGrid",
    "url": "https://www.cheatgrid.com/containers-orchestration/0119-docker-cheat-sheet",
@@ -13949,11 +14311,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "kapeli.com/cheat_sheets/Docker.docset/Contents/Resources/Documents/index",
-   "status": "pending",
+   "status": "resolved",
    "title": "Docker Cheat Sheet - Kapeli",
    "author": "Bogdan Popescu",
    "url": "https://kapeli.com/cheat_sheets/Docker.docset/Contents/Resources/Documents/index",
@@ -13977,11 +14341,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "geeksforgeeks.org/docker-cheat-sheet",
-   "status": "pending",
+   "status": "resolved",
    "title": "Docker Cheat Sheet : Complete Guide (2024)",
    "author": "Geeksforgeeks",
    "url": "https://www.geeksforgeeks.org/docker-cheat-sheet",
@@ -14005,11 +14371,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "dockerlux.github.io/pdf/cheat-sheet.pdf",
-   "status": "pending",
+   "status": "resolved",
    "title": "Docker Cheat Sheet (v1)",
    "author": "Gildas Cuisinier, Docker Meetup Luxembourg",
    "url": "https://dockerlux.github.io/pdf/cheat-sheet.pdf",
@@ -14033,11 +14401,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "dockerlux.github.io/pdf/cheat-sheet-v2.pdf",
-   "status": "pending",
+   "status": "resolved",
    "title": "Docker Cheat Sheet (v2)",
    "author": "Gildas Cuisinier, Docker Meetup Luxembourg",
    "url": "https://dockerlux.github.io/pdf/cheat-sheet-v2.pdf",
@@ -14061,7 +14431,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "vishnuch.tech/docker-cheatsheet",
@@ -14182,7 +14554,7 @@
   },
   {
    "key": "spacelift.io/blog/kubernetes-cheat-sheet",
-   "status": "pending",
+   "status": "resolved",
    "title": "Kubernetes Cheat Sheet – 15 Kubectl Commands & Objects",
    "author": "Spacelift",
    "url": "https://spacelift.io/blog/kubernetes-cheat-sheet",
@@ -14206,7 +14578,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "datadisk.co.uk/html_docs/puppet/puppet_cheatsheet.html",
@@ -14300,7 +14674,7 @@
   },
   {
    "key": "about.gitlab.com/images/press/git-cheat-sheet.pdf",
-   "status": "pending",
+   "status": "resolved",
    "title": "Git Cheat Sheet",
    "author": "GitLab",
    "url": "https://web.archive.org/web/20260629021617/https://about.gitlab.com/images/press/git-cheat-sheet.pdf",
@@ -14324,11 +14698,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "git.jk.gs",
-   "status": "pending",
+   "status": "resolved",
    "title": "Git Cheat Sheet",
    "author": "Jan Krüger",
    "url": "http://git.jk.gs",
@@ -14352,7 +14728,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "jan-krueger.net/wordpress/wp-content/uploads/2007/09/git-cheat-sheet-v2.zip",
@@ -14383,7 +14761,7 @@
   },
   {
    "key": "atlassian.com/git/tutorials/atlassian-git-cheatsheet",
-   "status": "pending",
+   "status": "resolved",
    "title": "Git cheat sheet",
    "author": "Atlassian",
    "url": "https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet",
@@ -14407,11 +14785,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "programmingwithmosh.com/wp-content/uploads/2020/09/Git-Cheat-Sheet.pdf",
-   "status": "pending",
+   "status": "resolved",
    "title": "Git Cheat Sheet",
    "author": "Moshfegh Hamedani",
    "url": "https://web.archive.org/web/20230816231123/https://programmingwithmosh.com/wp-content/uploads/2020/09/Git-Cheat-Sheet.pdf",
@@ -14435,11 +14815,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "geeksforgeeks.org/git/git-cheat-sheet",
-   "status": "pending",
+   "status": "resolved",
    "title": "Git Cheat Sheet",
    "author": "Geeksforgeeks",
    "url": "https://www.geeksforgeeks.org/git/git-cheat-sheet",
@@ -14463,11 +14845,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "learn.webterm.app/en/cheatsheet/git",
-   "status": "pending",
+   "status": "resolved",
    "title": "Git Cheat Sheet",
    "author": "WebTerm Learn",
    "url": "https://learn.webterm.app/en/cheatsheet/git",
@@ -14491,11 +14875,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "cheatsheetseries.owasp.org/cheatsheets/GraphQL_Cheat_Sheet.html",
-   "status": "pending",
+   "status": "resolved",
    "title": "GraphQL Cheat Sheet",
    "author": "Jim Manico, Jakub Maćkowski",
    "url": "https://cheatsheetseries.owasp.org/cheatsheets/GraphQL_Cheat_Sheet.html",
@@ -14519,11 +14905,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "simplecheatsheet.com/tag/graphql-cheat-sheet",
-   "status": "pending",
+   "status": "resolved",
    "title": "GraphQL Cheat Sheet",
    "author": "Simple Cheat Sheet",
    "url": "https://simplecheatsheet.com/tag/graphql-cheat-sheet",
@@ -14547,7 +14935,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "codewithharry.com/blogpost/css-cheatsheet",
@@ -14665,7 +15055,7 @@
   },
   {
    "key": "vim.rtorr.com",
-   "status": "pending",
+   "status": "resolved",
    "title": "Vim Cheat Sheet",
    "author": "Richard Torruellas",
    "url": "https://vim.rtorr.com",
@@ -14689,11 +15079,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "learn.webterm.app/en/cheatsheet/vim",
-   "status": "pending",
+   "status": "resolved",
    "title": "Vim Cheat Sheet",
    "author": "WebTerm Learn",
    "url": "https://learn.webterm.app/en/cheatsheet/vim",
@@ -14717,11 +15109,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "code.visualstudio.com/shortcuts/keyboard-shortcuts-linux.pdf",
-   "status": "pending",
+   "status": "resolved",
    "title": "Visual Studio Code: Keyboard shortcuts for Linux",
    "author": "Visual Studio Code",
    "url": "https://code.visualstudio.com/shortcuts/keyboard-shortcuts-linux.pdf",
@@ -14745,11 +15139,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "code.visualstudio.com/shortcuts/keyboard-shortcuts-macos.pdf",
-   "status": "pending",
+   "status": "resolved",
    "title": "Visual Studio Code: Keyboard shortcuts for macOS",
    "author": "Visual Studio Code",
    "url": "https://code.visualstudio.com/shortcuts/keyboard-shortcuts-macos.pdf",
@@ -14773,11 +15169,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf",
-   "status": "pending",
+   "status": "resolved",
    "title": "Visual Studio Code: Keyboard shortcuts for Windows",
    "author": "Visual Studio Code",
    "url": "https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf",
@@ -14801,11 +15199,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "edureka.co/blog/cheatsheets/java-cheat-sheet",
-   "status": "pending",
+   "status": "resolved",
    "title": "Java Cheat Sheet",
    "author": "Edureka",
    "url": "https://www.edureka.co/blog/cheatsheets/java-cheat-sheet",
@@ -14829,7 +15229,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "codecademy.com/learn/introduction-to-javascript/modules/learn-javascript-introduction/cheatsheet",
@@ -14950,7 +15352,7 @@
   },
   {
    "key": "geeksforgeeks.org/jquery-cheat-sheet-a-basic-guide-to-jquery",
-   "status": "pending",
+   "status": "resolved",
    "title": "jQuery Cheat Sheet – A Basic Guide to jQuery",
    "author": "GeeksforGeeks",
    "url": "https://www.geeksforgeeks.org/jquery-cheat-sheet-a-basic-guide-to-jquery",
@@ -14974,7 +15376,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "codecademy.com/learn/learn-node-js/modules/intro-to-node-js/cheatsheet",
@@ -15065,7 +15469,7 @@
   },
   {
    "key": "websitesetup.org/php-cheat-sheet",
-   "status": "pending",
+   "status": "resolved",
    "title": "PHP Cheat Sheet",
    "author": "Nick Schäferhoff, WebsiteSetup",
    "url": "https://websitesetup.org/php-cheat-sheet/",
@@ -15089,11 +15493,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "overapi.com/php",
-   "status": "pending",
+   "status": "resolved",
    "title": "PHP Cheat Sheet",
    "author": "OverAPI",
    "url": "https://overapi.com/php",
@@ -15117,11 +15523,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "quickstart.com/blog/php-cheat-sheet",
-   "status": "pending",
+   "status": "resolved",
    "title": "PHP Cheat Sheet - 2021 Edition",
    "author": "Zsolt Nagy",
    "url": "https://www.quickstart.com/blog/php-cheat-sheet/",
@@ -15145,11 +15553,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "websitesetup.org/python-cheat-sheet",
-   "status": "pending",
+   "status": "resolved",
    "title": "Python Cheat Sheet",
    "author": "WebsiteSetup",
    "url": "https://websitesetup.org/python-cheat-sheet/",
@@ -15173,11 +15583,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "pythoncheatsheet.org",
-   "status": "pending",
+   "status": "resolved",
    "title": "Python Cheat Sheet",
    "author": "Wilfredinni",
    "url": "https://www.pythoncheatsheet.org",
@@ -15201,11 +15613,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "overapi.com/python",
-   "status": "pending",
+   "status": "resolved",
    "title": "Python Cheat Sheet",
    "author": "OverAPI",
    "url": "https://overapi.com/python",
@@ -15229,11 +15643,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "zerotomastery.io/cheatsheets/python-cheat-sheet",
-   "status": "pending",
+   "status": "resolved",
    "title": "Python Cheat Sheet",
    "author": "ZeroToMastery",
    "url": "https://zerotomastery.io/cheatsheets/python-cheat-sheet/",
@@ -15257,11 +15673,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "cheatgrid.com/programming-languages/0004-python-cheat-sheet",
-   "status": "pending",
+   "status": "resolved",
    "title": "Python Cheat Sheet",
    "author": "CheatGrid",
    "url": "https://www.cheatgrid.com/programming-languages/0004-python-cheat-sheet",
@@ -15285,11 +15703,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "geeksforgeeks.org/python-cheat-sheet",
-   "status": "pending",
+   "status": "resolved",
    "title": "Python Cheat sheet (2025)",
    "author": "GeeksforGeeks",
    "url": "https://www.geeksforgeeks.org/python-cheat-sheet",
@@ -15313,11 +15733,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "ehmatthes.github.io/pcc_2e/cheat_sheets/cheat_sheets",
-   "status": "pending",
+   "status": "resolved",
    "title": "Python Crash Course Cheatsheet (2nd Edition)",
    "author": "Eric Matthes",
    "url": "https://ehmatthes.github.io/pcc_2e/cheat_sheets/cheat_sheets/",
@@ -15341,11 +15763,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "ehmatthes.github.io/pcc_3e/cheat_sheets",
-   "status": "pending",
+   "status": "resolved",
    "title": "Python Crash Course Cheatsheet (3rd Edition)",
    "author": "Eric Matthes",
    "url": "https://ehmatthes.github.io/pcc_3e/cheat_sheets/",
@@ -15369,11 +15793,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "datacamp.com/cheat-sheet/python-for-data-science-a-cheat-sheet-for-beginners",
-   "status": "pending",
+   "status": "resolved",
    "title": "Python for Data Science - A Cheat Sheet for Beginners",
    "author": "DataCamp",
    "url": "https://www.datacamp.com/cheat-sheet/python-for-data-science-a-cheat-sheet-for-beginners",
@@ -15397,11 +15823,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "media.datacamp.com/legacy/image/upload/v1676360378/Marketing/Blog/Matplotlib_Cheat_Sheet.pdf",
-   "status": "pending",
+   "status": "resolved",
    "title": "Python for Data Science - Matplotlib Cheat Sheet",
    "author": "DataCamp",
    "url": "https://media.datacamp.com/legacy/image/upload/v1676360378/Marketing/Blog/Matplotlib_Cheat_Sheet.pdf",
@@ -15425,11 +15853,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "cheatsheetshero.com/user/all/391-fastapi-cheat-sheet.pdf",
-   "status": "pending",
+   "status": "resolved",
    "title": "FastAPI Cheat Sheet",
    "author": "CheatsheetsHero",
    "url": "https://cheatsheetshero.com/user/all/391-fastapi-cheat-sheet.pdf",
@@ -15453,11 +15883,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "media.datacamp.com/legacy/image/upload/v1676302204/Marketing/Blog/Pandas_Cheat_Sheet.pdf",
-   "status": "pending",
+   "status": "resolved",
    "title": "Python for Data Science - Pandas Basics Cheat Sheet",
    "author": "DataCamp",
    "url": "https://media.datacamp.com/legacy/image/upload/v1676302204/Marketing/Blog/Pandas_Cheat_Sheet.pdf",
@@ -15481,11 +15913,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "datacamp.com/cheat-sheet/pyspark-cheat-sheet-spark-in-python",
-   "status": "pending",
+   "status": "resolved",
    "title": "PySpark Cheat Sheet: Spark in Python",
    "author": "DataCamp",
    "url": "https://www.datacamp.com/cheat-sheet/pyspark-cheat-sheet-spark-in-python",
@@ -15509,11 +15943,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "learn.webterm.app/en/cheatsheet/linux",
-   "status": "pending",
+   "status": "resolved",
    "title": "Linux Commands Cheat Sheet",
    "author": "WebTerm Learn",
    "url": "https://learn.webterm.app/en/cheatsheet/linux",
@@ -15537,11 +15973,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "zerotomastery.io/cheatsheets/solidity-cheat-sheet",
-   "status": "pending",
+   "status": "resolved",
    "title": "Solidity Cheat Sheet",
    "author": "ZeroToMastery",
    "url": "https://zerotomastery.io/cheatsheets/solidity-cheat-sheet/",
@@ -15565,7 +16003,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "s3-us-west-2.amazonaws.com/dbshostedfiles/dbs/sql_cheat_sheet_mysql.pdf",
@@ -15599,7 +16039,7 @@
   },
   {
    "key": "zerotomastery.io/cheatsheets/sql-cheat-sheet",
-   "status": "pending",
+   "status": "resolved",
    "title": "SQL Cheat Sheet",
    "author": "ZeroToMastery",
    "url": "https://zerotomastery.io/cheatsheets/sql-cheat-sheet/",
@@ -15623,11 +16063,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "cheatgrid.com/databases/0293-sql-cheat-sheet",
-   "status": "pending",
+   "status": "resolved",
    "title": "SQL Cheat Sheet",
    "author": "CheatGrid",
    "url": "https://www.cheatgrid.com/databases/0293-sql-cheat-sheet",
@@ -15651,11 +16093,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "data36.com/wp-content/uploads/2018/12/sql-cheat-sheet-for-data-scientists-by-tomi-mester.pdf",
-   "status": "pending",
+   "status": "resolved",
    "title": "SQL Cheat Sheet by Tomi Mester",
    "author": "Tomi Mester",
    "url": "https://data36.com/wp-content/uploads/2018/12/sql-cheat-sheet-for-data-scientists-by-tomi-mester.pdf",
@@ -15679,11 +16123,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "zerotomastery.io/cheatsheets/terraform-cheat-sheet",
-   "status": "pending",
+   "status": "resolved",
    "title": "Terraform Cheat Sheet",
    "author": "ZeroToMastery",
    "url": "https://zerotomastery.io/cheatsheets/terraform-cheat-sheet/",
@@ -15707,11 +16153,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "zerotomastery.io/cheatsheets/typescript-cheat-sheet",
-   "status": "pending",
+   "status": "resolved",
    "title": "TypeScript Cheat Sheet",
    "author": "ZeroToMastery",
    "url": "https://zerotomastery.io/cheatsheets/typescript-cheat-sheet/",
@@ -15735,11 +16183,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "cheatgrid.com/programming-languages/0076-typescript-cheat-sheet",
-   "status": "pending",
+   "status": "resolved",
    "title": "TypeScript Cheat Sheet",
    "author": "CheatGrid",
    "url": "https://www.cheatgrid.com/programming-languages/0076-typescript-cheat-sheet",
@@ -15763,7 +16213,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "tutlane.com/tutorial/android",
@@ -16175,7 +16627,7 @@
   },
   {
    "key": "web.dev/learn/css",
-   "status": "pending",
+   "status": "resolved",
    "title": "Learn CSS: an evergreen CSS course and reference to level up your styling expertise",
    "author": "Andy Bell, Rachel Andrew, Una Kravets, Adam Argyle, Rob Dodson, Jiwoong Lee, et al",
    "url": "https://web.dev/learn/css/",
@@ -16199,7 +16651,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "w3schools.com/java",
@@ -16368,7 +16822,7 @@
   },
   {
    "key": "code-basics.com/languages/javascript",
-   "status": "pending",
+   "status": "resolved",
    "title": "Learn JavaScript: Online Course for Free",
    "author": "Code Basics",
    "url": "https://code-basics.com/languages/javascript",
@@ -16392,7 +16846,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "tutlane.com/tutorial/angularjs",
@@ -16795,7 +17251,7 @@
   },
   {
    "key": "runestone.academy/ns/books/published/thinkcspy/index.html",
-   "status": "pending",
+   "status": "resolved",
    "title": "How to Think Like a Computer Scientist: Learning with Python, Interactive Edition",
    "author": "Brad Miller, David Ranum",
    "url": "https://runestone.academy/ns/books/published/thinkcspy/index.html",
@@ -16819,7 +17275,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "codeshack.io/learn/python",
@@ -17090,7 +17548,7 @@
   },
   {
    "key": "cryptozombies.io/ru",
-   "status": "pending",
+   "status": "resolved",
    "title": "CryptoZombies.io",
    "author": "Ethereum DApps",
    "url": "https://cryptozombies.io/ru",
@@ -17114,7 +17572,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "w3schools.com/cs/cs_compiler.php",
@@ -18628,7 +19088,7 @@
   },
   {
    "key": "uhu.es/publicaciones?code=1252&q=libros",
-   "status": "pending",
+   "status": "resolved",
    "title": "Deep Learning",
    "author": "Isaac Pérez Borrero, Manuel E. Gegúndez Arias",
    "url": "http://www.uhu.es/publicaciones/?q=libros&code=1252",
@@ -18652,7 +19112,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "github.com/brunocascio/docker-espanol",
@@ -18824,7 +19286,7 @@
   },
   {
    "key": "fi.wikibooks.org/wiki/OpenGL",
-   "status": "pending",
+   "status": "resolved",
    "title": "OpenGL",
    "author": "Wikikirjasto",
    "url": "https://fi.wikibooks.org/wiki/OpenGL",
@@ -18848,7 +19310,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "fi.wikibooks.org/wiki/PHP",
@@ -18939,7 +19403,7 @@
   },
   {
    "key": "learnhindituts.com/php",
-   "status": "pending",
+   "status": "resolved",
    "title": "PHP Tutorials In Hindi",
    "author": "LearnHindiTuts.com",
    "url": "https://www.learnhindituts.com/php",
@@ -18963,7 +19427,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "github.com/kelasterbuka/cpp_dasar-dasar-programming",
@@ -18995,7 +19461,7 @@
   },
   {
    "key": "git-scm.com/book/id",
-   "status": "pending",
+   "status": "resolved",
    "title": "Pro Git 2nd Edition",
    "author": "Scott Chacon, Ben Straub",
    "url": "https://git-scm.com/book/id/",
@@ -19019,7 +19485,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "malasngoding.com/category/bootstrap",
@@ -19083,7 +19551,7 @@
   },
   {
    "key": "malasngoding.com/belajar-php-dasar-pengenalan-dan-kegunaan-php",
-   "status": "pending",
+   "status": "resolved",
    "title": "Belajar PHP Dasar",
    "author": "Malasngoding",
    "url": "https://www.malasngoding.com/belajar-php-dasar-pengenalan-dan-kegunaan-php/",
@@ -19107,7 +19575,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "belajar-rust.vercel.app",
@@ -19141,7 +19611,7 @@
   },
   {
    "key": "itis.pr.it/~dsacco/itis/Olimpiadi-informatica/Libri-di-testo/LinguaggioC-R&K.pdf",
-   "status": "pending",
+   "status": "resolved",
    "title": "Linguaggio C - ANSI C",
    "author": "Brian W. Kernighan, Dennis M. Ritchie",
    "url": "https://web.archive.org/web/20180920221053/http://www.itis.pr.it/~dsacco/itis/Olimpiadi-informatica/Libri-di-testo/LinguaggioC-R&K.pdf",
@@ -19165,11 +19635,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "dbdmg.polito.it/wordpress/teaching/basi-di-dati",
-   "status": "pending",
+   "status": "resolved",
    "title": "Basi di Dati",
    "author": "Apiletti e Cagliero",
    "url": "http://dbdmg.polito.it/wordpress/teaching/basi-di-dati/",
@@ -19193,7 +19665,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "vittal.it/wp-content/uploads/2019/01/golang.pdf",
@@ -19281,7 +19755,7 @@
   },
   {
    "key": "linuxjf.osdn.jp/JFdocs/Bash-Prog-Intro-HOWTO.html",
-   "status": "pending",
+   "status": "resolved",
    "title": "BASH Programming - Introduction HOW-TO",
    "author": "trl:Mike G, 千旦裕司",
    "url": "https://linuxjf.osdn.jp/JFdocs/Bash-Prog-Intro-HOWTO.html",
@@ -19305,7 +19779,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "nct9.ne.jp/m_hiroi/light/lua.html",
@@ -19973,7 +20449,7 @@
   },
   {
    "key": "pl.phptherightway.com",
-   "status": "pending",
+   "status": "resolved",
    "title": "PHP: The Right Way",
    "author": "Josh Lockhart",
    "url": "http://pl.phptherightway.com",
@@ -19997,7 +20473,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "pl.wikibooks.org/wiki/Ruby",
@@ -20088,7 +20566,7 @@
   },
   {
    "key": "github.com/bylearn/vs-code-produtividade-infinita",
-   "status": "pending",
+   "status": "resolved",
    "title": "Visual Studio Code: Produtividade infinita",
    "author": "Felipe Cabrera Ribeiro dos Santos",
    "url": "https://github.com/bylearn/VS-Code-Produtividade-Infinita",
@@ -20112,7 +20590,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "wiki.inf.ufpr.br/maziero/lib/exe/fetch.php?media=socm:socm-livro.pdf",
@@ -20146,7 +20626,7 @@
   },
   {
    "key": "mentebinaria.gitbook.io/assembly-x86",
-   "status": "pending",
+   "status": "resolved",
    "title": "Assembly x86",
    "author": "Luis Felipe, Mente Binária",
    "url": "https://mentebinaria.gitbook.io/assembly-x86/",
@@ -20170,11 +20650,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "educapes.capes.gov.br/bitstream/capes/564494/2/FASCICULO_Introducao_Banco_Dados_30_08.pdf",
-   "status": "pending",
+   "status": "resolved",
    "title": "Introdução a Banco de Dados",
    "author": "Joyce Aline de Oliveira Marins, Gracyeli Santos Souza Guarienti",
    "url": "https://educapes.capes.gov.br/bitstream/capes/564494/2/FASCICULO_Introducao_Banco_Dados_30_08.pdf",
@@ -20198,7 +20680,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "livro.descomplicandodocker.com.br",
@@ -20259,7 +20743,7 @@
   },
   {
    "key": "dca.fee.unicamp.br/cursos/PooJava/Aulas/poojava.pdf",
-   "status": "pending",
+   "status": "resolved",
    "title": "Programação Orientada a Objetos: Uma Abordagem com Java",
    "author": "Ivan Luiz Marques Ricarte",
    "url": "https://www.dca.fee.unicamp.br/cursos/PooJava/Aulas/poojava.pdf",
@@ -20283,7 +20767,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "github.com/cezaraugusto/you-dont-know-js/blob/*/async & performance/readme.md",
@@ -20503,7 +20989,7 @@
   },
   {
    "key": "do1.dr-chuck.com/pythonlearn/PT_br/pythonlearn.pdf",
-   "status": "pending",
+   "status": "resolved",
    "title": "Python Para Todos: Explorando Dados com Python 3",
    "author": "Charles Russell Severance",
    "url": "http://do1.dr-chuck.com/pythonlearn/PT_br/pythonlearn.pdf",
@@ -20527,7 +21013,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "profs.info.uaic.ro/~busaco/teach/courses/net/docs/mysql-ro.pdf",
@@ -20612,7 +21100,7 @@
   },
   {
    "key": "github.com/andrew--r/the-little-book-on-coffeescript",
-   "status": "pending",
+   "status": "resolved",
    "title": "The Little Book on CoffeeScript",
    "author": "перевод Андрея Романова",
    "url": "https://github.com/andrew--r/the-little-book-on-coffeescript",
@@ -20636,7 +21124,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "coderlessons.com/tutorials/veb-razrabotka/vyuchit-angularjs/angularjs-tutorial",
@@ -20751,7 +21241,7 @@
   },
   {
    "key": "metanit.com/java/kotlin",
-   "status": "pending",
+   "status": "resolved",
    "title": "Руководство по языку Kotlin",
    "author": "Евгений Попов",
    "url": "https://metanit.com/java/kotlin",
@@ -20775,7 +21265,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "opennet.ru/docs/RUS/perl-maslov",
@@ -21118,7 +21610,7 @@
   },
   {
    "key": "github.com/flyhigher139/git-cheat-sheet",
-   "status": "pending",
+   "status": "resolved",
    "title": "Git-Cheat-Sheet",
    "author": "flyhigher139",
    "url": "https://github.com/flyhigher139/Git-Cheat-Sheet",
@@ -21142,7 +21634,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "web.archive.org/web/20210812021003/cb.vu/unixtoolbox_zh_CN.xhtml",
@@ -21693,7 +22187,7 @@
   },
   {
    "key": "github.com/terryum/awesome-deep-learning-papers",
-   "status": "pending",
+   "status": "resolved",
    "title": "Papers (awesome list)",
    "author": "The most cited deep learning papers",
    "url": "https://github.com/terryum/awesome-deep-learning-papers#readme",
@@ -21717,7 +22211,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "youtube.com/watch?v=qiQR5rTSshw",
@@ -21748,7 +22244,7 @@
   },
   {
    "key": "scaler.com/topics/java",
-   "status": "pending",
+   "status": "resolved",
    "title": "Java Tutorial For Beginners",
    "author": "Tarun Luthra",
    "url": "https://www.scaler.com/topics/java/",
@@ -21772,11 +22268,13 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "freecodecamp.org/learn/javascript-algorithms-and-data-structures",
-   "status": "pending",
+   "status": "resolved",
    "title": "JavaScript Algorithms and Data Structures",
    "author": "freecodecamp",
    "url": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/",
@@ -21800,7 +22298,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   },
   {
    "key": "learnpython.org",
@@ -21831,7 +22331,7 @@
   },
   {
    "key": "freecodecamp.org/learn/machine-learning-with-python",
-   "status": "pending",
+   "status": "resolved",
    "title": "Machine Learning with Python",
    "author": "FreeCodeCamp",
    "url": "https://www.freecodecamp.org/learn/machine-learning-with-python",
@@ -21855,7 +22355,9 @@
     ]
    },
    "recommendation": "separate",
-   "confidence": "medium"
+   "confidence": "medium",
+   "decision": "separate",
+   "decidedBy": "user-bulk"
   }
  ]
 }
