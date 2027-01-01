@@ -21,6 +21,21 @@
   const textIdx = (t) => t.idx || (t.idx = Promise.all(t.lessons.map(async (l) => { const d = new DOMParser().parseFromString(await (await fetch(`/api/file/${t.id}/lessons/${l.file}`)).text(), 'text/html'), k = d.querySelector('[data-kw]'); return [l.file, ((k ? k.dataset.kw + ' ' : '') + d.body.textContent).replace(/\s+/g, ' ').toLowerCase()]; })).then(Object.fromEntries));
   const resetTrack = (t) => { if (!confirm(`Reset all progress in "${t.title}" (lessons, quizzes, checklists)? Other tracks are unaffected.`)) return; localStorage.removeItem(embedKey(t)); t.lessons.forEach((l) => done.delete(`${t.id}/${l.file}`)); save(); route(); toast('Track progress reset'); };
   const exportTrack = (t) => { const blob = new Blob([JSON.stringify({ app: 'learning-dashboard', track: t.id, exportedAt: new Date().toISOString(), completed: t.lessons.map((l) => l.file).filter((f) => done.has(`${t.id}/${f}`)), lessonState: embedState(t) }, null, 2)], { type: 'application/json' }), a = el('a', { href: URL.createObjectURL(blob), download: `${t.id}-progress.json` }); a.click(); URL.revokeObjectURL(a.href); };
+  // Import is merge-only: it adds progress the browser does not have yet and never overwrites or removes what it does (existing answers win, best score is the max).
+  // Accepts the old portal's "portal-progress.json" ({app:'qa-dashboard-portal', progress}) and this dashboard's own export.
+  const okPortal = (p) => p && typeof p === 'object' && ['sec', 'ck', 'quiz'].every((k) => p[k] && typeof p[k] === 'object');
+  const mergePortal = (a, b) => ({ sec: { ...b.sec, ...a.sec }, ck: Object.fromEntries([...new Set([...Object.keys(a.ck), ...Object.keys(b.ck)])].map((k) => [k, !!(a.ck[k] || b.ck[k])])), quiz: { ...b.quiz, ...a.quiz }, best: Math.max(a.best || 0, b.best || 0) });
+  const importTrack = (t, text) => {
+    let d; try { d = JSON.parse(text); } catch { return toast('Not a JSON progress file', 'error'); }
+    let inc = null, extra = {};
+    if (d && d.app === 'qa-dashboard-portal' && okPortal(d.progress)) inc = d.progress;
+    else if (d && d.app === 'learning-dashboard' && d.track === t.id && d.lessonState && typeof d.lessonState === 'object') { inc = portalOf(d.lessonState); extra = d.lessonState; }
+    if (!inc || !okPortal(inc)) return toast('Unrecognised progress file for this track', 'error');
+    const st = embedState(t); for (const k in extra) if (k !== 'qaPortal.v1' && !(k in st)) st[k] = extra[k]; // library ticks etc.: add missing keys only
+    st['qaPortal.v1'] = JSON.stringify(mergePortal(portalOf(st), inc)); localStorage.setItem(embedKey(t), JSON.stringify(st));
+    t.lessons.forEach((l) => pullSec(t, l.file)); route(); toast('Progress imported (merged, nothing overwritten)');
+  };
+  const pickImport = (t) => { const i = el('input', { type: 'file', accept: 'application/json,.json' }); i.onchange = async () => { if (i.files[0]) importTrack(t, await i.files[0].text()); }; i.click(); };
 
   function drawNav(cur) {
     nav.replaceChildren(el('div', { class: 'grp' }, 'Learning'), link('#overview', 'Overview', '', cur === 'overview'), link('#career', 'Career', '', cur === 'career'), el('div', { class: 'grp' }, 'Tracks'),
@@ -42,7 +57,7 @@
     if (t.embed && f && !t.idx) textIdx(t).then((o) => { t.idx.done = o; if (location.hash === `#track/${t.id}`) route(); }).catch(() => {});
     main.replaceChildren(el('h2', {}, t.title), el('p', { class: 'sub' }, `${pct(t)}% complete`), el('div', { class: 'bar', style: 'margin:0 0 16px' }, el('i', { style: `width:${pct(t)}%` })),
       el('h3', {}, 'Mission'), el('pre', { class: 'mission' }, t.mission), el('h3', {}, 'Lessons'),
-      t.embed ? el('div', { class: 'toolbar' }, el('button', { onclick: () => exportTrack(t) }, 'Export progress'), el('button', { onclick: () => resetTrack(t) }, 'Reset progress')) : null,
+      t.embed ? el('div', { class: 'toolbar' }, el('button', { onclick: () => exportTrack(t) }, 'Export progress'), el('button', { onclick: () => pickImport(t) }, 'Import progress'), el('button', { onclick: () => resetTrack(t) }, 'Reset progress')) : null,
       ls.length ? el('table', {}, el('thead', {}, el('tr', {}, ...['Done', 'Lesson'].map((h) => el('th', {}, h)))), el('tbody', {}, ...groupRows(t, ls).map((l) => {
         if (l.group) return el('tr', {}, el('th', { colspan: '2', scope: 'colgroup' }, l.group));
         const id = `${t.id}/${l.file}`, cb = el('input', { type: 'checkbox', 'aria-label': `Mark "${l.title}" complete`, onchange: () => { cb.checked ? done.add(id) : done.delete(id); save(); report(t, l.file, cb.checked); pushSec(t, l.file, cb.checked); drawNav(`track/${t.id}`); toast(cb.checked ? 'Marked complete' : 'Marked incomplete', 'ok'); } });
