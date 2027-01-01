@@ -49,6 +49,17 @@
     if (!kind || kind === 'overview') overview(); else if (kind === 'track' && t) trackView(t); else if ((kind === 'lesson' || kind === 'record') && t) fileView(kind, t, file); else missing();
     document.title = `${crumbs.textContent.split(' / ').pop()} · Learning Dashboard`;
   }
+  // Lesson frames are sandboxed (no storage, no popups), so interactive lessons talk to us via postMessage: they keep their own state
+  // (quiz answers, checklists) in localStorage['learning-embed:<track>'], jump to sibling lessons and open links in a new tab.
+  addEventListener('message', (e) => {
+    const f = $('iframe'), d = e.data, [kind, id] = location.hash.slice(1).split('/'), t = tracks.find((x) => x.id === id);
+    if (!f || e.source !== f.contentWindow || !d || d.embed !== 'learning' || kind !== 'lesson' || !t) return;
+    const k = `learning-embed:${t.id}`, st = () => { try { return JSON.parse(localStorage.getItem(k)) || {}; } catch { return {}; } };
+    if (d.type === 'hello') e.source.postMessage({ embed: 'learning', type: 'state', state: st() }, '*');
+    else if (d.type === 'set' || d.type === 'del') { const s = st(); d.type === 'set' ? (s[String(d.k)] = String(d.v)) : delete s[String(d.k)]; localStorage.setItem(k, JSON.stringify(s)); }
+    else if (d.type === 'go') { const l = t.lessons.find((x) => x.file.replace(/^\d+-|\.html$/g, '') === d.section); if (l) location.hash = `#lesson/${t.id}/${l.file}`; }
+    else if (d.type === 'open' && /^(https?:\/\/|\/code\/)/.test(d.url) && new URL(d.url, location.href).protocol.startsWith('http')) open(d.url, '_blank', 'noopener');
+  });
   $('#side-toggle').onclick = () => { const on = document.body.classList.toggle('nav-open'); $('#side-toggle').setAttribute('aria-expanded', String(on)); };
   q.addEventListener('input', () => { if (location.hash.startsWith('#track/')) route(); });
   addEventListener('hashchange', route);
