@@ -16,6 +16,7 @@ test('commit message check: 72-char subject and no attribution trailers', () => 
   assert.equal(problems(`${'x'.repeat(73)}\n`).length, 1);
   assert.equal(problems('Add thing\n\nCo-Authored-By: Claude <n@a.com>').length, 1);
   assert.equal(problems('Add thing\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)').length, 1);
+  assert.deepEqual(problems('## Summary\n- a very long first bullet '.padEnd(120, 'x'), { body: true }), []); assert.equal(problems('## Summary\n\nCo-' + 'Authored-By: C <c@d.e>', { body: true }).length, 1);
   assert.deepEqual(problems('Merge pull request #1 from a/b-very-long-branch-name-that-keeps-going-and-going-forever-and-ever'), []);
 });
 test('check-library passes on the committed catalog (integrity, references, queue drift)', () => {
