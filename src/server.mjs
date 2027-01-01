@@ -5,6 +5,7 @@ import { readdirSync, readFileSync, existsSync, statSync, realpathSync } from 'n
 import { join, extname, resolve, sep } from 'node:path';
 import { homedir } from 'node:os';
 import { fileURLToPath } from 'node:url';
+import { createCareer } from './career.mjs';
 
 const ROOT = resolve(fileURLToPath(import.meta.url), '..', '..');
 const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.md': 'text/markdown; charset=utf-8', '.json': 'application/json' };
@@ -21,7 +22,10 @@ export function loadTracks(base) {
   if (!existsSync(base)) return [];
   return readdirSync(base).filter((d) => SAFE.test(d) && statSync(join(base, d)).isDirectory() && existsSync(join(base, d, 'MISSION.md'))).sort().map((id) => {
     const mission = readFileSync(join(base, id, 'MISSION.md'), 'utf8');
-    return { id, title: (titleOf(mission, '.md') || id).replace(/^Mission:\s*/i, ''), mission, lessons: list(join(base, id, 'lessons'), ['.html']), records: list(join(base, id, 'learning-records'), ['.md']) };
+    const extra = {}; // optional GROUPS.json: [[groupName, [lessonFile, ...]], ...] keeps an authored learning path; lessons/qa-shim.js marks an interactive (embed) track
+    try { extra.groups = JSON.parse(readFileSync(join(base, id, 'GROUPS.json'), 'utf8')); } catch { /* flat list */ }
+    if (existsSync(join(base, id, 'lessons', 'qa-shim.js'))) extra.embed = true;
+    return { id, title: (titleOf(mission, '.md') || id).replace(/^Mission:\s*/i, ''), mission, lessons: list(join(base, id, 'lessons'), ['.html']), records: list(join(base, id, 'learning-records'), ['.md']), ...extra };
   });
 }
 
@@ -29,10 +33,17 @@ export function loadTracks(base) {
 const BLOCKED = /(^|\/)(\.git|node_modules|\.env[^/]*|[^/]*\.(pem|key|p12)|[^/]*(secret|credential)[^/]*)(\/|$)/i;
 const codePage = (name, text) => `<!doctype html><meta charset="utf-8"><title>${name}</title><style>body{margin:0;font:13px/1.5 ui-monospace,Menlo,monospace;background:#fcfcfb;color:#0b0b0b}@media(prefers-color-scheme:dark){body{background:#1a1a19;color:#fff}}h1{font:600 14px system-ui;margin:0;padding:10px 16px;border-bottom:1px solid #8884;position:sticky;top:0;background:inherit}pre{margin:0;padding:8px 0}pre span{display:block;padding:0 16px 0 64px;position:relative;white-space:pre-wrap}pre span::before{content:attr(data-n);position:absolute;left:0;width:48px;text-align:right;opacity:.5}pre span:target{background:#3987e54d}</style><h1>${name}</h1><pre>${text.split('\n').map((l, i) => `<span id="L${i + 1}" data-n="${i + 1}">${l.replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c])) || ' '}</span>`).join('')}</pre>`;
 
-export function createApp(base, { codeRoots = {} } = {}) {
+export function createApp(base, { codeRoots = {}, career = null, trustedOrigins = [] } = {}) {
   return createServer((req, res) => {
     const send = (code, body, type = 'application/json', extra = {}) => { res.writeHead(code, { 'content-type': type, 'x-content-type-options': 'nosniff', ...extra }); res.end(body); };
     const url = new URL(req.url, 'http://x');
+    if (career && url.pathname.startsWith('/api/career/')) { // career integration: JSON API; writes only from this app's own pages or the trusted Jobs origin (no cross-site posts)
+      const origin = req.headers.origin, self = `http://${req.headers.host}`;
+      if (req.method !== 'GET' && origin && origin !== self && !trustedOrigins.includes(origin)) return send(403, '{"error":"forbidden origin"}');
+      const body = () => new Promise((ok, no) => { let b = ''; req.on('data', (c) => { b += c; if (b.length > 2e6) { no(new Error('body too large')); req.destroy(); } }); req.on('end', () => { try { ok(JSON.parse(b || '{}')); } catch { no(new Error('invalid JSON')); } }); });
+      career.handle(req, res, url, send, body).catch((e) => send(500, JSON.stringify({ error: e.message })));
+      return;
+    }
     if (req.method !== 'GET') return send(405, '{"error":"method not allowed"}');
     if (url.pathname === '/api/tracks') return send(200, JSON.stringify(loadTracks(base)));
     const c = url.pathname.match(/^\/code\/([\w-]+)\/(.+)$/);
@@ -57,6 +68,6 @@ export function createApp(base, { codeRoots = {} } = {}) {
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const port = Number(process.env.PORT || 4178), base = process.env.LEARNING_DIR || join(homedir(), 'learning');
-  createApp(base, { codeRoots: { 'qa-dashboard': process.env.QA_DASHBOARD_DIR || join(homedir(), 'Documents/repos/qa-dashboard') } }).listen(port, '127.0.0.1', () => console.log(`Learning Dashboard on http://127.0.0.1:${port} (content: ${base})`));
+  const jobsUrl = process.env.JOBS_URL || 'http://127.0.0.1:8787', port = Number(process.env.PORT || 4178), base = process.env.LEARNING_DIR || join(homedir(), 'learning');
+  createApp(base, { career: createCareer({ stateDir: process.env.LEARNING_STATE_DIR || join(homedir(), '.learning-dashboard'), skillMapPath: join(ROOT, 'config', 'skill-map.json'), jobsUrl, getTracks: () => loadTracks(base) }), trustedOrigins: [jobsUrl], codeRoots: { 'qa-dashboard': process.env.QA_DASHBOARD_DIR || join(homedir(), 'Documents/repos/qa-dashboard') } }).listen(port, '127.0.0.1', () => console.log(`Learning Dashboard on http://127.0.0.1:${port} (content: ${base})`));
 }
