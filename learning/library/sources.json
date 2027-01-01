@@ -1,0 +1,254 @@
+{
+ "note": "Import registry. `repo` is the source name used for attribution and dedup. Discovery topics are never auto-imported.",
+ "sources": [
+  {
+   "id": "references-books",
+   "repo": "iamindian/References_Books",
+   "role": "books",
+   "tree": {
+    "exts": [
+     "pdf",
+     "epub"
+    ]
+   },
+   "note": "Original collection; already imported (54 entries). Re-run acts as an idempotence check."
+  },
+  {
+   "id": "free-programming-books",
+   "repo": "EbookFoundation/free-programming-books",
+   "role": "link-list",
+   "files": [
+    {
+     "path": "books/free-programming-books-subjects.md"
+    },
+    {
+     "path": "books/free-programming-books-langs.md",
+     "fallbackCategory": "Programming Languages"
+    }
+   ],
+   "listLicense": "CC-BY-4.0",
+   "note": "English files only (subjects, langs). Other-language files not imported."
+  },
+  {
+   "id": "cs-books-forthespada",
+   "repo": "forthespada/CS-Books",
+   "role": "link-list",
+   "files": [
+    {
+     "path": "README.md",
+     "mode": "cn-books"
+    }
+   ],
+   "note": "Chinese README; titles only. Third-party (Baidu) share links are intentionally not stored."
+  },
+  {
+   "id": "cs-book-iamshuaidi",
+   "repo": "iamshuaidi/CS-Book",
+   "role": "reference",
+   "self": {
+    "title": "CS-Book (Chinese CS interview study notes)",
+    "type": "study-guide",
+    "category": "Interview Prep"
+   },
+   "files": [
+    {
+     "path": "README.md"
+    }
+   ]
+  },
+  {
+   "id": "books-thisissakshi",
+   "repo": "ThisIsSakshi/Books",
+   "role": "books",
+   "tree": {
+    "exts": [
+     "pdf",
+     "rar",
+     "epub"
+    ]
+   }
+  },
+  {
+   "id": "curated-fullstack-books",
+   "repo": "haidar47x/curated-fullstack-books",
+   "role": "link-list",
+   "files": [
+    {
+     "path": "README.md",
+     "mode": "plain"
+    }
+   ]
+  },
+  {
+   "id": "cs-books-afondiel",
+   "repo": "afondiel/cs-books",
+   "role": "reference",
+   "self": {
+    "title": "afondiel/cs-books (Google Drive book collections by topic)",
+    "type": "reference",
+    "category": "Computer Science"
+   },
+   "files": []
+  },
+  {
+   "id": "cs-programming-books-pavith19",
+   "repo": "Pavith19/CS-and-Programming-Books",
+   "role": "books",
+   "tree": {
+    "exts": [
+     "pdf",
+     "epub"
+    ]
+   }
+  },
+  {
+   "id": "system-design-primer",
+   "repo": "donnemartin/system-design-primer",
+   "role": "link-list",
+   "self": {
+    "title": "The System Design Primer",
+    "type": "study-guide",
+    "category": "Architecture & System Design",
+    "url": "https://github.com/donnemartin/system-design-primer"
+   },
+   "files": [
+    {
+     "path": "README.md",
+     "defaultType": "tutorial",
+     "fallbackCategory": "Architecture & System Design"
+    }
+   ]
+  },
+  {
+   "id": "software-architecture-books",
+   "repo": "mhadidg/software-architecture-books",
+   "role": "link-list",
+   "files": [
+    {
+     "path": "README.md",
+     "fallbackCategory": "Architecture & System Design",
+     "mode": "table"
+    }
+   ]
+  },
+  {
+   "id": "awesome-database-learning",
+   "repo": "pingcap/awesome-database-learning",
+   "role": "link-list",
+   "files": [
+    {
+     "path": "README.md",
+     "defaultType": "tutorial",
+     "fallbackCategory": "Databases"
+    }
+   ]
+  },
+  {
+   "id": "security-guide-for-developers",
+   "repo": "FallibleInc/security-guide-for-developers",
+   "role": "reference",
+   "self": {
+    "title": "Security Guide for Developers",
+    "type": "study-guide",
+    "category": "Networking & Security",
+    "url": "https://github.com/FallibleInc/security-guide-for-developers"
+   },
+   "files": []
+  },
+  {
+   "id": "developer-roadmap",
+   "repo": "nilbuild/developer-roadmap",
+   "role": "roadmap",
+   "self": {
+    "title": "Developer Roadmaps (roadmap.sh)",
+    "type": "roadmap",
+    "category": "Learning Roadmaps",
+    "url": "https://roadmap.sh"
+   },
+   "dirs": {
+    "under": "roadmaps/",
+    "urlTemplate": "https://roadmap.sh/{slug}"
+   }
+  },
+  {
+   "id": "freecodecamp",
+   "repo": "freeCodeCamp/freeCodeCamp",
+   "role": "course",
+   "self": {
+    "title": "freeCodeCamp curriculum",
+    "type": "course",
+    "category": "Web & Angular",
+    "url": "https://www.freecodecamp.org/learn"
+   },
+   "note": "Curriculum registered as one course; its 17k lesson files are not individually imported."
+  },
+  {
+   "id": "awesome",
+   "repo": "sindresorhus/awesome",
+   "role": "reference",
+   "self": {
+    "title": "Awesome (curated lists of lists)",
+    "type": "reference",
+    "category": "Learning Roadmaps",
+    "url": "https://github.com/sindresorhus/awesome"
+   },
+   "files": [],
+   "note": "Registered as one reference; the ~670 linked repositories are unrelated discovery leads and are NOT imported."
+  },
+  {
+   "id": "devops-roadmap",
+   "repo": "milanm/DevOps-Roadmap",
+   "role": "roadmap",
+   "self": {
+    "title": "DevOps Roadmap",
+    "type": "roadmap",
+    "category": "DevOps & Cloud",
+    "url": "https://github.com/milanm/DevOps-Roadmap"
+   },
+   "files": [
+    {
+     "path": "README.md",
+     "defaultType": "tutorial",
+     "fallbackCategory": "DevOps & Cloud"
+    }
+   ]
+  }
+ ],
+ "discovery": [
+  {
+   "id": "topic-books",
+   "url": "https://github.com/topics/books",
+   "role": "discovery",
+   "status": "discovery-only",
+   "note": "Discovery source only; no resources imported from it."
+  },
+  {
+   "id": "topic-free-books",
+   "url": "https://github.com/topics/free-books",
+   "role": "discovery",
+   "status": "discovery-only",
+   "note": "Discovery source only; no resources imported from it."
+  },
+  {
+   "id": "topic-computer-science-books",
+   "url": "https://github.com/topics/computer-science-books",
+   "role": "discovery",
+   "status": "discovery-only",
+   "note": "Discovery source only; no resources imported from it."
+  },
+  {
+   "id": "topic-cs-books",
+   "url": "https://github.com/topics/cs-books",
+   "role": "discovery",
+   "status": "discovery-only",
+   "note": "Discovery source only; no resources imported from it."
+  },
+  {
+   "id": "topic-developer-roadmap",
+   "url": "https://github.com/topics/developer-roadmap",
+   "role": "discovery",
+   "status": "discovery-only",
+   "note": "Discovery source only; no resources imported from it."
+  }
+ ]
+}

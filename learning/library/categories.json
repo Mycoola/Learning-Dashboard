@@ -1,0 +1,363 @@
+{
+ "note": "Canonical categories. Reuse these; add aliases instead of near-duplicate names. Keyword order is priority order.",
+ "categories": [
+  {
+   "name": "Programming Languages",
+   "aliases": [
+    "programming books",
+    "languages",
+    "programming",
+    "langs"
+   ],
+   "keywords": [
+    "python",
+    "javascript",
+    "typescript",
+    "java ",
+    "golang",
+    " go ",
+    "rust",
+    "c++",
+    "ruby",
+    "php",
+    "kotlin",
+    "swift",
+    "haskell",
+    "scala",
+    "lisp",
+    "elixir",
+    "perl",
+    "clojure",
+    "erlang",
+    "scheme",
+    "fortran",
+    " r ",
+    " lua ",
+    "ocaml",
+    "f#"
+   ]
+  },
+  {
+   "name": "Computer Science",
+   "aliases": [
+    "cs",
+    "cs books",
+    "computer science books",
+    "theory"
+   ],
+   "keywords": [
+    "operating system",
+    "compiler",
+    "computer architecture",
+    "computer organization",
+    "automata",
+    "computation",
+    "distributed system",
+    "concurrency",
+    "parallel",
+    "embedded",
+    "quantum",
+    "information theory",
+    "计算机系统",
+    "操作系统"
+   ]
+  },
+  {
+   "name": "Architecture & System Design",
+   "aliases": [
+    "software architecture",
+    "system design",
+    "architecture",
+    "design patterns",
+    "domain-driven design",
+    "microservices"
+   ],
+   "keywords": [
+    "architecture",
+    "system design",
+    "design pattern",
+    "domain-driven",
+    "microservice",
+    "scalab",
+    "event sourcing",
+    "后端架构"
+   ]
+  },
+  {
+   "name": "Machine Learning & AI",
+   "aliases": [
+    "ai",
+    "artificial intelligence",
+    "ai and machine learning",
+    "ml",
+    "machine learning",
+    "deep learning",
+    "data science"
+   ],
+   "keywords": [
+    "machine learning",
+    "deep learning",
+    "neural",
+    "artificial intelligence",
+    "data science",
+    "nlp",
+    "natural language",
+    "tensorflow",
+    "pytorch",
+    "statistics",
+    "reinforcement"
+   ]
+  },
+  {
+   "name": "DevOps & Cloud",
+   "aliases": [
+    "devops",
+    "cloud",
+    "devops and cloud",
+    "sre",
+    "infrastructure"
+   ],
+   "keywords": [
+    "devops",
+    "kubernetes",
+    "docker",
+    "terraform",
+    "ansible",
+    "ci/cd",
+    "continuous delivery",
+    "aws",
+    "azure",
+    "cloud",
+    "linux",
+    "sysadmin",
+    "site reliability"
+   ]
+  },
+  {
+   "name": "Salesforce & Apex",
+   "aliases": [
+    "salesforce",
+    "apex"
+   ],
+   "keywords": [
+    "salesforce",
+    "apex",
+    "lightning",
+    "soql"
+   ]
+  },
+  {
+   "name": "QA & Test Automation",
+   "aliases": [
+    "qa",
+    "quality assurance",
+    "testing",
+    "test automation"
+   ],
+   "keywords": [
+    "test automation",
+    "selenium",
+    "quality assurance",
+    "software testing",
+    "unit test",
+    "tdd",
+    "test-driven",
+    "playwright",
+    "cypress"
+   ]
+  },
+  {
+   "name": "Claude Code & AI Agents",
+   "aliases": [
+    "claude code",
+    "ai agents",
+    "agents"
+   ],
+   "keywords": [
+    "claude",
+    "ai agent",
+    "llm",
+    "prompt engineering"
+   ]
+  },
+  {
+   "name": "Interview Prep",
+   "aliases": [
+    "career and interview preparation",
+    "interview preparation",
+    "interviews",
+    "interview"
+   ],
+   "keywords": [
+    "interview",
+    "coding challenge",
+    "faang",
+    "cracking"
+   ]
+  },
+  {
+   "name": "Career & Soft Skills",
+   "aliases": [
+    "career",
+    "soft skills"
+   ],
+   "keywords": [
+    "career",
+    "soft skill",
+    "productivity",
+    "leadership",
+    "management"
+   ]
+  },
+  {
+   "name": "Databases",
+   "aliases": [
+    "database",
+    "databases",
+    "sql",
+    "data storage"
+   ],
+   "keywords": [
+    "database",
+    "sql",
+    "mysql",
+    "postgres",
+    "nosql",
+    "mongodb",
+    "redis",
+    "transaction",
+    "storage engine",
+    "query optimi",
+    "数据库"
+   ]
+  },
+  {
+   "name": "Networking & Security",
+   "aliases": [
+    "security",
+    "networking",
+    "network",
+    "cybersecurity",
+    "cryptography"
+   ],
+   "keywords": [
+    "security",
+    "cryptograph",
+    "network",
+    "tcp",
+    "http",
+    "penetration",
+    "vulnerab",
+    "计算机网络"
+   ]
+  },
+  {
+   "name": "Web & Angular",
+   "aliases": [
+    "web development",
+    "web",
+    "frontend",
+    "front-end",
+    "angular",
+    "full stack",
+    "fullstack"
+   ],
+   "keywords": [
+    "web dev",
+    "html",
+    "css",
+    "frontend",
+    "front-end",
+    "react",
+    "angular",
+    "vue",
+    "node.js",
+    "nodejs",
+    "full stack",
+    "fullstack",
+    "web"
+   ]
+  },
+  {
+   "name": "Algorithms & Data Structures",
+   "aliases": [
+    "dsa",
+    "data structures and algorithms",
+    "algorithms",
+    "data structures",
+    "algorithm"
+   ],
+   "keywords": [
+    "algorithm",
+    "data structure",
+    "leetcode",
+    "competitive programming",
+    "数据结构"
+   ]
+  },
+  {
+   "name": "Software Engineering",
+   "aliases": [
+    "engineering",
+    "software development",
+    "software craftsmanship"
+   ],
+   "keywords": [
+    "software engineering",
+    "refactor",
+    "clean code",
+    "agile",
+    "scrum",
+    "version control",
+    "git",
+    "craftsmanship",
+    "code review",
+    "project management"
+   ]
+  },
+  {
+   "name": ".NET & C#",
+   "aliases": [
+    ".net",
+    "c#",
+    ".net core",
+    "csharp"
+   ],
+   "keywords": [
+    ".net",
+    "c#",
+    "asp.net",
+    "entity framework"
+   ]
+  },
+  {
+   "name": "Mathematics",
+   "aliases": [
+    "math",
+    "maths"
+   ],
+   "keywords": [
+    "mathematic",
+    "calculus",
+    "linear algebra",
+    "discrete",
+    "probability"
+   ]
+  },
+  {
+   "name": "Learning Roadmaps",
+   "aliases": [
+    "roadmaps",
+    "study guides",
+    "roadmap",
+    "study guide",
+    "curriculum"
+   ],
+   "keywords": [
+    "roadmap",
+    "study guide",
+    "curriculum"
+   ]
+  }
+ ]
+}

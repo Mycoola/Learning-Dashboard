@@ -4,3 +4,6 @@ node_modules/
 learning/library/books/*
 !learning/library/books/.gitkeep
 *.tmp
+
+# Importer fetch cache (resumable, regenerable)
+learning/library/.import-cache/

@@ -10,3 +10,8 @@ Zero-dependency Node app (`npm start`, `npm test`). Tracks come from `LEARNING_D
 5. Reading progress, notes and bookmarks live in `learning/progress/library.json` (server-written, atomic, revision-checked). Never overwrite, reset, delete or hand-edit it; imports are merge-only. The user commits it manually; do not auto-commit progress.
 6. Stay compatible with existing tracks, browser-stored lesson progress, and the Career API. Reuse `public/app.js` helpers and family CSS; add no dependencies.
 7. Keep changes small; run `npm test` before finishing. Docs: `docs/LIBRARY.md`.
+8. The Learning Library is the central learning library; never recreate existing tracks, lessons or catalog entries.
+9. Add sources with `node scripts/import-github.mjs` (preview, then `--apply`; `docs/LIBRARY.md`), never by hand-appending. One canonical record per resource; duplicates only add `alsoFrom`/`altUrls`; different editions are `versionOf`; uncertain matches go to `review-queue.json`, never auto-merged.
+10. Categories come from `learning/library/categories.json`: add an alias, not a near-duplicate name.
+11. Never silently overwrite learning data. Store content locally only when the license permits; never store third-party share links to copyrighted files.
+12. Verify against the running dashboard (`npm test` includes a browser check), not only the source.

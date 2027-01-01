@@ -1,0 +1,1576 @@
+{
+ "items": [
+  {
+   "key": "blogs.msdn.microsoft.com/mssmallbiz/2012/07/30/another-large-collection-of-free-microsoft-ebooks-and-resource-kits-for-you-including-sharepoint-2013-office-2013-office-365-duet-2-0-azure-cloud-windows-phone-lync-dynamics-crm-and-more",
+   "status": "pending",
+   "title": "Microsoft Technologies 2, including books on Windows Azure, SharePoint, Visual Studio Guide, Windows phone development, ASP.net, etc. collection by Eric Ligman",
+   "author": "",
+   "url": "https://blogs.msdn.microsoft.com/mssmallbiz/2012/07/30/another-large-collection-of-free-microsoft-ebooks-and-resource-kits-for-you-including-sharepoint-2013-office-2013-office-365-duet-2-0-azure-cloud-windows-phone-lync-dynamics-crm-and-more/",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "microsoft-technologies-1-including-books-on-windows-azure-sh"
+   ],
+   "reason": "similar title (82%)"
+  },
+  {
+   "key": "jeffe.cs.illinois.edu/teaching/algorithms/book/Algorithms-JeffE.pdf",
+   "status": "pending",
+   "title": "Algorithms",
+   "author": "Jeff Erickson",
+   "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/Algorithms-JeffE.pdf",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "algorithms"
+   ],
+   "reason": "same title, different author"
+  },
+  {
+   "key": "algs4.cs.princeton.edu/home",
+   "status": "pending",
+   "title": "Algorithms, 4th Edition",
+   "author": "Robert Sedgewick, Kevin Wayne",
+   "url": "https://algs4.cs.princeton.edu/home/",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "algorithms"
+   ],
+   "reason": "same title, different author"
+  },
+  {
+   "key": "goalkicker.com/AlgorithmsBook",
+   "status": "pending",
+   "title": "Algorithms Notes for Professionals",
+   "author": "Compiled from StackOverflow Documentation",
+   "url": "https://goalkicker.com/AlgorithmsBook",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "algorithms-notes-for-professionals"
+   ],
+   "reason": "same title, different author"
+  },
+  {
+   "key": "en.wikibooks.org/wiki/Data_Structures",
+   "status": "pending",
+   "title": "Data Structures",
+   "author": "Wikibooks",
+   "url": "https://en.wikibooks.org/wiki/Data_Structures",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "data-structures"
+   ],
+   "reason": "same title, different author"
+  },
+  {
+   "key": "dotnetslackers.com/Community/files/folders/data-structures-and-algorithms/entry30283.aspx",
+   "status": "pending",
+   "title": "Data Structures and Algorithms: Annotated Reference with Examples",
+   "author": "G. Barnett, L. Del Tongo",
+   "url": "https://web.archive.org/web/20170715160229/http://dotnetslackers.com/Community/files/folders/data-structures-and-algorithms/entry30283.aspx",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "data-structures-and-algorithms"
+   ],
+   "reason": "same main title, author differs"
+  },
+  {
+   "key": "www8.cs.umu.se/kurser/TDBAfl/VT06/algorithms/BOOK/BOOK/BOOK.HTM",
+   "status": "pending",
+   "title": "The Algorithm Design Manual",
+   "author": "Steven S. Skiena",
+   "url": "https://www8.cs.umu.se/kurser/TDBAfl/VT06/algorithms/BOOK/BOOK/BOOK.HTM",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "the-algorithm-design-manual-2nd-ed"
+   ],
+   "reason": "same title, edition only known on one side"
+  },
+  {
+   "key": "the-algorithms.com",
+   "status": "pending",
+   "title": "The Algorithms",
+   "author": "",
+   "url": "https://the-algorithms.com",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "algorithms"
+   ],
+   "reason": "same short title, author unknown"
+  },
+  {
+   "key": "courses.csail.mit.edu/6.034f/ai3/rest.pdf",
+   "status": "pending",
+   "title": "Artificial Intelligence, 3rd Edition (1993)",
+   "author": "Patrick Henry Winston",
+   "url": "https://courses.csail.mit.edu/6.034f/ai3/rest.pdf",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "artificial-intelligence-by-example"
+   ],
+   "reason": "same title, different author"
+  },
+  {
+   "key": "artint.info/aifca1e.html",
+   "status": "pending",
+   "title": "Artificial Intelligence: Foundations of Computational Agents (2010), 1st Edition",
+   "author": "David L. Poole, Alan K. Mackworth @ Cambridge University Press",
+   "url": "https://artint.info/aifca1e.html",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "artificial-intelligence-a-modern-approach-3rd-ed"
+   ],
+   "reason": "same main title, author differs"
+  },
+  {
+   "key": "artint.info",
+   "status": "pending",
+   "title": "Artificial Intelligence: Foundations of Computational Agents (2017), 2nd Edition",
+   "author": "David L. Poole, Alan K. Mackworth @ Cambridge University Press",
+   "url": "https://artint.info",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "artificial-intelligence-a-modern-approach-3rd-ed"
+   ],
+   "reason": "same main title, author differs"
+  },
+  {
+   "key": "szeliski.org/Book",
+   "status": "pending",
+   "title": "Computer Vision: Algorithms and Applications",
+   "author": "Richard Szeliski",
+   "url": "https://szeliski.org/Book/",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "computer-vision"
+   ],
+   "reason": "same main title, author differs"
+  },
+  {
+   "key": "vision.stanford.edu/teaching/cs131_fall1718/files/cs131-class-notes.pdf",
+   "status": "pending",
+   "title": "Computer Vision: Foundations and Applications",
+   "author": "Ranjay Krishna",
+   "url": "http://vision.stanford.edu/teaching/cs131_fall1718/files/cs131-class-notes.pdf",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "computer-vision"
+   ],
+   "reason": "same main title, author differs"
+  },
+  {
+   "key": "computervisionmodels.com",
+   "status": "pending",
+   "title": "Computer Vision: Models, Learning, and Inference",
+   "author": "Simon J.D. Prince",
+   "url": "http://www.computervisionmodels.com",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "computer-vision"
+   ],
+   "reason": "same main title, author differs"
+  },
+  {
+   "key": "tutorialspoint.com/docker",
+   "status": "pending",
+   "title": "Docker Tutorial",
+   "author": "Tutorials Point",
+   "url": "https://www.tutorialspoint.com/docker/",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "docker-tutorial"
+   ],
+   "reason": "same title, different author"
+  },
+  {
+   "key": "mitmecsept.files.wordpress.com/2018/05/stefan-bc3bcttcher-charles-l-a-clarke-gordon-v-cormack-information-retrieval-implementing-and-evaluating-search-engines-2010-mit.pdf",
+   "status": "pending",
+   "title": "Information Retrieval: Implementing and Evaluating Search Engines",
+   "author": "Stefan Böttcher, Charles L. A. Clarke, Gordon V. Cormack",
+   "url": "https://mitmecsept.files.wordpress.com/2018/05/stefan-bc3bcttcher-charles-l-a-clarke-gordon-v-cormack-information-retrieval-implementing-and-evaluating-search-engines-2010-mit.pdf",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "information-retrieval-a-survey"
+   ],
+   "reason": "same main title, author unknown"
+  },
+  {
+   "key": "mml-book.github.io",
+   "status": "pending",
+   "title": "Mathematics for Machine Learning",
+   "author": "Marc Peter Deisenroth, A Aldo Faisal, Cheng Soon Ong",
+   "url": "https://mml-book.github.io",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "mathematics-for-machine-learning"
+   ],
+   "reason": "same title, different author"
+  },
+  {
+   "key": "djm.cc/library/Differential_Equations_Phillips_edited.pdf",
+   "status": "pending",
+   "title": "Differential Equations (1922)",
+   "author": "H. B. Phillips",
+   "url": "http://djm.cc/library/Differential_Equations_Phillips_edited.pdf",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "differential-equations"
+   ],
+   "reason": "same title, different author"
+  },
+  {
+   "key": "cseweb.ucsd.edu/~gill/BWLectSite",
+   "status": "pending",
+   "title": "Discrete Mathematics: First and Second Course",
+   "author": "Edward A. Bender, S. Gill Williamson",
+   "url": "https://cseweb.ucsd.edu/~gill/BWLectSite/",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "discrete-mathematics-an-open-introduction"
+   ],
+   "reason": "same main title, author differs"
+  },
+  {
+   "key": "math.gordon.edu/ntic",
+   "status": "pending",
+   "title": "Number Theory: In Context and Interactive",
+   "author": "Karl",
+   "url": "https://math.gordon.edu/ntic/",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "number-theory"
+   ],
+   "reason": "same main title, author differs"
+  },
+  {
+   "key": "joshua.smcvt.edu/linearalgebra",
+   "status": "pending",
+   "title": "Linear Algebra",
+   "author": "Jim Hefferon",
+   "url": "http://joshua.smcvt.edu/linearalgebra/",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "linear-algebra"
+   ],
+   "reason": "same title, different author"
+  },
+  {
+   "key": "oreilly.com/radar/2016-software-development-salary-survey-report",
+   "status": "pending",
+   "title": "2016 Software Development Salary Survey",
+   "author": "John King, Roger Magoulas",
+   "url": "https://www.oreilly.com/radar/2016-software-development-salary-survey-report/",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "2016-european-software-development-salary-survey"
+   ],
+   "reason": "similar title (80%)"
+  },
+  {
+   "key": "pages.cs.wisc.edu/~remzi/OSTEP",
+   "status": "pending",
+   "title": "Operating Systems: Three Easy Pieces",
+   "author": "Remzi H. Arpaci",
+   "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "operating-systems-from-0-to-1"
+   ],
+   "reason": "same main title, author differs"
+  },
+  {
+   "key": "pages.tacc.utexas.edu/~eijkhout/istc/istc.html",
+   "status": "pending",
+   "title": "Introduction to High-Performance Scientific Computing",
+   "author": "Victor Eijkhout",
+   "url": "http://pages.tacc.utexas.edu/~eijkhout/istc/istc.html",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "high-performance-scientific-computing"
+   ],
+   "reason": "similar title (100%)"
+  },
+  {
+   "key": "cse.iitd.ernet.in/~suban/CSL102",
+   "status": "pending",
+   "title": "Introduction to Computer Science",
+   "author": "Subhashis Banerjee, IIT Delhi",
+   "url": "https://www.cse.iitd.ernet.in/~suban/CSL102/",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "introduction-to-computer-science"
+   ],
+   "reason": "same title, different author"
+  },
+  {
+   "key": "promptingguide.ai",
+   "status": "pending",
+   "title": "Prompt Engineering Guide",
+   "author": "DAIR.AI",
+   "url": "https://www.promptingguide.ai",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "prompt-engineering-guide"
+   ],
+   "reason": "same title, different author"
+  },
+  {
+   "key": "people.cs.uchicago.edu/~blume/classes/aut2008/proglang/text/offline.pdf",
+   "status": "pending",
+   "title": "Programming Languages: Theory and Practice",
+   "author": "Robert Harper",
+   "url": "http://people.cs.uchicago.edu/~blume/classes/aut2008/proglang/text/offline.pdf",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "programming-languages-application-and-interpretation-2nd-edi"
+   ],
+   "reason": "same main title, author differs"
+  },
+  {
+   "key": "cse.unl.edu/~cbourke/gitTutorial.pdf",
+   "status": "pending",
+   "title": "Introduction to Git and Github - Tutorial",
+   "author": "Chris Bourke",
+   "url": "https://cse.unl.edu/~cbourke/gitTutorial.pdf",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "introduction-to-git-and-github"
+   ],
+   "reason": "same main title, author differs"
+  },
+  {
+   "key": "github.com/bobbyiliev/introduction-to-git-and-github-ebook",
+   "status": "pending",
+   "title": "Introduction to Git and GitHub eBook",
+   "author": "Bobby Iliev",
+   "url": "https://github.com/bobbyiliev/introduction-to-git-and-github-ebook",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "introduction-to-git-and-github"
+   ],
+   "reason": "same title, different author"
+  },
+  {
+   "key": "book.mercurial-scm.org",
+   "status": "pending",
+   "title": "Mercurial: The Definitive Guide 2nd edition",
+   "author": "Bryan O'Sullivan",
+   "url": "https://book.mercurial-scm.org",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "mercurial-the-definitive-guide"
+   ],
+   "reason": "same title, edition only known on one side"
+  },
+  {
+   "key": "aka.ms/webappebook",
+   "status": "pending",
+   "title": "Architecting Modern Web Applications with ASP.NET Core and Microsoft Azure (2020)",
+   "author": "Steve \"ardalis\" Smith",
+   "url": "https://aka.ms/webappebook",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "architecting-modern-web-applications-with-asp-net-core-and-a"
+   ],
+   "reason": "similar title (88%)"
+  },
+  {
+   "key": "programming-books.io/essential/c",
+   "status": "pending",
+   "title": "Essential C",
+   "author": "Krzysztof Kowalczyk, StackOverflow Contributors",
+   "url": "https://www.programming-books.io/essential/c/",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "essential-c"
+   ],
+   "reason": "same title, different author"
+  },
+  {
+   "key": "freetechbooks.com/programming-in-c-t1337.html",
+   "status": "pending",
+   "title": "Programming in C",
+   "author": "Kishori Mundargi",
+   "url": "https://www.freetechbooks.com/programming-in-c-t1337.html",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "programming-in-c"
+   ],
+   "reason": "same title, different author"
+  },
+  {
+   "key": "goalkicker.com/CSharpBook",
+   "status": "pending",
+   "title": "C# Notes for Professionals",
+   "author": "Compiled from StackOverflow documentation",
+   "url": "http://goalkicker.com/CSharpBook/",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "c-notes-for-professionals"
+   ],
+   "reason": "same title, different author"
+  },
+  {
+   "key": "en.wikibooks.org/wiki/C++_Programming/Code/Design_Patterns",
+   "status": "pending",
+   "title": "C++ Programming: Code patterns design",
+   "author": "WikiBooks",
+   "url": "https://en.wikibooks.org/wiki/C%2B%2B_Programming/Code/Design_Patterns",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "c-programming-71416b"
+   ],
+   "reason": "same main title, author differs"
+  },
+  {
+   "key": "samypesse.gitbook.io/how-to-create-an-operating-system",
+   "status": "pending",
+   "title": "How to make an Operating System",
+   "author": "Samy Pesse",
+   "url": "https://samypesse.gitbook.io/how-to-create-an-operating-system/",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "how-to-make-a-computer-operating-system"
+   ],
+   "reason": "similar title (80%)"
+  },
+  {
+   "key": "greenteapress.com/wp/think-c",
+   "status": "pending",
+   "title": "Think C++: How To Think Like a Computer Scientist",
+   "author": "Allen B. Downey",
+   "url": "https://greenteapress.com/wp/think-c/",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "how-to-think-like-a-computer-scientist"
+   ],
+   "reason": "similar title (83%)"
+  },
+  {
+   "key": "kimh.github.io/clojure-by-example",
+   "status": "pending",
+   "title": "Clojure by Example",
+   "author": "Hirokuni Kim",
+   "url": "https://kimh.github.io/clojure-by-example/",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "clojure"
+   ],
+   "reason": "same short title, author unknown"
+  },
+  {
+   "key": "web.stanford.edu/class/me200c/tutorial_90",
+   "status": "pending",
+   "title": "Fortran 90 Tutorial",
+   "author": "Sarah T. Whitlock, Paul H. Hargrove, Stanford University",
+   "url": "https://web.stanford.edu/class/me200c/tutorial_90/",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "fortran-90-tutorial"
+   ],
+   "reason": "same title, different author"
+  },
+  {
+   "key": "tour.golang.org",
+   "status": "pending",
+   "title": "The Go Tutorial",
+   "author": "",
+   "url": "http://tour.golang.org",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "go-tutorial"
+   ],
+   "reason": "same short title, author unknown"
+  },
+  {
+   "key": "jsoftware.com/books/pdf/calculus.pdf",
+   "status": "pending",
+   "title": "Calculus",
+   "author": "Kenneth E. Iverson",
+   "url": "http://www.jsoftware.com/books/pdf/calculus.pdf",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "calculus"
+   ],
+   "reason": "same title, different author"
+  },
+  {
+   "key": "artint.info/2e/html/ArtInt2e.html",
+   "status": "pending",
+   "title": "Artificial Intelligence - Foundations of Computational Agents, Second Edition",
+   "author": "David L. Poole, Alan K. Mackworth",
+   "url": "https://artint.info/2e/html/ArtInt2e.html",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "artificial-intelligence-a-modern-approach-3rd-ed"
+   ],
+   "reason": "same main title, author differs"
+  },
+  {
+   "key": "math.hws.edu/eck/cs124/javanotes5",
+   "status": "pending",
+   "title": "Introduction to Programming Using Java (5th Edition - final version, 2010 Jun)",
+   "author": "David J. Eck",
+   "url": "https://math.hws.edu/eck/cs124/javanotes5",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "introduction-to-programming-using-java"
+   ],
+   "reason": "same title, edition only known on one side"
+  },
+  {
+   "key": "greenteapress.com/wp/think-java-2e",
+   "status": "pending",
+   "title": "Think Java: How to Think Like a Computer Scientist, 2nd Edition",
+   "author": "Allen B. Downey, Chris Mayfield",
+   "url": "https://greenteapress.com/wp/think-java-2e/",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "how-to-think-like-a-computer-scientist"
+   ],
+   "reason": "similar title (83%)"
+  },
+  {
+   "key": "greenteapress.com/wp/think-java",
+   "status": "pending",
+   "title": "Think Java: How to Think Like a Computer Scientist",
+   "author": "Allen B. Downey, Chris Mayfield",
+   "url": "https://greenteapress.com/wp/think-java/",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "how-to-think-like-a-computer-scientist"
+   ],
+   "reason": "similar title (83%)"
+  },
+  {
+   "key": "tools.yiteai.com/en/books/react",
+   "status": "pending",
+   "title": "React in Depth: From Hooks to Source Code",
+   "author": "YiteAI",
+   "url": "https://tools.yiteai.com/en/books/react",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "react-in-depth-an-exploration-of-ui-development"
+   ],
+   "reason": "same main title, author unknown"
+  },
+  {
+   "key": "docs.kali.org",
+   "status": "pending",
+   "title": "Kali Linux: Professional Penetration-Testing Distribution",
+   "author": "",
+   "url": "http://docs.kali.org",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "kali-linux-2018-assuring-security-by-penetration-testing-fou"
+   ],
+   "reason": "same main title, author unknown"
+  },
+  {
+   "key": "cse.buffalo.edu/~shapiro/Commonlisp",
+   "status": "pending",
+   "title": "Common Lisp: An Interactive Approach",
+   "author": "Stuart C. Shapiro",
+   "url": "http://www.cse.buffalo.edu/~shapiro/Commonlisp/",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "common-lisp-a-gentle-introduction-to-symbolic-computation"
+   ],
+   "reason": "same main title, author differs"
+  },
+  {
+   "key": "books.goalkicker.com/EntityFrameworkBook",
+   "status": "pending",
+   "title": "Entity Framework Notes for Professionals",
+   "author": "Compiled from StackOverflow Documentation",
+   "url": "https://books.goalkicker.com/EntityFrameworkBook",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "entity-framework-notes-for-professionals"
+   ],
+   "reason": "same title, different author"
+  },
+  {
+   "key": "graphdatabases.com",
+   "status": "pending",
+   "title": "Graph Databases",
+   "author": "",
+   "url": "http://graphdatabases.com",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "graph-databases-2nd-edition"
+   ],
+   "reason": "same title, edition only known on one side"
+  },
+  {
+   "key": "inf.ethz.ch/personal/wirth/AD.pdf",
+   "status": "pending",
+   "title": "Algorithms and Data-Structures",
+   "author": "Niklaus Wirth",
+   "url": "https://inf.ethz.ch/personal/wirth/AD.pdf",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "algorithms-and-data-structures"
+   ],
+   "reason": "same title, different author"
+  },
+  {
+   "key": "goalkicker.com/PostgreSQLBook",
+   "status": "pending",
+   "title": "PostgreSQL Notes for Professionals",
+   "author": "Compiled from StackOverflow documentation",
+   "url": "https://goalkicker.com/PostgreSQLBook/",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "postgresql-notes-for-professionals"
+   ],
+   "reason": "same title, different author"
+  },
+  {
+   "key": "composingprograms.com",
+   "status": "pending",
+   "title": "Composing Programs",
+   "author": "",
+   "url": "http://composingprograms.com",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "composing-programs"
+   ],
+   "reason": "same short title, author unknown"
+  },
+  {
+   "key": "greenteapress.com/wp/learning-with-python",
+   "status": "pending",
+   "title": "How to Think Like a Computer Scientist: Learning with Python 1st Edition",
+   "author": "Allen B. Downey, Jeff Elkner, Chris Meyers",
+   "url": "https://greenteapress.com/wp/learning-with-python/",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "how-to-think-like-a-computer-scientist"
+   ],
+   "reason": "same title, edition only known on one side"
+  },
+  {
+   "key": "openbookproject.net/thinkcs/python/english2e",
+   "status": "pending",
+   "title": "How to Think Like a Computer Scientist: Learning with Python 2nd Edition",
+   "author": "Jeffrey Elkner, Allen B. Downey, Chris Meyers",
+   "url": "https://openbookproject.net/thinkcs/python/english2e/",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "how-to-think-like-a-computer-scientist"
+   ],
+   "reason": "same title, edition only known on one side"
+  },
+  {
+   "key": "openstax.org/details/books/introduction-python-programming",
+   "status": "pending",
+   "title": "Introduction to Python",
+   "author": "OpenStax",
+   "url": "https://openstax.org/details/books/introduction-python-programming",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "introduction-to-python"
+   ],
+   "reason": "same title, different author"
+  },
+  {
+   "key": "nltk.org/book",
+   "status": "pending",
+   "title": "Natural Language Processing with Python",
+   "author": "",
+   "url": "http://www.nltk.org/book/",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "hands-on-natural-language-processing-with-python"
+   ],
+   "reason": "similar title (80%)"
+  },
+  {
+   "key": "pymbook.readthedocs.org/en/py3",
+   "status": "pending",
+   "title": "Python for you and me",
+   "author": "",
+   "url": "http://pymbook.readthedocs.org/en/py3/",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "python-for-you-and-me"
+   ],
+   "reason": "same short title, author unknown"
+  },
+  {
+   "key": "goalkicker.com/PythonBook",
+   "status": "pending",
+   "title": "Python Notes for Professionals",
+   "author": "Compiled from StackOverflow documentation",
+   "url": "http://goalkicker.com/PythonBook/",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "python-notes-for-professionals"
+   ],
+   "reason": "same title, different author"
+  },
+  {
+   "key": "cs.brown.edu/courses/cs173/2012/book/index.html",
+   "status": "pending",
+   "title": "Programming Languages: Application and Interpretation",
+   "author": "",
+   "url": "http://cs.brown.edu/courses/cs173/2012/book/index.html",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "programming-languages-application-and-interpretation-2nd-edi"
+   ],
+   "reason": "same title, edition only known on one side"
+  },
+  {
+   "key": "blogs.msdn.com/b/microsoft_press/archive/2014/04/02/free-ebook-introducing-microsoft-sql-server-2014.aspx",
+   "status": "pending",
+   "title": "Introducing Microsoft SQL Server 2014",
+   "author": "",
+   "url": "http://blogs.msdn.com/b/microsoft_press/archive/2014/04/02/free-ebook-introducing-microsoft-sql-server-2014.aspx",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "introducing-microsoft-sql-server-2008-r2"
+   ],
+   "reason": "similar title (80%)"
+  },
+  {
+   "key": "goalkicker.com/MicrosoftSQLServerBook",
+   "status": "pending",
+   "title": "Microsoft SQL Server Notes for Professionals",
+   "author": "Compiled from StackOverflow Documentation",
+   "url": "http://goalkicker.com/MicrosoftSQLServerBook/",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "microsoft-sql-server-notes-for-professionals"
+   ],
+   "reason": "same title, different author"
+  },
+  {
+   "key": "homepages.uc.edu/~thomam/Intro_Unix_Text/TOC.html",
+   "status": "pending",
+   "title": "INTRODUCTION TO UNIX",
+   "author": "Mark A. Thomas",
+   "url": "https://homepages.uc.edu/~thomam/Intro_Unix_Text/TOC.html",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "an-introduction-to-unix"
+   ],
+   "reason": "same short title, author unknown"
+  },
+  {
+   "key": "esd.cs.ucr.edu/labs/tutorial",
+   "status": "pending",
+   "title": "VHDL Tutorial: Learn By Example",
+   "author": "",
+   "url": "http://esd.cs.ucr.edu/labs/tutorial/",
+   "source": "EbookFoundation/free-programming-books",
+   "matches": [
+    "vhdl-tutorial"
+   ],
+   "reason": "same main title, author unknown"
+  },
+  {
+   "key": "src:forthespada/cs-books::think python",
+   "status": "pending",
+   "title": "think-python",
+   "author": "",
+   "url": null,
+   "source": "forthespada/CS-Books",
+   "matches": [
+    "think-python-3rd-edition"
+   ],
+   "reason": "same title, edition only known on one side"
+  },
+  {
+   "key": "src:forthespada/cs-books::computer vision",
+   "status": "pending",
+   "title": "Computer vision",
+   "author": "",
+   "url": null,
+   "source": "forthespada/CS-Books",
+   "matches": [
+    "computer-vision"
+   ],
+   "reason": "same short title, author unknown"
+  },
+  {
+   "key": "github.com/thisissakshi/books/blob/*/interview specific 📖/cracking the coding interview by gayle laakmann mcdowell.rar",
+   "status": "pending",
+   "title": "Cracking the Coding Interview",
+   "author": "Gayle Laakmann Mc Dowell",
+   "url": "https://github.com/ThisIsSakshi/Books/blob/master/Interview%20Specific%20%F0%9F%93%96/Cracking%20the%20Coding%20Interview%20By%20Gayle%20Laakmann%20McDowell.rar",
+   "source": "ThisIsSakshi/Books",
+   "matches": [
+    "cracking-the-coding-interview"
+   ],
+   "reason": "same title, different author"
+  },
+  {
+   "key": "github.com/thisissakshi/books/blob/*/interview specific 📖/cracking the coding interview 6th edition.pdf",
+   "status": "pending",
+   "title": "Cracking the coding interview 6th edition",
+   "author": "",
+   "url": "https://github.com/ThisIsSakshi/Books/blob/master/Interview%20Specific%20%F0%9F%93%96/Cracking%20the%20coding%20interview%206th%20edition.pdf",
+   "source": "ThisIsSakshi/Books",
+   "matches": [
+    "cracking-the-coding-interview"
+   ],
+   "reason": "same title, edition only known on one side"
+  },
+  {
+   "key": "github.com/thisissakshi/books/blob/*/interview specific 📖/sql tutorial.pdf",
+   "status": "pending",
+   "title": "SQL Tutorial",
+   "author": "",
+   "url": "https://github.com/ThisIsSakshi/Books/blob/master/Interview%20Specific%20%F0%9F%93%96/SQL%20Tutorial.pdf",
+   "source": "ThisIsSakshi/Books",
+   "matches": [
+    "sql-tutorial"
+   ],
+   "reason": "same short title, author unknown"
+  },
+  {
+   "key": "github.com/thisissakshi/books/blob/*/ml 🤖/hands on machine learning with scikit learn and tensorflow.pdf",
+   "status": "pending",
+   "title": "Hands on Machine Learning with Scikit Learn and Tensorflow",
+   "author": "",
+   "url": "https://github.com/ThisIsSakshi/Books/blob/master/ML%20%F0%9F%A4%96/Hands%20on%20Machine%20Learning%20with%20Scikit%20Learn%20and%20Tensorflow.pdf",
+   "source": "ThisIsSakshi/Books",
+   "matches": [
+    "hands-on-machine-learning-with-scikit-learn-keras-and-tensor"
+   ],
+   "reason": "similar title (86%)"
+  },
+  {
+   "key": "github.com/thisissakshi/books/blob/*/ml 🤖/machine learning projects python.pdf",
+   "status": "pending",
+   "title": "Machine Learning Projects Python",
+   "author": "",
+   "url": "https://github.com/ThisIsSakshi/Books/blob/master/ML%20%F0%9F%A4%96/Machine%20Learning%20Projects%20Python.pdf",
+   "source": "ThisIsSakshi/Books",
+   "matches": [
+    "python-machine-learning-projects"
+   ],
+   "reason": "similar title (100%)"
+  },
+  {
+   "key": "github.com/thisissakshi/books/blob/*/ml 🤖/natural language processing with python.pdf",
+   "status": "pending",
+   "title": "Natural Language Processing with Python",
+   "author": "",
+   "url": "https://github.com/ThisIsSakshi/Books/blob/master/ML%20%F0%9F%A4%96/Natural%20Language%20Processing%20with%20Python.pdf",
+   "source": "ThisIsSakshi/Books",
+   "matches": [
+    "hands-on-natural-language-processing-with-python"
+   ],
+   "reason": "similar title (80%)"
+  },
+  {
+   "key": "github.com/thisissakshi/books/blob/*/other books 📚/pro git.pdf",
+   "status": "pending",
+   "title": "Pro GIT",
+   "author": "",
+   "url": "https://github.com/ThisIsSakshi/Books/blob/master/Other%20Books%20%F0%9F%93%9A/Pro%20GIT.pdf",
+   "source": "ThisIsSakshi/Books",
+   "matches": [
+    "pro-git"
+   ],
+   "reason": "same short title, author unknown"
+  },
+  {
+   "key": "github.com/thisissakshi/books/blob/*/python love ❤️/think python.pdf",
+   "status": "pending",
+   "title": "Think Python",
+   "author": "",
+   "url": "https://github.com/ThisIsSakshi/Books/blob/master/Python%20Love%20%E2%9D%A4%EF%B8%8F/Think%20Python.pdf",
+   "source": "ThisIsSakshi/Books",
+   "matches": [
+    "think-python-3rd-edition"
+   ],
+   "reason": "same title, edition only known on one side"
+  },
+  {
+   "key": "src:haidar47x/curated-fullstack-books::introduction to algorithms",
+   "status": "pending",
+   "title": "Introduction to Algorithms",
+   "author": "Thomas Cormen",
+   "url": null,
+   "source": "haidar47x/curated-fullstack-books",
+   "matches": [
+    "introduction-to-algorithms-3rd-ed"
+   ],
+   "reason": "same title, edition only known on one side"
+  },
+  {
+   "key": "src:haidar47x/curated-fullstack-books::think complexity",
+   "status": "pending",
+   "title": "Think Complexity",
+   "author": "Allen B. Downey",
+   "url": null,
+   "source": "haidar47x/curated-fullstack-books",
+   "matches": [
+    "think-complexity-2nd-edition"
+   ],
+   "reason": "same title, edition only known on one side"
+  },
+  {
+   "key": "src:haidar47x/curated-fullstack-books::complete",
+   "status": "pending",
+   "title": "Code Complete",
+   "author": "Steve McConnell",
+   "url": null,
+   "source": "haidar47x/curated-fullstack-books",
+   "matches": [
+    "code-complete-2nd-ed"
+   ],
+   "reason": "same title, edition only known on one side"
+  },
+  {
+   "key": "src:haidar47x/curated-fullstack-books::database design",
+   "status": "pending",
+   "title": "Database Design",
+   "author": "Adrienne Watt",
+   "url": null,
+   "source": "haidar47x/curated-fullstack-books",
+   "matches": [
+    "database-design-2nd-edition"
+   ],
+   "reason": "same title, edition only known on one side"
+  },
+  {
+   "key": "src:haidar47x/curated-fullstack-books::little book of redis",
+   "status": "pending",
+   "title": "The Little Book of Redis",
+   "author": "Karl Seguin",
+   "url": null,
+   "source": "haidar47x/curated-fullstack-books",
+   "matches": [
+    "the-little-redis-book"
+   ],
+   "reason": "similar title (100%)"
+  },
+  {
+   "key": "src:haidar47x/curated-fullstack-books::building skills in object oriented design",
+   "status": "pending",
+   "title": "Building Skills in Object-Oriented Design",
+   "author": "Steven Lott",
+   "url": null,
+   "source": "haidar47x/curated-fullstack-books",
+   "matches": [
+    "building-skills-in-object-oriented-design-v4"
+   ],
+   "reason": "similar title (83%)"
+  },
+  {
+   "key": "src:haidar47x/curated-fullstack-books::inside the python virtual machine",
+   "status": "pending",
+   "title": "Inside the Python Virtual Machine",
+   "author": "Obi Ike Nwosu",
+   "url": null,
+   "source": "haidar47x/curated-fullstack-books",
+   "matches": [
+    "inside-the-python-virtual-machine"
+   ],
+   "reason": "same title, different author"
+  },
+  {
+   "key": "src:haidar47x/curated-fullstack-books::python cookbook",
+   "status": "pending",
+   "title": "Python Cookbook",
+   "author": "David Beazly",
+   "url": null,
+   "source": "haidar47x/curated-fullstack-books",
+   "matches": [
+    "python-cookbook"
+   ],
+   "reason": "same short title, author unknown"
+  },
+  {
+   "key": "src:haidar47x/curated-fullstack-books::building microservices",
+   "status": "pending",
+   "title": "Building Microservices",
+   "author": "Sam Newman",
+   "url": null,
+   "source": "haidar47x/curated-fullstack-books",
+   "matches": [
+    "building-microservices-1st-ed"
+   ],
+   "reason": "same title, edition only known on one side"
+  },
+  {
+   "key": "src:haidar47x/curated-fullstack-books::distributed systems",
+   "status": "pending",
+   "title": "Distributed Systems",
+   "author": "Maarten van Steen",
+   "url": null,
+   "source": "haidar47x/curated-fullstack-books",
+   "matches": [
+    "distributed-systems-4th-edition"
+   ],
+   "reason": "same title, edition only known on one side"
+  },
+  {
+   "key": "src:haidar47x/curated-fullstack-books::kafka the definitive guide",
+   "status": "pending",
+   "title": "Kafka: The Definitive Guide",
+   "author": "Gwen Shapira",
+   "url": null,
+   "source": "haidar47x/curated-fullstack-books",
+   "matches": [
+    "kafka-the-definitive-guide"
+   ],
+   "reason": "same title, different author"
+  },
+  {
+   "key": "src:haidar47x/curated-fullstack-books::explore flask",
+   "status": "pending",
+   "title": "Explore Flask",
+   "author": "Robert Picard Revision",
+   "url": null,
+   "source": "haidar47x/curated-fullstack-books",
+   "matches": [
+    "explore-flask"
+   ],
+   "reason": "same title, different author"
+  },
+  {
+   "key": "src:haidar47x/curated-fullstack-books::you don t know js series",
+   "status": "pending",
+   "title": "You Don't Know JS Series",
+   "author": "Kyle Simpson",
+   "url": null,
+   "source": "haidar47x/curated-fullstack-books",
+   "matches": [
+    "you-don-t-know-js"
+   ],
+   "reason": "similar title (80%)"
+  },
+  {
+   "key": "github.com/pavith19/cs-and-programming-books/blob/*/algorithm/introduction to algorithms.pdf",
+   "status": "pending",
+   "title": "Introduction to Algorithms",
+   "author": "",
+   "url": "https://github.com/Pavith19/CS-and-Programming-Books/blob/main/Algorithm/Introduction%20to%20Algorithms.pdf",
+   "source": "Pavith19/CS-and-Programming-Books",
+   "matches": [
+    "introduction-to-algorithms-3rd-ed"
+   ],
+   "reason": "same title, edition only known on one side"
+  },
+  {
+   "key": "github.com/pavith19/cs-and-programming-books/blob/*/algorithm/simply logical- intelligent reasoning by example.pdf",
+   "status": "pending",
+   "title": "Simply Logical- Intelligent Reasoning",
+   "author": "Example",
+   "url": "https://github.com/Pavith19/CS-and-Programming-Books/blob/main/Algorithm/Simply%20Logical-%20Intelligent%20Reasoning%20by%20Example.pdf",
+   "source": "Pavith19/CS-and-Programming-Books",
+   "matches": [
+    "simply-logical-intelligent-reasoning-by-example"
+   ],
+   "reason": "same title, different author"
+  },
+  {
+   "key": "github.com/pavith19/cs-and-programming-books/blob/*/database/fundamentals of database systems [elmasri, navathe] (7).pdf",
+   "status": "pending",
+   "title": "Fundamentals of Database Systems",
+   "author": "Elmasri, Navathe",
+   "url": "https://github.com/Pavith19/CS-and-Programming-Books/blob/main/Database/Fundamentals%20of%20Database%20Systems%20%5BElmasri%2C%20Navathe%5D%20(7).pdf",
+   "source": "Pavith19/CS-and-Programming-Books",
+   "matches": [
+    "fundamentals-of-database-systems-6th-ed"
+   ],
+   "reason": "same title, edition only known on one side"
+  },
+  {
+   "key": "github.com/pavith19/cs-and-programming-books/blob/*/interview specific/cracking the coding interview 6th edition.pdf",
+   "status": "pending",
+   "title": "Cracking the coding interview 6th edition",
+   "author": "",
+   "url": "https://github.com/Pavith19/CS-and-Programming-Books/blob/main/Interview%20Specific/Cracking%20the%20coding%20interview%206th%20edition.pdf",
+   "source": "Pavith19/CS-and-Programming-Books",
+   "matches": [
+    "cracking-the-coding-interview"
+   ],
+   "reason": "same title, edition only known on one side"
+  },
+  {
+   "key": "github.com/pavith19/cs-and-programming-books/blob/*/interview specific/faang.pdf",
+   "status": "pending",
+   "title": "FAANG",
+   "author": "",
+   "url": "https://github.com/Pavith19/CS-and-Programming-Books/blob/main/Interview%20Specific/FAANG.pdf",
+   "source": "Pavith19/CS-and-Programming-Books",
+   "matches": [
+    "faang"
+   ],
+   "reason": "same short title, author unknown"
+  },
+  {
+   "key": "github.com/pavith19/cs-and-programming-books/blob/*/interview specific/sql tutorial.pdf",
+   "status": "pending",
+   "title": "SQL Tutorial",
+   "author": "",
+   "url": "https://github.com/Pavith19/CS-and-Programming-Books/blob/main/Interview%20Specific/SQL%20Tutorial.pdf",
+   "source": "Pavith19/CS-and-Programming-Books",
+   "matches": [
+    "sql-tutorial"
+   ],
+   "reason": "same short title, author unknown"
+  },
+  {
+   "key": "github.com/pavith19/cs-and-programming-books/blob/*/interview specific/sql.pdf",
+   "status": "pending",
+   "title": "SQL",
+   "author": "",
+   "url": "https://github.com/Pavith19/CS-and-Programming-Books/blob/main/Interview%20Specific/SQL.pdf",
+   "source": "Pavith19/CS-and-Programming-Books",
+   "matches": [
+    "resource-ce04f5"
+   ],
+   "reason": "same short title, author unknown"
+  },
+  {
+   "key": "github.com/pavith19/cs-and-programming-books/blob/*/interview specific/scientific programming.pdf",
+   "status": "pending",
+   "title": "Scientific Programming",
+   "author": "",
+   "url": "https://github.com/Pavith19/CS-and-Programming-Books/blob/main/Interview%20Specific/Scientific%20Programming.pdf",
+   "source": "Pavith19/CS-and-Programming-Books",
+   "matches": [
+    "scientific-programming"
+   ],
+   "reason": "same short title, author unknown"
+  },
+  {
+   "key": "github.com/pavith19/cs-and-programming-books/blob/*/machine-learning/machine learning projects python.pdf",
+   "status": "pending",
+   "title": "Machine Learning Projects Python",
+   "author": "",
+   "url": "https://github.com/Pavith19/CS-and-Programming-Books/blob/main/Machine-Learning/Machine%20Learning%20Projects%20Python.pdf",
+   "source": "Pavith19/CS-and-Programming-Books",
+   "matches": [
+    "python-machine-learning-projects"
+   ],
+   "reason": "similar title (100%)"
+  },
+  {
+   "key": "github.com/pavith19/cs-and-programming-books/blob/*/python/python_gui_programming_cookbook_2e.pdf",
+   "status": "pending",
+   "title": "Python GUI Programming Cookbook 2E",
+   "author": "",
+   "url": "https://github.com/Pavith19/CS-and-Programming-Books/blob/main/Python/Python_GUI_Programming_Cookbook_2E.pdf",
+   "source": "Pavith19/CS-and-Programming-Books",
+   "matches": [
+    "python-gui-programming-cookbook-second-edition"
+   ],
+   "reason": "similar title (80%)"
+  },
+  {
+   "key": "en.wikipedia.org/wiki/Content_delivery_network",
+   "status": "pending",
+   "title": "Wikipedia",
+   "author": "",
+   "url": "https://en.wikipedia.org/wiki/Content_delivery_network",
+   "source": "donnemartin/system-design-primer",
+   "matches": [
+    "wikipedia"
+   ],
+   "reason": "same short title, author unknown"
+  },
+  {
+   "key": "en.wikipedia.org/wiki/Load_balancing_(computing",
+   "status": "pending",
+   "title": "Wikipedia",
+   "author": "",
+   "url": "https://en.wikipedia.org/wiki/Load_balancing_(computing",
+   "source": "donnemartin/system-design-primer",
+   "matches": [
+    "wikipedia"
+   ],
+   "reason": "same short title, author unknown"
+  },
+  {
+   "key": "en.wikipedia.org/wiki/Reverse_proxy",
+   "status": "pending",
+   "title": "Wikipedia",
+   "author": "",
+   "url": "https://en.wikipedia.org/wiki/Reverse_proxy",
+   "source": "donnemartin/system-design-primer",
+   "matches": [
+    "wikipedia"
+   ],
+   "reason": "same short title, author unknown"
+  },
+  {
+   "key": "en.wikipedia.org/wiki/Cache_(computing",
+   "status": "pending",
+   "title": "Wikipedia",
+   "author": "",
+   "url": "https://en.wikipedia.org/wiki/Cache_(computing",
+   "source": "donnemartin/system-design-primer",
+   "matches": [
+    "wikipedia"
+   ],
+   "reason": "same short title, author unknown"
+  },
+  {
+   "key": "gist.github.com/hellerbarde/2843375",
+   "status": "pending",
+   "title": "Latency numbers every programmer should know - 2",
+   "author": "",
+   "url": "https://gist.github.com/hellerbarde/2843375",
+   "source": "donnemartin/system-design-primer",
+   "matches": [
+    "latency-numbers-every-programmer-should-know-1"
+   ],
+   "reason": "same main title, author unknown"
+  },
+  {
+   "key": "goodreads.com/book/show/18043011",
+   "status": "pending",
+   "title": "Clean Architecture",
+   "author": "",
+   "url": "https://www.goodreads.com/book/show/18043011",
+   "source": "mhadidg/software-architecture-books",
+   "matches": [
+    "clean-architecture"
+   ],
+   "reason": "same short title, author unknown"
+  },
+  {
+   "key": "goodreads.com/book/show/44144493",
+   "status": "pending",
+   "title": "Fundamentals of Software Architecture: An Engineering Approach",
+   "author": "",
+   "url": "https://www.goodreads.com/book/show/44144493",
+   "source": "mhadidg/software-architecture-books",
+   "matches": [
+    "fundamentals-of-software-architecture"
+   ],
+   "reason": "same main title, author unknown"
+  },
+  {
+   "key": "goodreads.com/book/show/70147",
+   "status": "pending",
+   "title": "Service-Oriented Architecture: Concepts, Technology, and Design",
+   "author": "",
+   "url": "https://www.goodreads.com/book/show/70147",
+   "source": "mhadidg/software-architecture-books",
+   "matches": [
+    "service-oriented-architecture"
+   ],
+   "reason": "same main title, author unknown"
+  },
+  {
+   "key": "goodreads.com/book/show/58128",
+   "status": "pending",
+   "title": "Head First Design Patterns: Building Extensible and Maintainable Object-Oriented Software",
+   "author": "",
+   "url": "https://www.goodreads.com/book/show/58128",
+   "source": "mhadidg/software-architecture-books",
+   "matches": [
+    "head-first-design-patterns"
+   ],
+   "reason": "same main title, author unknown"
+  },
+  {
+   "key": "goodreads.com/book/show/85009",
+   "status": "pending",
+   "title": "Design Patterns: Elements of Reusable Object-Oriented Software",
+   "author": "",
+   "url": "https://www.goodreads.com/book/show/85009",
+   "source": "mhadidg/software-architecture-books",
+   "matches": [
+    "design-patterns"
+   ],
+   "reason": "same main title, author unknown"
+  },
+  {
+   "key": "goodreads.com/book/show/85041",
+   "status": "pending",
+   "title": "Refactoring to Patterns",
+   "author": "",
+   "url": "https://www.goodreads.com/book/show/85041",
+   "source": "mhadidg/software-architecture-books",
+   "matches": [
+    "refactoring-to-patterns"
+   ],
+   "reason": "same short title, author unknown"
+  },
+  {
+   "key": "goodreads.com/book/show/179133",
+   "status": "pending",
+   "title": "Domain-Driven Design: Tackling Complexity in the Heart of Software",
+   "author": "",
+   "url": "https://www.goodreads.com/book/show/179133",
+   "source": "mhadidg/software-architecture-books",
+   "matches": [
+    "domain-driven-design"
+   ],
+   "reason": "same main title, author unknown"
+  },
+  {
+   "key": "goodreads.com/book/show/22512931",
+   "status": "pending",
+   "title": "Building Microservices: Designing Fine-Grained Systems, 2nd Edition",
+   "author": "",
+   "url": "https://www.goodreads.com/book/show/22512931",
+   "source": "mhadidg/software-architecture-books",
+   "matches": [
+    "building-microservices-1st-ed"
+   ],
+   "reason": "same main title, author unknown"
+  },
+  {
+   "key": "goodreads.com/book/show/34372564",
+   "status": "pending",
+   "title": "Microservice Patterns",
+   "author": "",
+   "url": "https://www.goodreads.com/book/show/34372564",
+   "source": "mhadidg/software-architecture-books",
+   "matches": [
+    "microservice-patterns"
+   ],
+   "reason": "same short title, author unknown"
+  },
+  {
+   "key": "goodreads.com/book/show/34691716",
+   "status": "pending",
+   "title": "Designing Distributed Systems: Patterns and Paradigms for Scalable, Reliable Services",
+   "author": "",
+   "url": "https://www.goodreads.com/book/show/34691716",
+   "source": "mhadidg/software-architecture-books",
+   "matches": [
+    "designing-distributed-systems"
+   ],
+   "reason": "same main title, author unknown"
+  },
+  {
+   "key": "goodreads.com/book/show/3268675",
+   "status": "pending",
+   "title": "Security Engineering: A Guide to Building Dependable Distributed Systems, 3rd Edition",
+   "author": "",
+   "url": "https://www.goodreads.com/book/show/3268675",
+   "source": "mhadidg/software-architecture-books",
+   "matches": [
+    "security-engineering"
+   ],
+   "reason": "same main title, author unknown"
+  },
+  {
+   "key": "goodreads.com/book/show/405614",
+   "status": "pending",
+   "title": "Distributed Systems: Principles and Paradigms, 2nd Edition",
+   "author": "",
+   "url": "https://www.goodreads.com/book/show/405614",
+   "source": "mhadidg/software-architecture-books",
+   "matches": [
+    "distributed-systems-principles-and-paradigms"
+   ],
+   "reason": "same title, edition only known on one side"
+  },
+  {
+   "key": "goodreads.com/book/show/44144501",
+   "status": "pending",
+   "title": "Kubernetes Patterns: Reusable Elements for Designing Cloud-Native Applications",
+   "author": "",
+   "url": "https://www.goodreads.com/book/show/44144501",
+   "source": "mhadidg/software-architecture-books",
+   "matches": [
+    "kubernetes-patterns"
+   ],
+   "reason": "same main title, author unknown"
+  },
+  {
+   "key": "goodreads.com/book/show/21403727",
+   "status": "pending",
+   "title": "Cloud Design Patterns: Prescriptive Architecture Guidance for Cloud Applications",
+   "author": "",
+   "url": "https://www.goodreads.com/book/show/21403727",
+   "source": "mhadidg/software-architecture-books",
+   "matches": [
+    "cloud-design-patterns"
+   ],
+   "reason": "same main title, author unknown"
+  },
+  {
+   "key": "goodreads.com/book/show/26083308",
+   "status": "pending",
+   "title": "The DevOps Handbook: How to Create World-Class Agility, Reliability, and Security in Technology Organizations",
+   "author": "",
+   "url": "https://www.goodreads.com/book/show/26083308",
+   "source": "mhadidg/software-architecture-books",
+   "matches": [
+    "the-devops-handbook"
+   ],
+   "reason": "same main title, author unknown"
+  },
+  {
+   "key": "goodreads.com/book/show/8686650",
+   "status": "pending",
+   "title": "Continuous Delivery: Reliable Software Releases Through Build, Test, and Deployment Automation",
+   "author": "",
+   "url": "https://www.goodreads.com/book/show/8686650",
+   "source": "mhadidg/software-architecture-books",
+   "matches": [
+    "continuous-delivery"
+   ],
+   "reason": "same main title, author unknown"
+  },
+  {
+   "key": "goodreads.com/book/show/1311542",
+   "status": "pending",
+   "title": "Continuous Integration: Improving Software Quality and Reducing Risk",
+   "author": "",
+   "url": "https://www.goodreads.com/book/show/1311542",
+   "source": "mhadidg/software-architecture-books",
+   "matches": [
+    "continuous-integration"
+   ],
+   "reason": "same main title, author unknown"
+  },
+  {
+   "key": "goodreads.com/book/show/4099",
+   "status": "pending",
+   "title": "The Pragmatic Programmer: From Journeyman to Master",
+   "author": "",
+   "url": "https://www.goodreads.com/book/show/4099",
+   "source": "mhadidg/software-architecture-books",
+   "matches": [
+    "the-pragmatic-programmer"
+   ],
+   "reason": "same main title, author unknown"
+  },
+  {
+   "key": "goodreads.com/book/show/13629",
+   "status": "pending",
+   "title": "The Mythical Man-Month: Essays on Software Engineering",
+   "author": "",
+   "url": "https://www.goodreads.com/book/show/13629",
+   "source": "mhadidg/software-architecture-books",
+   "matches": [
+    "the-mythical-man-month"
+   ],
+   "reason": "same main title, author unknown"
+  },
+  {
+   "key": "goodreads.com/book/show/27968891",
+   "status": "pending",
+   "title": "Site Reliability Engineering: How Google Runs Production Systems",
+   "author": "",
+   "url": "https://www.goodreads.com/book/show/27968891",
+   "source": "mhadidg/software-architecture-books",
+   "matches": [
+    "site-reliability-engineering-how-google-run-production-syste"
+   ],
+   "reason": "same main title, author unknown"
+  },
+  {
+   "key": "goodreads.com/book/show/48816586",
+   "status": "pending",
+   "title": "Software Engineering at Google: Lessons Learned from Programming Over Time",
+   "author": "",
+   "url": "https://www.goodreads.com/book/show/48816586",
+   "source": "mhadidg/software-architecture-books",
+   "matches": [
+    "software-engineering-at-google"
+   ],
+   "reason": "same main title, author unknown"
+  },
+  {
+   "key": "databaselecture.com",
+   "status": "pending",
+   "title": "Introduction to Database Systems",
+   "author": "Prof. Trummer",
+   "url": "http://www.databaselecture.com/",
+   "source": "pingcap/awesome-database-learning",
+   "matches": [
+    "introduction-to-database-systems"
+   ],
+   "reason": "same short title, author unknown"
+  },
+  {
+   "key": "roadmap.sh/system-design",
+   "status": "pending",
+   "title": "System Design Roadmap",
+   "author": "",
+   "url": "https://roadmap.sh/system-design",
+   "source": "nilbuild/developer-roadmap",
+   "matches": [
+    "design-system-roadmap"
+   ],
+   "reason": "similar title (100%)"
+  },
+  {
+   "key": "github.com/milanm/devops-roadmap",
+   "status": "pending",
+   "title": "DevOps Roadmap",
+   "author": "",
+   "url": "https://github.com/milanm/DevOps-Roadmap",
+   "source": "milanm/DevOps-Roadmap",
+   "matches": [
+    "devops-roadmap"
+   ],
+   "reason": "same short title, author unknown"
+  },
+  {
+   "key": "gitimmersion.com/index.html",
+   "status": "pending",
+   "title": "Git Immersion",
+   "author": "",
+   "url": "https://gitimmersion.com/index.html",
+   "source": "milanm/DevOps-Roadmap",
+   "matches": [
+    "git-immersion"
+   ],
+   "reason": "same short title, author unknown"
+  },
+  {
+   "key": "automatetheboringstuff.com",
+   "status": "pending",
+   "title": "Automate the Boring Stuff with Python book",
+   "author": "",
+   "url": "https://automatetheboringstuff.com/",
+   "source": "milanm/DevOps-Roadmap",
+   "matches": [
+    "automate-the-boring-stuff-with-python"
+   ],
+   "reason": "similar title (80%)"
+  },
+  {
+   "key": "martinfowler.com/articles/continuousIntegration.html",
+   "status": "pending",
+   "title": "Continuous Integration",
+   "author": "",
+   "url": "https://martinfowler.com/articles/continuousIntegration.html",
+   "source": "milanm/DevOps-Roadmap",
+   "matches": [
+    "continuous-integration"
+   ],
+   "reason": "same short title, author unknown"
+  },
+  {
+   "key": "amzn.to/3IJPv0h",
+   "status": "pending",
+   "title": "The DevOps Handbook: How to Create World-Class Agility, Reliability, and Security in Technology Organizations",
+   "author": "",
+   "url": "https://amzn.to/3IJPv0h",
+   "source": "milanm/DevOps-Roadmap",
+   "matches": [
+    "the-devops-handbook"
+   ],
+   "reason": "same main title, author unknown"
+  },
+  {
+   "key": "amazon.com/dp/0321601912",
+   "status": "pending",
+   "title": "Continuous Delivery: Reliable Software Releases through Build, Test, and Deployment Automation",
+   "author": "",
+   "url": "https://www.amazon.com/dp/0321601912",
+   "source": "milanm/DevOps-Roadmap",
+   "matches": [
+    "continuous-delivery"
+   ],
+   "reason": "same main title, author unknown"
+  }
+ ]
+}
