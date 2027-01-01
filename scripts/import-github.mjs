@@ -11,7 +11,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync, renameSync } from '
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
-import { titleKey, parseMarkdown, candidatesFromTree, candidatesFromDirs, candidatesFromJsonList, makeCategorizer, mergeCandidates, canonUrl } from '../src/catalog-import.mjs';
+import { titleKey, applyReviewDecisions, normalizeUrls, parseMarkdown, candidatesFromTree, candidatesFromDirs, candidatesFromJsonList, candidatesFromFccBlocks, candidatesFromRoadmapTopics, makeCategorizer, mergeCandidates, canonUrl } from '../src/catalog-import.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2), flag = (n) => args.includes(`--${n}`), opt = (n) => { const i = args.indexOf(`--${n}`); return i >= 0 ? args[i + 1] : null; };
@@ -43,9 +43,11 @@ function specsOf(s, tree) {
   const out = [...(s.files || [])];
   for (const g of s.filesFromTree || []) for (const n of tree) {
     const m = n.type === 'blob' && n.size > 0 && n.path.match(new RegExp(g.pattern)); if (!m) continue;
-    const suf = (n.path.match(/-([a-z]{2,3}(?:_[A-Z]{2})?)\.md$/) || [])[1], lang = suf && suf !== 'cp' ? suf.replace('_', '-') : 'en';
+    const rd = n.path.match(/README-([A-Za-z]{2,3}(?:[-_][A-Za-z]{2,4})?)\.md$/), suf = (n.path.match(/-([a-z]{2,3}(?:_[A-Z]{2})?)\.md$/) || [])[1];
+    const lang = rd ? rd[1].replace('_', '-') : suf && suf !== 'cp' ? suf.replace('_', '-') : 'en';
     out.push({ path: n.path, defaultType: g.defaultType, fallbackCategory: g.fallbackCategory, lang });
   }
+  if (s.readme) { const r = tree.find((n) => n.type === 'blob' && /^readme(\.md)?$/i.test(n.path)); if (r) out.push({ path: r.path, ...s.readme }); }
   if (s.jsonList) out.push({ path: s.jsonList.path, json: true });
   return out;
 }
@@ -58,12 +60,29 @@ async function fetchSource(s) { // -> { commit, license, tree, files: {path: tex
     meta = { commit, license: info.license ? info.license.spdx_id : null, branch: info.default_branch, archived: info.archived, truncated: !!t.truncated, tree: t.tree.map((n) => ({ path: n.path, type: n.type, size: n.size, sha: n.sha })) };
     writeAtomic(metaP, JSON.stringify(meta));
   }
-  const files = {}, errors = [];
-  const specs = specsOf(s, meta.tree);
-  for (const f of specs) {
-    const cp = join(dir, meta.commit, f.path);
-    if (existsSync(cp)) { files[f.path] = readFileSync(cp, 'utf8'); continue; }
-    try { files[f.path] = await raw(s.repo, meta.commit, f.path); writeAtomic(cp, files[f.path]); } catch (e) { errors.push(`${f.path}: ${e.message}`); }
+  const files = {}, errors = [], specs = specsOf(s, meta.tree);
+  const pool = async (items, n, fn) => { let i = 0; await Promise.all(Array.from({ length: n }, async () => { while (i < items.length) await fn(items[i++]); })); };
+  const getFile = async (path) => { // cached per commit: an interrupted run resumes here
+    const cp = join(dir, meta.commit, path);
+    if (existsSync(cp)) return (files[path] = readFileSync(cp, 'utf8'));
+    try { files[path] = await raw(s.repo, meta.commit, path); writeAtomic(cp, files[path]); return files[path]; } catch (e) { errors.push(`${path}: ${e.message}`); return null; }
+  };
+  await pool(specs, 12, (f) => getFile(f.path));
+  if (s.fccBlocks) { // live superblocks -> their block lists
+    const cur = files[s.jsonList.path] && JSON.parse(files[s.jsonList.path]);
+    await pool(cur ? cur.superblocks : [], 12, (slug) => getFile(`curriculum/structure/superblocks/${slug}.json`));
+  }
+  if (s.topics) { // roadmap topic files in sorted order, stopping once the per-roadmap link cap is reached (bounded, deterministic)
+    const treePaths = new Set(meta.tree.map((n) => n.path));
+    for (const r of s.topics.roadmaps) {
+      if (!treePaths.has(`roadmaps/${r.slug}/${r.slug}.md`) && !meta.tree.some((n) => n.path.startsWith(`roadmaps/${r.slug}/content/`))) continue;
+      const paths = meta.tree.filter((n) => n.type === 'blob' && n.path.startsWith(`roadmaps/${r.slug}/content/`) && n.path.endsWith('.md')).map((n) => n.path).sort();
+      let links = 0;
+      for (let i = 0; i < paths.length && links < s.topics.maxLinksPerRoadmap; i += 16) {
+        const batch = paths.slice(i, i + 16); await pool(batch, 16, (p) => getFile(p));
+        for (const p of batch) links += ((files[p] || '').match(/^\s*[-*]\s+\[@\w+@/gm) || []).length;
+      }
+    }
   }
   return { ...meta, files, errors, specs };
 }
@@ -71,9 +90,16 @@ async function fetchSource(s) { // -> { commit, license, tree, files: {path: tex
 function candidatesFor(s, got) {
   const c = [], errs = [...got.errors]; let skipped = 0;
   if (s.self) c.push({ title: s.self.title, author: '', url: s.self.url || null, altUrls: [], formats: ['html'], isbn: null, headingPath: [s.self.category], type: s.self.type, repoPath: '', repoUrl: `https://github.com/${s.repo}`, self: true });
-  for (const f of got.specs.filter((x) => !x.json)) if (got.files[f.path] != null) { const r = parseMarkdown(got.files[f.path], { repo: s.repo, path: f.path, defaultType: f.defaultType || 'book', mode: f.mode || 'links', dropHosts: f.dropHosts || [], includeHeadings: f.includeHeadings || null, titleSuffix: f.titleSuffix || '', lang: f.lang || null }); skipped += r.skipped; for (const x of r.candidates) c.push({ ...x, fallbackCategory: f.fallbackCategory }); }
+  for (const f of got.specs.filter((x) => !x.json)) if (got.files[f.path] != null) { const r = parseMarkdown(got.files[f.path], { repo: s.repo, path: f.path, defaultType: f.defaultType || 'book', mode: f.mode || 'links', dropHosts: f.dropHosts || [], includeHeadings: f.includeHeadings || null, includeHeadingPattern: f.includeHeadingPattern || null, maxItems: f.maxItems || Infinity, headingLinks: !!f.headingLinks, titleSuffix: f.titleSuffix || '', lang: f.lang || null }); skipped += r.skipped; for (const x of r.candidates) c.push({ ...x, fallbackCategory: f.fallbackCategory }); }
   if (s.tree) c.push(...candidatesFromTree(got.tree, { repo: s.repo, branch: got.branch || 'HEAD', exts: s.tree.exts, under: s.tree.under || '' }));
   if (s.jsonList && got.files[s.jsonList.path] != null) c.push(...candidatesFromJsonList(JSON.parse(got.files[s.jsonList.path]), { repo: s.repo, ...s.jsonList }));
+  if (s.fccBlocks && s.jsonList && got.files[s.jsonList.path] != null) {
+    const dirs = new Set(got.tree.filter((n) => n.type === 'tree' && n.path.startsWith(`${s.fccBlocks.under}`)).map((n) => n.path.slice(s.fccBlocks.under.length)).filter((x) => x && !x.includes('/')));
+    const blocksOf = (j) => (Array.isArray(j) ? j.flatMap(blocksOf) : j && typeof j === 'object' ? Object.entries(j).flatMap(([k, v]) => (k === 'blocks' && Array.isArray(v) ? v.filter((x) => typeof x === 'string') : blocksOf(v))) : []); // flat list, or chapters > modules > blocks
+    const sbs = JSON.parse(got.files[s.jsonList.path]).superblocks.map((slug) => ({ slug, blocks: [...new Set(blocksOf(got.files[`curriculum/structure/superblocks/${slug}.json`] ? JSON.parse(got.files[`curriculum/structure/superblocks/${slug}.json`]) : {}))] }));
+    c.push(...candidatesFromFccBlocks(sbs, dirs, { repo: s.repo, branch: got.branch || 'main', under: s.fccBlocks.under }));
+  }
+  if (s.topics) for (const r of s.topics.roadmaps) { const files = Object.keys(got.files).filter((p) => p.startsWith(`roadmaps/${r.slug}/content/`)).sort().map((path) => ({ path, text: got.files[path] })); if (files.length) c.push(...candidatesFromRoadmapTopics(files, { repo: s.repo, roadmap: r.slug, title: r.title, category: r.category, max: s.topics.maxLinksPerRoadmap })); }
   if (s.dirs) c.push(...candidatesFromDirs(got.tree, { repo: s.repo, ...s.dirs }));
   if (got.truncated) errs.push('tree truncated by GitHub API: partial listing');
   return { candidates: c, skipped, errors: errs };
@@ -81,6 +107,7 @@ function candidatesFor(s, got) {
 
 async function main() {
   const reg = readJson(P.sources, { sources: [], discovery: [] }), cats = readJson(P.cats, { categories: [] }).categories, categorizer = makeCategorizer(cats);
+  reg.sources = [...reg.sources, ...readJson(join(LIB, 'awesome-expansion.json'), { sources: [] }).sources];
   let targets = reg.sources;
   const repoArg = opt('repo'), idArg = opt('source');
   if (repoArg) { const m = repoArg.match(/github\.com\/([^/\s]+\/[^/\s#?]+?)(?:\.git)?\/?$/); if (!m) throw new Error('expected https://github.com/<owner>/<repo>'); targets = reg.sources.filter((s) => s.repo.toLowerCase() === m[1].toLowerCase()); if (!targets.length) { targets = [{ id: m[1].toLowerCase().replace(/\W+/g, '-'), repo: m[1], role: 'link-list', files: [{ path: 'README.md' }], tree: { exts: ['pdf', 'epub'] }, unregistered: true }]; } }
@@ -102,8 +129,10 @@ async function main() {
     rows.push(row);
   }
   // phase 2: merge. Repeat until nothing changes so the result never depends on source order (uncertain items resolve against the full catalog).
+  const fixed = normalizeUrls(books, '2027-01-01T00:00:00.000Z'); if (fixed.reverted || fixed.parens) console.log(`url cleanup:`, fixed);
   let prev = '';
   for (let pass = 1; pass <= 4; pass++) {
+    applyReviewDecisions(books, queue.items, { hasProgress });
     for (const { s, got, candidates, row } of plans) {
       const source = { name: s.repo, url: `https://github.com/${s.repo}`, commit: got.commit.slice(0, 7) }, listLicense = s.listLicense || null;
       const groups = new Map(); for (const c of candidates) { const k = c.fallbackCategory || (s.self && s.self.category) || 'Computer Science'; (groups.get(k) || groups.set(k, []).get(k)).push(c); }
@@ -133,6 +162,10 @@ async function main() {
   console.table(rows.map((r) => ({ source: r.repo, discovered: r.discovered, new: r.new, duplicates: r.duplicates, versions: r.versions, review: r.review, status: r.status })));
   for (const r of rows) for (const e of r.errors) console.error(`  ${r.repo}: ${e}`);
   console.log(`catalog ${before} -> ${books.length} resources${flag('apply') ? '' : ' (PREVIEW: nothing written; rerun with --apply)'}`);
+  if (flag('check')) { // verify without writing: would an --apply change anything?
+    const same = (p, o) => existsSync(p) && readFileSync(p, 'utf8') === JSON.stringify(o, null, 1) + '\n', stale = [same(P.catalog, catalog) ? null : 'catalog.json', same(P.review, queue) ? null : 'review-queue.json'].filter(Boolean);
+    console.log(stale.length ? `NOT up to date: --apply would change ${stale.join(', ')}` : 'up to date: --apply would change nothing'); process.exit(stale.length ? 1 : 0);
+  }
   if (!flag('apply')) return;
   if (targets[0].unregistered) { const { unregistered, ...s } = targets[0]; reg.sources.push(s); writeAtomic(P.sources, JSON.stringify(reg, null, 1) + '\n'); }
   writeAtomic(P.catalog, JSON.stringify(catalog, null, 1) + '\n');
@@ -140,5 +173,5 @@ async function main() {
   report.totals = { resources: books.length, pendingReview: queue.items.filter((i) => i.status === 'pending' && !i.decision).length }; report.updatedAt = new Date().toISOString();
   writeAtomic(P.report, JSON.stringify(report, null, 1) + '\n');
 }
-main().catch((e) => { console.error(e.message); process.exit(1); });
+main().catch((e) => { console.error(process.env.DEBUG ? e.stack : e.message); process.exit(1); });
 export { canonUrl };

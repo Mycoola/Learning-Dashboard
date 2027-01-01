@@ -50,7 +50,8 @@ test('HTTP: list, save, file serving only for present catalog files, foreign ori
   const srv = createApp(mk(), { library: createLibrary({ dir }) }); await new Promise((ok) => srv.listen(0, '127.0.0.1', ok));
   const u = `http://127.0.0.1:${srv.address().port}`;
   try {
-    const list = await (await fetch(`${u}/api/library`)).json(); assert.equal(list.books.length, real.length); assert.equal(list.books.filter((b) => b.available).length, 1);
+    const list = await (await fetch(`${u}/api/library`)).json(); assert.equal(list.total, real.length); assert.equal(list.rows.length, Math.min(100, real.length)); assert.equal(list.stats.local, 1); // paged: only one page is sent
+    const full = await (await fetch(`${u}/api/library?limit=500&av=local`)).json(); assert.equal(full.matched, 1); assert.equal(full.rows[0].availability, 'local');
     const put = (h = {}) => fetch(`${u}/api/library/progress/${id}`, { method: 'PUT', headers: { 'content-type': 'application/json', ...h }, body: JSON.stringify({ rev: 0, progress: rec() }) });
     assert.equal((await put({ origin: 'http://evil.example' })).status, 403); assert.equal((await put()).status, 200); assert.equal((await put()).status, 409);
     const ok = await fetch(`${u}/library/file/${id}`); assert.equal(ok.status, 200); assert.equal(ok.headers.get('content-type'), 'application/pdf');

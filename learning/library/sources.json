@@ -138,7 +138,15 @@
      "defaultType": "tutorial",
      "fallbackCategory": "Architecture & System Design"
     }
-   ]
+   ],
+   "filesFromTree": [
+    {
+     "pattern": "^README-[\\w-]+\\.md$",
+     "defaultType": "tutorial",
+     "fallbackCategory": "Architecture & System Design"
+    }
+   ],
+   "note": "English README plus the translated READMEs (language-tagged; mostly the same links, so they add attribution)."
   },
   {
    "id": "software-architecture-books",
@@ -189,7 +197,183 @@
    "dirs": {
     "under": "roadmaps/",
     "urlTemplate": "https://roadmap.sh/{slug}"
-   }
+   },
+   "topics": {
+    "maxLinksPerRoadmap": 100,
+    "roadmaps": [
+     {
+      "slug": "frontend",
+      "title": "Frontend",
+      "category": "Web & Angular"
+     },
+     {
+      "slug": "backend",
+      "title": "Backend",
+      "category": "Software Engineering"
+     },
+     {
+      "slug": "devops",
+      "title": "DevOps",
+      "category": "DevOps & Cloud"
+     },
+     {
+      "slug": "qa",
+      "title": "QA",
+      "category": "QA & Test Automation"
+     },
+     {
+      "slug": "ai-engineer",
+      "title": "AI Engineer",
+      "category": "Machine Learning & AI"
+     },
+     {
+      "slug": "ai-agents",
+      "title": "AI Agents",
+      "category": "Claude Code & AI Agents"
+     },
+     {
+      "slug": "claude-code",
+      "title": "Claude Code",
+      "category": "Claude Code & AI Agents"
+     },
+     {
+      "slug": "system-design",
+      "title": "System Design",
+      "category": "Architecture & System Design"
+     },
+     {
+      "slug": "software-architect",
+      "title": "Software Architect",
+      "category": "Architecture & System Design"
+     },
+     {
+      "slug": "api-design",
+      "title": "API Design",
+      "category": "Architecture & System Design"
+     },
+     {
+      "slug": "computer-science",
+      "title": "Computer Science",
+      "category": "Computer Science"
+     },
+     {
+      "slug": "cyber-security",
+      "title": "Cyber Security",
+      "category": "Networking & Security"
+     },
+     {
+      "slug": "postgresql-dba",
+      "title": "PostgreSQL",
+      "category": "Databases"
+     },
+     {
+      "slug": "mongodb",
+      "title": "MongoDB",
+      "category": "Databases"
+     },
+     {
+      "slug": "redis",
+      "title": "Redis",
+      "category": "Databases"
+     },
+     {
+      "slug": "git-github",
+      "title": "Git and GitHub",
+      "category": "Software Engineering"
+     },
+     {
+      "slug": "javascript",
+      "title": "JavaScript",
+      "category": "Programming Languages"
+     },
+     {
+      "slug": "typescript",
+      "title": "TypeScript",
+      "category": "Programming Languages"
+     },
+     {
+      "slug": "python",
+      "title": "Python",
+      "category": "Programming Languages"
+     },
+     {
+      "slug": "java",
+      "title": "Java",
+      "category": "Programming Languages"
+     },
+     {
+      "slug": "golang",
+      "title": "Go",
+      "category": "Programming Languages"
+     },
+     {
+      "slug": "docker",
+      "title": "Docker",
+      "category": "DevOps & Cloud"
+     },
+     {
+      "slug": "kubernetes",
+      "title": "Kubernetes",
+      "category": "DevOps & Cloud"
+     },
+     {
+      "slug": "aws",
+      "title": "AWS",
+      "category": "DevOps & Cloud"
+     },
+     {
+      "slug": "linux",
+      "title": "Linux",
+      "category": "DevOps & Cloud"
+     },
+     {
+      "slug": "react",
+      "title": "React",
+      "category": "Web & Angular"
+     },
+     {
+      "slug": "angular",
+      "title": "Angular",
+      "category": "Web & Angular"
+     },
+     {
+      "slug": "nodejs",
+      "title": "Node.js",
+      "category": "Web & Angular"
+     },
+     {
+      "slug": "machine-learning",
+      "title": "Machine Learning",
+      "category": "Machine Learning & AI"
+     },
+     {
+      "slug": "ai-data-scientist",
+      "title": "AI and Data Scientist",
+      "category": "Machine Learning & AI"
+     },
+     {
+      "slug": "datastructures-and-algorithms",
+      "title": "Data Structures and Algorithms",
+      "category": "Algorithms & Data Structures"
+     },
+     {
+      "slug": "aspnet-core",
+      "title": "ASP.NET Core",
+      "category": ".NET & C#"
+     },
+     {
+      "slug": "code-review",
+      "title": "Code Review",
+      "category": "Software Engineering"
+     },
+     {
+      "slug": "engineering-manager",
+      "title": "Engineering Manager",
+      "category": "Career & Soft Skills"
+     }
+    ]
+   },
+   "note": "Roadmap pages registered (98). Topic pages: the learning links (articles, videos, courses, official docs) of a curated list of roadmaps relevant to the dashboard's categories, first 100 links per roadmap in path order. Other roadmaps' topic pages are not imported. The repo content carries a custom (NOASSERTION) license: only titles and links are cataloged."
   },
   {
    "id": "freecodecamp",
@@ -201,12 +385,15 @@
     "category": "Web & Angular",
     "url": "https://www.freecodecamp.org/learn"
    },
-   "note": "Each live superblock (certification course) is one course entry (URL checked via the site's page-data). Lesson-level files are not imported individually.",
+   "note": "Live superblocks as courses plus each of their English lesson blocks (folder in the repo) as a course entry. Individual lesson files and the translated curricula are not imported.",
    "jsonList": {
     "path": "curriculum/structure/curriculum.json",
     "key": "superblocks",
     "urlTemplate": "https://www.freecodecamp.org/learn/{slug}/",
     "type": "course"
+   },
+   "fccBlocks": {
+    "under": "curriculum/challenges/english/blocks/"
    }
   },
   {
