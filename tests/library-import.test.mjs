@@ -103,3 +103,13 @@ test('dashboard: totals, search, filters, external link, and progress survives r
     assert.equal(await page.getByLabel('Personal notes').inputValue(), 'kept'); assert.equal(await page.getByLabel('Current page').inputValue(), '7');
   } finally { await browser.close(); }
 });
+test('#overview shows library totals of unique resources', { skip: existsSync(PW) ? false : 'playwright not installed', timeout: 60000 }, async () => {
+  const { chromium } = await import(PW);
+  const dir = mkdtempSync(join(tmpdir(), 'lib-ov-')); mkdirSync(join(dir, 'library', 'books'), { recursive: true }); cpSync(lib('catalog.json'), join(dir, 'library', 'catalog.json'));
+  const srv = createApp(mkdtempSync(join(tmpdir(), 'lib-ov-c-')), { library: createLibrary({ dir }) }).listen(0), browser = await chromium.launch();
+  try {
+    const page = await browser.newPage(); await page.goto(`http://127.0.0.1:${srv.address().port}/#overview`);
+    const box = page.locator('#overview-library'); await box.waitFor();
+    assert.equal(await box.locator('.card .n').first().innerText(), String(books.length)); assert.match(await box.innerText(), /In progress[\s\S]*Completed/);
+  } finally { await browser.close(); srv.closeAllConnections(); srv.close(); }
+});

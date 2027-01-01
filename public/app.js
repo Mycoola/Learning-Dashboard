@@ -49,6 +49,10 @@
     main.replaceChildren(el('h2', {}, 'Overview'), el('p', { class: 'sub' }, 'Your tracks, lessons and progress. Progress is saved in this browser.'),
       el('div', { class: 'cards' }, stat(tracks.length, 'Tracks'), stat(`${got}/${total}`, 'Lessons completed'), stat(tracks.reduce((n, t) => n + t.records.length, 0), 'Learning records')),
       tracks.length ? el('div', { class: 'cards' }, ...tracks.map((t) => el('a', { class: 'card', href: `#track/${t.id}`, style: 'color:inherit;text-decoration:none' }, el('div', { class: 'n' }, t.title), el('div', { class: 'l' }, `${t.lessons.length} lessons · ${pct(t)}% done`), el('div', { class: 'bar' }, el('i', { style: `width:${pct(t)}%` }))))) : empty('No tracks found. Set LEARNING_DIR to a folder whose sub-folders contain MISSION.md.'));
+    fetch('/api/library').then((r) => r.json()).then((lib) => { // library totals count unique resources (server-stored progress), not source references
+      const n = (s) => lib.books.filter((b) => (b.progress ? b.progress.status : 'not_started') === s).length, box = el('div', { id: 'overview-library' }, el('h3', {}, el('a', { href: '#library' }, 'Learning Library')), el('div', { class: 'cards' }, stat(lib.books.length, 'Unique resources'), stat(n('reading'), 'In progress'), stat(n('completed'), 'Completed'), stat(n('on_hold'), 'On hold')));
+      if (location.hash === '' || location.hash === '#overview') main.append(box);
+    }).catch(() => {});
   };
   const stat = (n, l) => el('div', { class: 'card' }, el('div', { class: 'n' }, String(n)), el('div', { class: 'l' }, l));
 
