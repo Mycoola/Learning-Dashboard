@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm test)",
+      "Bash(npm run check:library)",
+      "Bash(npm run check:import)",
+      "Bash(npm run check:commit -- *)",
+      "Bash(node scripts/check-library.mjs)",
+      "Bash(node scripts/resolve-review.mjs --sample *)",
+      "Bash(git status*)",
+      "Bash(git diff --stat*)",
+      "Bash(git diff --name-only*)",
+      "Bash(git log --oneline*)"
+    ]
+  }
+}
