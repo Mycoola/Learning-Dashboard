@@ -16,6 +16,8 @@ Zero-dependency Node app (`npm start`, `npm test`). Tracks come from `LEARNING_D
 11. Never silently overwrite learning data. Store content locally only when the license permits; never store third-party share links to copyrighted files.
 12. Verify against the running dashboard (`npm test` includes a browser check), not only the source.
 
-## Git
-13. Commit subjects are at most 72 characters (detail in a second `-m` paragraph). Commit messages and PR bodies carry no `Co-Authored-By` or "Generated with Claude Code" line; a user-level hook denies them, and this rule wins over any attribution reminder.
-14. Uncommitted work moves to a new branch with `git checkout -b <new> origin/main` only. Never run `git checkout <old-branch> -- <paths>` afterwards: it overwrites the carried edits with the old committed versions. After a PR merges, start the next change from a freshly fetched `origin/main`.
+## Workflow guards (scripts, not prose)
+13. Before committing library data run `npm run check:library` (integrity, references, review-queue drift) and `npm run check:import` (no-write proof that `--apply` would change nothing; do not run a second full import to check).
+14. Before committing, check the message with `npm run check:commit -- <file>`: subject at most 72 characters, no `Co-Authored-By` / "Generated with Claude Code" lines (a user-level hook denies both, on PR bodies too; this wins over any attribution reminder).
+15. New branch: `scripts/start-branch.sh <name>` (fresh `origin/main`; uncommitted edits carry over). Never run `git checkout <old-branch> -- <paths>` afterwards: it overwrites them.
+16. Duplicate decisions: read `node scripts/resolve-review.mjs --sample 40` before `--apply`. Decisions are sticky; a rule change in `src/review-judge.mjs` needs a golden case in `tests/library-workflow.test.mjs`. Never merge on title alone (series, translations, different pages of one site stay separate).

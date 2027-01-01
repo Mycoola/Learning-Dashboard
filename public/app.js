@@ -81,8 +81,9 @@
 
   function route() {
     document.body.classList.remove('nav-open'); $('#side-toggle').setAttribute('aria-expanded', 'false');
-    const [kind, id, file] = location.hash.slice(1).split('/'), t = tracks.find((x) => x.id === id); drawNav(kind === 'career' || kind === 'library' ? kind : kind === 'track' ? `track/${id}` : kind === 'lesson' || kind === 'record' ? `track/${id}` : 'overview');
+    const [kind, id, file] = location.hash.slice(1).split('/'), t = tracks.find((x) => x.id === id); drawNav(kind === 'career' || kind === 'library' ? kind : kind === 'library-review' ? 'library' : kind === 'track' ? `track/${id}` : kind === 'lesson' || kind === 'record' ? `track/${id}` : 'overview');
     if (kind === 'career') window.CareerView({ main, el, setCrumbs, toast, skillId: id }).then(() => { document.title = 'Career · Learning Dashboard'; });
+    else if (kind === 'library-review') window.LibraryView({ main, el, setCrumbs, toast, review: true }).then(() => { document.title = 'Review queue · Learning Dashboard'; });
     else if (kind === 'library') window.LibraryView({ main, el, setCrumbs, toast, bookId: id }).then(() => { document.title = 'Learning Library · Learning Dashboard'; });
     else if (!kind || kind === 'overview') overview(); else if (kind === 'track' && t) trackView(t); else if ((kind === 'lesson' || kind === 'record') && t) fileView(kind, t, file); else missing();
     document.title = `${crumbs.textContent.split(' / ').pop()} · Learning Dashboard`;

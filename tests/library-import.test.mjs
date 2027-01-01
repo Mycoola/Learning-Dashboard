@@ -17,6 +17,7 @@ const base = () => [{ id: 'clean-code', title: 'Clean Code', author: 'Robert C. 
   { id: 'building-microservices-1st-ed', title: 'Building Microservices (1st ed.)', author: 'Sam Newman', category: 'Architecture & System Design', topics: [], formats: ['pdf'], files: ['bm1.pdf'], totalPagesHint: null, license: { status: 'x', redistributable: false, note: '' }, source: { name: 'a/b', url: 'https://github.com/a/b', path: 'bm1.pdf', commit: '1' } }];
 
 test('normalization: titles, editions, URLs', () => {
+  assert.equal(titleKey('Empty brackets () and []'), 'empty brackets and'); // must not throw on empty () / []
   assert.equal(titleKey('The Pragmatic Programmer (PDF)'), titleKey('Pragmatic Programmer, 2nd Edition') && 'pragmatic programmer');
   assert.equal(titleKey('Clean Code (2008)'), titleKey('clean  code'));
   assert.equal(editionOf('Building Microservices (2nd ed.)'), 2); assert.equal(editionOf('Clean Code'), null);
@@ -71,7 +72,9 @@ test('every registered source is accounted for; discovery topics are not importe
   const reg = JSON.parse(readFileSync(lib('sources.json'), 'utf8')), rep = JSON.parse(readFileSync(lib('import-report.json'), 'utf8'));
   assert.equal(reg.sources.length, 16); assert.equal(reg.discovery.length, 5); for (const d of reg.discovery) assert.equal(d.status, 'discovery-only');
   for (const s of reg.sources) { const r = rep.sources[s.id]; assert.ok(r, `no import result for ${s.repo}`); assert.ok(['ok', 'partial'].includes(r.status), `${s.repo}: ${r.status}`); assert.ok(existsSync(lib(`snapshots/${s.repo.replace('/', '__')}.json`))); }
-  const known = new Set(reg.sources.map((s) => s.repo)); for (const b of books) for (const x of [b.source, ...(b.alsoFrom || [])]) assert.ok(known.has(x.name) || x.name === 'iamindian/References_Books', `unregistered source ${x.name}`);
+  const exp = JSON.parse(readFileSync(lib('awesome-expansion.json'), 'utf8')).sources; assert.ok(exp.length >= 15 && exp.length <= 30, 'bounded expansion');
+  for (const s of exp) { assert.ok(rep.sources[s.id], `no import result for ${s.repo}`); assert.ok(existsSync(lib(`snapshots/${s.repo.replace('/', '__')}.json`))); }
+  const known = new Set([...reg.sources, ...exp].map((s) => s.repo)); for (const b of books) for (const x of [b.source, ...(b.alsoFrom || [])]) assert.ok(known.has(x.name) || x.name === 'iamindian/References_Books', `unregistered source ${x.name}`);
 });
 test('no copyrighted/binary files are tracked; third-party share links are not stored', () => {
   assert.ok(!books.some((b) => JSON.stringify(b).includes('pan.baidu.com')));

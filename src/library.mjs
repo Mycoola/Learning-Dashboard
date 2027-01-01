@@ -2,7 +2,7 @@
 // Book files live in learning/library/books/ (gitignored, private). Progress writes are atomic (tmp + rename), keep one .bak, and are revision-checked so a stale tab cannot clobber newer data.
 import { readFileSync, writeFileSync, renameSync, copyFileSync, existsSync, mkdirSync, realpathSync, statSync, readdirSync } from 'node:fs';
 import { join, dirname, sep } from 'node:path';
-import { canonUrl, needsLicenseReview } from './catalog-import.mjs';
+import { canonUrl, needsLicenseReview, titleKey } from './catalog-import.mjs';
 import { localHashIndex } from './file-hash.mjs';
 
 export const STATUSES = ['not_started', 'reading', 'completed', 'on_hold'];
@@ -61,6 +61,46 @@ export function createLibrary({ dir }) {
       return { ...b, alsoFrom, available, availability, licenseReview: needsLicenseReview(b), linkStatus: link ? link.s : null, sources: [b.source.name, ...alsoFrom.map((x) => x.name)].filter((n, i, a) => a.indexOf(n) === i), progress: p.books[b.id] ? { ...p.books[b.id], percent: percent(p.books[b.id]) } : null };
     }) };
   };
+  // ---- paginated API ----
+  // Per-book derived facts (availability, search text, ...) are rebuilt only when the catalog, link results or local book files change.
+  let ixCache = null;
+  const index = () => {
+    const cat = catalog(), ls = links(), idx = byHash(); let names = ''; try { names = readdirSync(booksDir).join('\0'); } catch { /* no books dir */ }
+    if (ixCache && ixCache.cat === cat && ixCache.ls === ls && ixCache.idx === idx && ixCache.names === names) return ixCache;
+    const count = (m, k) => m.set(k, (m.get(k) || 0) + 1), f = { categories: new Map(), sources: new Map(), types: new Map(), languages: new Map(), availability: new Map() };
+    const rows = cat.map((b) => {
+      const available = !!localFile(b, idx), link = b.url ? (ls[canonUrl(b.url)] || null) : null, sources = [b.source.name, ...(b.alsoFrom || []).map((x) => x.name)].filter((n, i, a) => a.indexOf(n) === i);
+      const r = { b, available, link, sources, availability: available ? 'local' : link && link.s === 'dead' ? 'unavailable' : b.url ? 'external' : 'catalog-only', licenseReview: needsLicenseReview(b), lang: b.language || 'en', type: b.type || 'book', dup: !!b.possibleDuplicateOf, hay: [b.title, b.author, ...(b.topics || []), ...sources].join(' ').toLowerCase() };
+      count(f.categories, b.category); for (const a of b.alsoIn || []) count(f.categories, a); for (const x of sources) count(f.sources, x); count(f.types, r.type); count(f.languages, r.lang); count(f.availability, r.availability); return r;
+    });
+    const fac = Object.fromEntries(Object.entries(f).map(([k, m]) => [k, [...m].sort((a, b) => a[0].localeCompare(b[0]))]));
+    return (ixCache = { cat, ls, idx, names, rows, byId: new Map(rows.map((r) => [r.b.id, r])), facets: fac });
+  };
+  const statusOf = (p, id) => (p.books[id] ? p.books[id].status : 'not_started');
+  const slim = (r, p) => ({ id: r.b.id, title: r.b.title, author: r.b.author || '', category: r.b.category, type: r.type, language: r.lang === 'en' ? undefined : r.lang, availability: r.availability, licenseReview: r.licenseReview || undefined, possibleDuplicate: r.dup || undefined, status: statusOf(p, r.b.id), percent: p.books[r.b.id] ? percent(p.books[r.b.id]) : 0 });
+  const list = (q) => { // q: URLSearchParams. Filtering, counting and paging happen here so the browser never downloads the whole catalog.
+    const p = load(), ix = index(), g = (k) => q.get(k) || '', text = g('q').toLowerCase().trim(), cat = g('cat'), st = g('st'), src = g('src'), type = g('type'), av = g('av'), lang = g('lang'), lic = g('lic') === '1', dup = g('dup') === '1';
+    const offset = Math.max(0, Number(g('offset')) || 0), limit = Math.min(500, Math.max(1, Number(g('limit')) || 100));
+    const hits = ix.rows.filter((r) => (!cat || r.b.category === cat || (r.b.alsoIn || []).includes(cat)) && (!st || statusOf(p, r.b.id) === st) && (!src || r.sources.includes(src)) && (!type || r.type === type) && (!av || r.availability === av) && (!lang || r.lang === lang) && (!lic || r.licenseReview) && (!dup || r.dup) && (!text || text.split(/\s+/).every((w) => r.hay.includes(w))));
+    const stats = { total: ix.rows.length, not_started: 0, reading: 0, completed: 0, on_hold: 0, local: 0 }; for (const r of ix.rows) { stats[statusOf(p, r.b.id)]++; if (r.available) stats.local++; }
+    const recent = Object.entries(p.books).filter(([id]) => ix.byId.has(id)).sort((a, b) => String(b[1].lastOpenedAt).localeCompare(String(a[1].lastOpenedAt))).slice(0, 3).map(([id]) => slim(ix.byId.get(id), p));
+    const qi = cached(queuePath, (t) => JSON.parse(t).items || [], []);
+    return { rev: p.rev, reviewPending: qi.filter((i) => !i.decision).length, total: ix.rows.length, matched: hits.length, offset, limit, rows: hits.slice(offset, offset + limit).map((r) => slim(r, p)), facets: ix.facets, stats, recent };
+  };
+  const detail = (id) => {
+    const ix = index(), r = ix.byId.get(id); if (!r) throw Object.assign(new Error('unknown book'), { code: 404 });
+    const p = load(), b = r.b, ref = (x) => ({ id: x.b.id, title: x.b.title });
+    const others = ix.rows.filter((x) => x.b.id !== id && (x.b.id === b.versionOf || x.b.versionOf === id || (b.versionOf && x.b.versionOf === b.versionOf))).map(ref);
+    const { blobShas, ...rest } = b, alsoFrom = (b.alsoFrom || []).map(({ key, ...x }) => x);
+    return { rev: p.rev, book: { ...rest, hasBlobShas: !!blobShas, alsoFrom, available: r.available, availability: r.availability, licenseReview: r.licenseReview, linkStatus: r.link ? r.link.s : null, linkClass: r.link ? r.link.class || null : null, sources: r.sources, progress: p.books[id] ? { ...p.books[id], percent: percent(p.books[id]) } : null }, others, duplicates: (b.possibleDuplicateOf || []).filter((d) => ix.byId.has(d)).map((d) => ref(ix.byId.get(d))) };
+  };
+  const queuePath = join(dir, 'library', 'review-queue.json');
+  const review = () => { // pending review items with evidence, plus decided counts (read-only; decisions are made in review-queue.json)
+    const items = cached(queuePath, (t) => JSON.parse(t).items || [], []), ix = index(), flagged = new Map();
+    for (const r of ix.rows) if (r.dup) flagged.set((r.b.url && canonUrl(r.b.url)) || `src:${r.b.source.name}::${titleKey(r.b.title)}`.toLowerCase(), r.b.id);
+    const count = (d) => items.filter((i) => i.decision === d).length, pending = items.filter((i) => !i.decision);
+    return { counts: { merge: count('merge'), separate: count('separate'), pending: pending.length }, items: pending.map((i) => ({ id: i.id || null, title: i.title, author: i.author || '', source: i.source, url: i.url || null, recommendation: i.recommendation || null, confidence: i.confidence || null, explanation: i.explanation || i.reason, signals: (i.evidence && i.evidence.signals) || [], entryId: flagged.get(i.key) || null, match: i.evidence ? i.evidence.match : null })) };
+  };
   const put = (id, rec, rev) => { // rev = revision the client last saw; mismatch means another tab/browser wrote since
     if (!catalog().some((b) => b.id === id)) throw Object.assign(new Error('unknown book'), { code: 404 });
     const d = load(); if (rev !== d.rev) throw Object.assign(new Error('progress changed elsewhere; reload'), { code: 409 });
@@ -87,8 +127,11 @@ export function createLibrary({ dir }) {
   const handle = async (req, res, url, send, body) => {
     const m = url.pathname.match(/^\/api\/library\/progress\/([\w-]+)$/);
     try {
-      if (req.method === 'GET' && url.pathname === '/api/library') return send(200, JSON.stringify(view()));
-      if (req.method === 'GET' && url.pathname === '/api/library/summary') { const v = view().books, n = (st) => v.filter((b) => (b.progress ? b.progress.status : 'not_started') === st).length; return send(200, JSON.stringify({ total: v.length, not_started: n('not_started'), reading: n('reading'), completed: n('completed'), on_hold: n('on_hold'), local: v.filter((b) => b.availability === 'local').length })); }
+      const bk = url.pathname.match(/^\/api\/library\/book\/([\w-]+)$/);
+      if (req.method === 'GET' && url.pathname === '/api/library') return send(200, JSON.stringify(list(url.searchParams)));
+      if (req.method === 'GET' && bk) return send(200, JSON.stringify(detail(bk[1])));
+      if (req.method === 'GET' && url.pathname === '/api/library/review') return send(200, JSON.stringify(review()));
+      if (req.method === 'GET' && url.pathname === '/api/library/summary') return send(200, JSON.stringify(list(new URLSearchParams('limit=1')).stats));
       if (req.method === 'GET' && url.pathname === '/api/library/export') return send(200, JSON.stringify(exportAll(), null, 1), 'application/json', { 'content-disposition': 'attachment; filename="learning-library-progress.json"' });
       if (req.method === 'PUT' && m) { const b = await body(); return send(200, JSON.stringify({ rev: put(m[1], b.progress, b.rev).rev })); }
       if (req.method === 'POST' && url.pathname === '/api/library/import') return send(200, JSON.stringify(importMerge(await body())));
@@ -96,5 +139,5 @@ export function createLibrary({ dir }) {
     send(404, '{"error":"not found"}');
   };
   const file = (id) => { const b = catalog().find((x) => x.id === id), p = b && localFile(b); return p ? { path: p, type: p.endsWith('.pdf') ? 'application/pdf' : 'application/octet-stream' } : null; };
-  return { handle, file, view, put, importMerge, exportAll, load };
+  return { handle, file, view, list, detail, review, put, importMerge, exportAll, load };
 }

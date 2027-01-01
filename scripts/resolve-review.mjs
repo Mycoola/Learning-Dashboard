@@ -1,35 +1,47 @@
 #!/usr/bin/env node
 // Evidence-based triage of learning/library/review-queue.json.
-//   node scripts/resolve-review.mjs            print the plan (no writes)
-//   node scripts/resolve-review.mjs --apply    record decisions + evidence in the queue and write docs/REVIEW-REPORT.md
-// Only high-confidence cases get a `decision` (merge | separate). Everything else stays pending: the importer keeps BOTH records
-// (the candidate is imported with `possibleDuplicateOf`) until a human sets `decision`. Human decisions are never overwritten.
-// After --apply, re-run `node scripts/import-github.mjs --apply` to act on the decisions.
+//   node scripts/resolve-review.mjs                 plan only (no writes): counts + a deterministic SAMPLE of what would be auto-decided
+//   node scripts/resolve-review.mjs --sample 40     larger sample (look at it before applying)
+//   node scripts/resolve-review.mjs --apply         record decisions + evidence in the queue and write docs/REVIEW-REPORT.md
+//   node scripts/resolve-review.mjs --accept-separate   also accept every "separate" recommendation (recorded as decidedBy: user-bulk)
+// Only high-confidence cases get a `decision` (merge | separate; rules in src/review-judge.mjs). Everything else stays pending: the importer keeps
+// BOTH records (candidate imported with `possibleDuplicateOf`) until a human sets `decision`. Decisions already in the queue (auto or human) are
+// sticky: never recomputed, so they cannot drift between imports. Item ids (`rq-xxxxxxxx`) are derived from the stable key.
+// After --apply, run `node scripts/import-github.mjs --apply` to act on the decisions.
 import { readFileSync, writeFileSync, renameSync } from 'node:fs';
 import { join, dirname } from 'node:path';
+import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { judge } from '../src/review-judge.mjs';
+import { canonUrl, titleKey } from '../src/catalog-import.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..'), LIB = join(process.env.LEARNING_LIBRARY_DIR || join(ROOT, 'learning'), 'library');
-const apply = process.argv.includes('--apply') || process.argv.includes('--accept-separate');
+const args = process.argv.slice(2), apply = args.includes('--apply') || args.includes('--accept-separate'), acceptSep = args.includes('--accept-separate');
+const sampleN = args.includes('--sample') ? Number(args[args.indexOf('--sample') + 1]) : 16;
 const catalog = JSON.parse(readFileSync(join(LIB, 'catalog.json'), 'utf8')), byId = new Map(catalog.books.map((b) => [b.id, b]));
 const queue = JSON.parse(readFileSync(join(LIB, 'review-queue.json'), 'utf8'));
-const acceptSep = process.argv.includes('--accept-separate');
-const out = { merge: 0, separate: 0, pending: 0, kept: 0 }, pending = [];
+const entryOf = new Map(catalog.books.filter((b) => b.possibleDuplicateOf).map((b) => [(b.url && canonUrl(b.url)) || `src:${b.source.name}::${titleKey(b.title)}`.toLowerCase(), b]));
+
+const out = { merge: 0, separate: 0, pending: 0, kept: 0 }, pending = [], planned = [];
 for (const it of queue.items) {
-  if (it.decision && it.decidedBy !== 'auto') { out.kept++; continue; } // a human decision is final
+  it.id = it.id || `rq-${createHash('sha1').update(it.key).digest('hex').slice(0, 8)}`;
+  if (it.decision) { out.kept++; continue; } // sticky: auto and human decisions alike
   const m = byId.get(it.matches[0]); if (!m) { out.pending++; continue; }
-  const v = judge(it, m); it.evidence = { match: { id: m.id, title: m.title, author: m.author || '', url: m.url || null }, signals: v.signals }; it.recommendation = v.recommendation; it.confidence = v.confidence;
+  const e = entryOf.get(it.key), c = { title: it.title, author: it.author, url: it.url, type: (e && e.type) || it.type, lang: (e && e.language) || it.lang, sourceName: it.source, path: (e && e.source.path) || it.path, formats: (e && e.formats) || it.formats };
+  const v = judge(c, m);
+  it.evidence = { match: { id: m.id, title: m.title, author: m.author || '', url: m.url || null }, signals: v.signals }; it.recommendation = v.recommendation; it.confidence = v.confidence; it.explanation = v.explanation;
   if (!v.decision && acceptSep && v.recommendation === 'separate') { v.decision = 'separate'; v.bulk = true; }
-  if (v.decision) { it.decision = v.decision; it.decidedBy = v.bulk ? 'user-bulk' : 'auto'; it.status = 'resolved'; out[v.decision]++; } else { delete it.decision; delete it.decidedBy; it.status = 'pending'; out.pending++; pending.push(it); }
+  if (v.decision) { it.decision = v.decision; it.decidedBy = v.bulk ? 'user-bulk' : 'auto'; it.status = 'resolved'; out[v.decision]++; planned.push(it); } else { it.status = 'pending'; out.pending++; pending.push(it); }
 }
 console.log(out, apply ? '' : '(plan only; add --apply)');
-if (process.argv.includes('--show')) for (const it of queue.items) if (it.decision && it.decidedBy === 'auto') console.log(it.decision, '|', it.title.slice(0,50), '|', it.author.slice(0,25), '~', it.evidence.match.title.slice(0,50), '|', it.evidence.match.author.slice(0,25), '|', it.evidence.signals.slice(0,3).join(';'));
-if (!apply) { for (const it of pending.slice(0, 0)) console.log(`${it.recommendation} [${it.confidence}] ${it.title} | ${it.author} ~ ${it.evidence.match.title} | ${it.evidence.match.author}`); process.exit(0); }
+const step = Math.max(1, Math.floor(planned.length / sampleN));
+for (const it of planned.filter((_, k) => k % step === 0).slice(0, sampleN)) console.log(`${it.decision.padEnd(8)}| ${it.title.slice(0, 44)} | ${it.author.slice(0, 16)} ~ ${it.evidence.match.title.slice(0, 44)} | ${it.evidence.match.author.slice(0, 16)} | ${it.explanation.slice(0, 70)}`);
+if (!apply) process.exit(0);
+
 const w = (p, s) => { const t = `${p}.${process.pid}.tmp`; writeFileSync(t, s); renameSync(t, p); };
 w(join(LIB, 'review-queue.json'), JSON.stringify(queue, null, 1) + '\n');
-const esc = (s) => String(s || '').replace(/\|/g, '/').slice(0, 70);
-const lean = (x) => pending.filter((it) => it.recommendation === x), sep = lean('separate'), rest = pending.filter((it) => it.recommendation !== 'separate');
-const rows = rest.sort((a, b) => a.recommendation.localeCompare(b.recommendation) || a.title.localeCompare(b.title)).map((it) => `| ${esc(it.title)} (${esc(it.author) || '?'}) | ${esc(it.evidence.match.title)} (${esc(it.evidence.match.author) || '?'}) | ${it.evidence.signals.join('; ')} | **${it.recommendation}** (${it.confidence}) |`);
-w(join(ROOT, 'docs', 'REVIEW-REPORT.md'), `# Review queue report (generated)\n\nGenerated by \`scripts/resolve-review.mjs\`. Auto-resolved: ${out.merge} merged, ${out.separate} kept separate. Still ambiguous: ${pending.length}.\n\nAmbiguous candidates stay in the dashboard as their own entries (marked \`possibleDuplicateOf\`, shown on the detail page) next to the existing record. To decide one, set \`decision\` to \`merge\` or \`separate\` on its item in \`learning/library/review-queue.json\` and run \`node scripts/import-github.mjs --apply\`. A merge is refused while the provisional entry has reading progress.\n\n## Needs a look: merge-leaning or unclear (${rest.length})\n\n| Candidate (author) | Existing record (author) | Evidence | Recommended |\n|---|---|---|---|\n${rows.join('\n')}\n\n## Probably different books (${sep.length})\n\nSame or similar title but authors differ (or a possibly truncated co-author list); recommended decision: **separate**. Full evidence per item: \`review-queue.json\` (\`evidence\`, \`recommendation\`). Bulk-accept with \`node scripts/resolve-review.mjs --accept-separate\`.\n`);
+const esc = (s) => String(s || '').replace(/\|/g, '/').slice(0, 64), sep = pending.filter((it) => it.recommendation === 'separate'), rest = pending.filter((it) => it.recommendation !== 'separate');
+const row = (it) => `| ${it.id} | ${esc(it.title)} (${esc(it.author) || '?'}) | ${esc(it.evidence.match.title)} (${esc(it.evidence.match.author) || '?'}) | ${esc(it.explanation)} | **${it.recommendation}** (${it.confidence}) |`;
+const head = '| id | Candidate (author) | Existing record (author) | Evidence | Recommended |\n|---|---|---|---|---|';
+w(join(ROOT, 'docs', 'REVIEW-REPORT.md'), `# Review queue report (generated)\n\nGenerated by \`scripts/resolve-review.mjs\`. Decided: ${queue.items.filter((i) => i.decision === 'merge').length} merged, ${queue.items.filter((i) => i.decision === 'separate').length} kept separate. Still ambiguous: ${pending.length}.\n\nAmbiguous candidates stay in the dashboard as their own entries (marked \`possibleDuplicateOf\`, shown on the detail page and on the Review page) next to the existing record. To decide one, set \`decision\` to \`merge\` or \`separate\` on its item (by \`id\`) in \`learning/library/review-queue.json\` and run \`node scripts/import-github.mjs --apply\`. A merge is refused while the flagged entry has reading progress. Decisions are persistent: they survive re-imports.\n\n## Needs a look: merge-leaning or unclear (${rest.length})\n\n${head}\n${rest.sort((a, b) => a.recommendation.localeCompare(b.recommendation) || a.title.localeCompare(b.title)).map(row).join('\n')}\n\n## Probably different books (${sep.length})\n\nRecommended decision: **separate**. Full evidence per item is in \`review-queue.json\`. Bulk-accept with \`node scripts/resolve-review.mjs --accept-separate\`.\n`);
 console.log(`wrote queue + docs/REVIEW-REPORT.md (${pending.length} ambiguous)`);
