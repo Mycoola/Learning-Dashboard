@@ -11,18 +11,20 @@ const RES_STATUS = ['not_started', 'learning', 'practicing', 'interview_ready', 
 const ID = /^[\w.-]{1,80}$/, isId = (v) => typeof v === 'string' && ID.test(v);   // strict: RegExp.test(undefined) would match "undefined"
 
 /**
- * Suggested proficiency (0-5) for a skill, given its derived learning state. The Jobs Dashboard treats this as a SUGGESTION: it never
- * overwrites a value the user set themselves, and lesson completion alone must never read as mastery.
- * TODO(human): decide the mapping. Defaults below are deliberately conservative.
- *   - Should `practiced` (an exercise or assessment was done, but nobody verified it) suggest anything at all?
- *   - Should an assessment score or several pieces of evidence move `demonstrated` above 3?
+ * Suggested proficiency (0-5) for a skill from its derived learning state (owner-defined mapping). The Jobs Dashboard treats it as a SUGGESTION:
+ * it never overwrites a level the user set, and a learning-sourced level can only be raised, never lowered.
+ *   not started / in progress     -> null   ("None": no level is suggested; 0 is not written, so the skill stays unassessed)
+ *   completed lessons or resources -> 2      (Practiced)
+ *   exercise done                  -> 2      (Practiced)
+ *   assessment                     -> 2      (Practiced) and stays there: a score alone never reaches 3
+ *   verified practical work        -> 3      (Demonstrated): only an exercise/project marked verified
  * @param {string} state one of STATES  @param {{type:string,score?:number,verified?:boolean}[]} events evidence for the skill
  * @returns {number|null} 0-5, or null for "no suggestion"
  */
 export function suggestedProficiency(state, events) {
   if (state === 'demonstrated') return 3;
-  if (state === 'practiced') return 2;
-  return null; // not_started, learning, completed: never a proficiency claim
+  if (state === 'practiced' || state === 'completed') return 2;
+  return null; // not_started, learning
 }
 
 /** Derives a skill's learning state from its evidence events and the status of its resources. Lesson completion tops out at `completed`. */

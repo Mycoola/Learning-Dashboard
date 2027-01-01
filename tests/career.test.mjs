@@ -54,7 +54,7 @@ test('D/E: lesson completion is not mastery; verified practice is evidence; hist
   const lesson = { type: 'lesson_completed', ref: { track: 'qa-dashboard', lesson: '12-tc-sources.html' } };
   assert.equal((await call('POST', '/api/career/evidence', lesson)).status, 201);
   let feed = (await call('GET', '/api/career/evidence')).body;
-  assert.equal(feed.skills['apex-testing'].state, 'completed'); assert.equal(feed.skills['apex-testing'].suggestedProficiency, null);
+  assert.equal(feed.skills['apex-testing'].state, 'completed'); assert.equal(feed.skills['apex-testing'].suggestedProficiency, 2);   // completed = Practiced (2), never 3
   assert.equal((await call('POST', '/api/career/evidence', { id: 'p1', skillId: 'apex-testing', type: 'project', verified: true, note: 'wrote tests' })).status, 201);
   assert.equal((await call('POST', '/api/career/evidence', { id: 'p1', skillId: 'apex-testing', type: 'project', verified: true })).body.status, 'duplicate');   // idempotent
   feed = (await call('GET', '/api/career/evidence')).body;
@@ -70,7 +70,11 @@ test('state rules: completion tops out at completed; practice needs exercise/ass
   assert.equal(deriveState([{ type: 'lesson_completed' }]), 'completed'); assert.equal(deriveState([], ['completed']), 'completed');
   assert.equal(deriveState([{ type: 'assessment', score: 90 }]), 'practiced'); assert.equal(deriveState([{ type: 'exercise', verified: false }]), 'practiced');
   assert.equal(deriveState([{ type: 'exercise', verified: true }]), 'demonstrated');
-  assert.equal(suggestedProficiency('completed', []), null);
+  // owner-defined mapping: none -> null, completed/practiced/assessment -> 2, verified practical work -> 3
+  for (const st of ['not_started', 'learning']) assert.equal(suggestedProficiency(st, []), null);
+  assert.equal(suggestedProficiency('completed', []), 2); assert.equal(suggestedProficiency('practiced', []), 2);
+  assert.equal(suggestedProficiency(deriveState([{ type: 'assessment', score: 100 }]), [{ type: 'assessment', score: 100 }]), 2);   // a perfect score alone stays at 2
+  assert.equal(suggestedProficiency(deriveState([{ type: 'project', verified: false }]), []), 2); assert.equal(suggestedProficiency('demonstrated', []), 3);
 });
 
 test('resources import is idempotent and never overwrites Learning progress; digest matches', async () => {
