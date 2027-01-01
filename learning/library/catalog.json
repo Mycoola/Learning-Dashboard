@@ -3691,7 +3691,8 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "http://infolab.stanford.edu/~ullman/focs.html"
+   "url": "http://infolab.stanford.edu/~ullman/focs.html",
+   "archiveUrl": "https://web.archive.org/web/20261008211731/http://infolab.stanford.edu/~ullman/focs.html"
   },
   {
    "id": "learning-algorithm",
@@ -5899,7 +5900,8 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "https://clouddamcdnprodep.azureedge.net/gdc/2014519/original"
+   "url": "https://clouddamcdnprodep.azureedge.net/gdc/2014519/original",
+   "archiveUrl": "https://web.archive.org/web/20230821015410/https://clouddamcdnprodep.azureedge.net/gdc/2014519/original"
   },
   {
    "id": "monitoring-modern-infrastructure",
@@ -7335,7 +7337,8 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "https://livro.descomplicandokubernetes.com.br/en/"
+   "url": "https://livro.descomplicandokubernetes.com.br/en/",
+   "archiveUrl": "https://web.archive.org/web/20250429160924/https://livro.descomplicandokubernetes.com.br/en/"
   },
   {
    "id": "a-programmer-s-guide-to-data-mining",
@@ -7808,7 +7811,8 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "http://infolab.stanford.edu/~ullman/mmds/book.pdf"
+   "url": "http://infolab.stanford.edu/~ullman/mmds/book.pdf",
+   "archiveUrl": "https://web.archive.org/web/20261012192739/http://infolab.stanford.edu/~ullman/mmds/book.pdf"
   },
   {
    "id": "principles-of-data-science",
@@ -10326,7 +10330,8 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.eecs189.org/static/resources/comprehensive-guide.pdf"
+   "url": "https://www.eecs189.org/static/resources/comprehensive-guide.pdf",
+   "archiveUrl": "https://web.archive.org/web/20230610111631/https://www.eecs189.org/static/resources/comprehensive-guide.pdf"
   },
   {
    "id": "a-course-in-machine-learning",
@@ -11023,7 +11028,8 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "https://bitbucket.org/hrojas/learn-tensorflow"
+   "url": "https://bitbucket.org/hrojas/learn-tensorflow",
+   "archiveUrl": "https://web.archive.org/web/20260609112043/https://bitbucket.org/hrojas/learn-tensorflow"
   },
   {
    "id": "learning-deep-architectures-for-ai",
@@ -11051,7 +11057,8 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "https://mila.quebec/wp-content/uploads/2019/08/TR1312.pdf"
+   "url": "https://mila.quebec/wp-content/uploads/2019/08/TR1312.pdf",
+   "archiveUrl": "https://web.archive.org/web/20230816024718/https://mila.quebec/wp-content/uploads/2019/08/TR1312.pdf"
   },
   {
    "id": "machine-learning",
@@ -11221,7 +11228,8 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "https://www1.maths.leeds.ac.uk/~charles/statlog/"
+   "url": "https://www1.maths.leeds.ac.uk/~charles/statlog/",
+   "archiveUrl": "https://web.archive.org/web/20240214205906/http://www1.maths.leeds.ac.uk/~charles/statlog/"
   },
   {
    "id": "machine-learning-simplified",
@@ -12373,7 +12381,8 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "https://math.mit.edu/~dspivak/CT4S.pdf"
+   "url": "https://math.mit.edu/~dspivak/CT4S.pdf",
+   "archiveUrl": "https://web.archive.org/web/20240206135230/https://math.mit.edu/~dspivak/CT4S.pdf"
   },
   {
    "id": "ck-12-probability-and-statistics-advanced",
@@ -12983,7 +12992,8 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "http://compalg.inf.elte.hu/~tony/Oktatas/TDK/FINAL/"
+   "url": "http://compalg.inf.elte.hu/~tony/Oktatas/TDK/FINAL/",
+   "archiveUrl": "https://web.archive.org/web/20240616035831/http://compalg.inf.elte.hu/~tony/Oktatas/TDK/FINAL/"
   },
   {
    "id": "guide-to-discrete-mathematics",
@@ -14206,7 +14216,8 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "http://linear.ups.edu"
+   "url": "http://linear.ups.edu",
+   "archiveUrl": "https://web.archive.org/web/20260314092157/http://linear.ups.edu/"
   },
   {
    "id": "a-quick-steep-climb-up-linear-algebra",
@@ -14260,7 +14271,8 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "http://abstract.ups.edu"
+   "url": "http://abstract.ups.edu",
+   "archiveUrl": "https://web.archive.org/web/20260330115658/http://abstract.ups.edu/"
   },
   {
    "id": "advanced-algebra",
@@ -14602,7 +14614,8 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "https://home.iitk.ac.in/~arlal/book/LA_Solution_Dec20.pdf"
+   "url": "https://home.iitk.ac.in/~arlal/book/LA_Solution_Dec20.pdf",
+   "archiveUrl": "https://web.archive.org/web/20230331211606/https://home.iitk.ac.in/~arlal/book/LA_Solution_Dec20.pdf"
   },
   {
    "id": "linear-algebra",
@@ -14898,7 +14911,8 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/pages/textbook/"
+   "url": "https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/pages/textbook/",
+   "archiveUrl": "https://web.archive.org/web/20260320164229/https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/pages/textbook/"
   },
   {
    "id": "calculus-i",
@@ -15435,7 +15449,8 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "https://github.com/liuxinyu95/unplugged"
+   "url": "https://github.com/liuxinyu95/unplugged",
+   "archiveUrl": "https://web.archive.org/web/20230815075608/https://github.com/liuxinyu95/unplugged"
   },
   {
    "id": "mathematics-for-computer-science",
@@ -16458,7 +16473,8 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "http://softwarebyrob.wpengine.netdna-cdn.com/assets/Software_by_Rob%20_How_to_Become_a%20_Programmer_1.0.pdf"
+   "url": "http://softwarebyrob.wpengine.netdna-cdn.com/assets/Software_by_Rob%20_How_to_Become_a%20_Programmer_1.0.pdf",
+   "archiveUrl": "https://web.archive.org/web/20171013074838/http://softwarebyrob.wpengine.netdna-cdn.com:80/assets/Software_by_Rob%20_How_to_Become_a%20_Programmer_1.0.pdf"
   },
   {
    "id": "how-to-manage-remote-servers-with-ansible",
@@ -17528,7 +17544,8 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "http://www.usingz.com/usingz.pdf"
+   "url": "http://www.usingz.com/usingz.pdf",
+   "archiveUrl": "https://web.archive.org/web/20241211175833/http://www.usingz.com/usingz.pdf"
   },
   {
    "id": "web-almanac",
@@ -18295,7 +18312,8 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "https://mohamedation.com/securing-wifi/en/"
+   "url": "https://mohamedation.com/securing-wifi/en/",
+   "archiveUrl": "https://web.archive.org/web/20250429161046/https://mohamedation.com/securing-wifi/en/"
   },
   {
    "id": "surly-the-surl-and-curl-cookbook",
@@ -19098,7 +19116,8 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.theopensourceway.org/book/"
+   "url": "https://www.theopensourceway.org/book/",
+   "archiveUrl": "https://web.archive.org/web/20250429161050/https://www.theopensourceway.org/book/"
   },
   {
    "id": "the-wealth-of-networks-how-social-production-transforms-mark",
@@ -19859,7 +19878,8 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "https://us.fixstars.com/products/opencl/book/OpenCLProgrammingBook/contents/"
+   "url": "https://us.fixstars.com/products/opencl/book/OpenCLProgrammingBook/contents/",
+   "archiveUrl": "https://web.archive.org/web/20220120041201/https://us.fixstars.com/products/opencl/book/OpenCLProgrammingBook/contents/"
   },
   {
    "id": "partial-evaluation-and-automatic-program-generation",
@@ -22414,7 +22434,8 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "https://smartbear.com/lp/ebook/collaborator/secrets-of-peer-code-review/"
+   "url": "https://smartbear.com/lp/ebook/collaborator/secrets-of-peer-code-review/",
+   "archiveUrl": "https://web.archive.org/web/20180806010011/https://smartbear.com/lp/ebook/collaborator/secrets-of-peer-code-review/"
   },
   {
    "id": "code-simplicity-the-fundamentals-of-software",
@@ -22975,7 +22996,8 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "http://downloads.nakedobjects.net/resources/Pawson%20thesis.pdf"
+   "url": "http://downloads.nakedobjects.net/resources/Pawson%20thesis.pdf",
+   "archiveUrl": "https://web.archive.org/web/20261019210658/http://downloads.nakedobjects.net/resources/Pawson%20thesis.pdf"
   },
   {
    "id": "oauth-the-big-picture",
@@ -23001,7 +23023,8 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "https://pages.apigee.com/oauth-big-picture-ebook.html"
+   "url": "https://pages.apigee.com/oauth-big-picture-ebook.html",
+   "archiveUrl": "https://web.archive.org/web/20170830014855/https://pages.apigee.com/oauth-big-picture-ebook.html"
   },
   {
    "id": "practicing-domain-driven-design-part-1",
@@ -24395,7 +24418,8 @@
     "http://www-cs-students.stanford.edu/~blynn/gitmagic/intl/fr/",
     "http://www-cs-students.stanford.edu/~blynn/gitmagic/intl/pt_br/",
     "http://www-cs-students.stanford.edu/~blynn/gitmagic/intl/zh_cn/"
-   ]
+   ],
+   "archiveUrl": "https://web.archive.org/web/20260921173536/http://www-cs-students.stanford.edu/~blynn/gitmagic/"
   },
   {
    "id": "git-notes-for-professionals",
@@ -24756,7 +24780,8 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "http://hgbook.red-bean.com"
+   "url": "http://hgbook.red-bean.com",
+   "archiveUrl": "https://web.archive.org/web/20260504202256/https://hgbook.red-bean.com/"
   },
   {
    "id": "pro-git",
@@ -27264,7 +27289,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://www.egr.unlv.edu/~ed/x86.html"
+   "url": "http://www.egr.unlv.edu/~ed/x86.html",
+   "archiveUrl": "https://web.archive.org/web/20261003035110/http://www.egr.unlv.edu/~ed/x86.html"
   },
   {
    "id": "x86-assembly",
@@ -27424,7 +27450,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://www.egr.unlv.edu/~ed/MIPStextSMv11.pdf"
+   "url": "http://www.egr.unlv.edu/~ed/MIPStextSMv11.pdf",
+   "archiveUrl": "https://web.archive.org/web/20261003035111/http://www.egr.unlv.edu/~ed/MIPStextSMv11.pdf"
   },
   {
    "id": "programmed-introduction-to-mips-assembly-language",
@@ -32251,7 +32278,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://yusman.staff.gunadarma.ac.id/Downloads/files/33460/COBOL_Programming_Fundamental.pdf"
+   "url": "http://yusman.staff.gunadarma.ac.id/Downloads/files/33460/COBOL_Programming_Fundamental.pdf",
+   "archiveUrl": "https://web.archive.org/web/20250701031534/http://yusman.staff.gunadarma.ac.id/Downloads/files/33460/COBOL_Programming_Fundamental.pdf"
   },
   {
    "id": "cobol-programming-standards",
@@ -32417,7 +32445,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://open-cobol.sourceforge.net/guides/OpenCOBOL%20Programmers%20Guide.pdf"
+   "url": "http://open-cobol.sourceforge.net/guides/OpenCOBOL%20Programmers%20Guide.pdf",
+   "archiveUrl": "https://web.archive.org/web/20160920155715/http://open-cobol.sourceforge.net/guides/OpenCOBOL%20Programmers%20Guide.pdf"
   },
   {
    "id": "visual-cobol-a-developer-s-guide-to-modern-cobol",
@@ -33086,7 +33115,15 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://public.dhe.ibm.com/software/dw/db2/express-c/wiki/Getting_Started_with_DB2_Express_v9.7_p4.pdf"
+   "url": "https://public.dhe.ibm.com/software/dw/db2/express-c/wiki/Getting_Started_with_DB2_Express_v9.7_p4.pdf",
+   "altUrls": [
+    "http://public.dhe.ibm.com/software/dw/db2/express-c/wiki/Getting_Started_with_DB2_Express_v9.7_p4.pdf"
+   ],
+   "urlRepair": {
+    "from": "http://public.dhe.ibm.com/software/dw/db2/express-c/wiki/Getting_Started_with_DB2_Express_v9.7_p4.pdf",
+    "how": "repeat 404",
+    "at": "2027-01-01T15:42:05.733Z"
+   }
   },
   {
    "id": "getting-started-with-ibm-data-studio-for-db2",
@@ -33114,7 +33151,15 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://public.dhe.ibm.com/software/dw/db2/express-c/wiki/Getting_Started_with_IBM_Data_Studio_for_DB2_p3.pdf"
+   "url": "https://public.dhe.ibm.com/software/dw/db2/express-c/wiki/Getting_Started_with_IBM_Data_Studio_for_DB2_p3.pdf",
+   "altUrls": [
+    "http://public.dhe.ibm.com/software/dw/db2/express-c/wiki/Getting_Started_with_IBM_Data_Studio_for_DB2_p3.pdf"
+   ],
+   "urlRepair": {
+    "from": "http://public.dhe.ibm.com/software/dw/db2/express-c/wiki/Getting_Started_with_IBM_Data_Studio_for_DB2_p3.pdf",
+    "how": "repeat 404",
+    "at": "2027-01-01T15:42:06.539Z"
+   }
   },
   {
    "id": "getting-started-with-ibm-db2-development",
@@ -33142,7 +33187,15 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://public.dhe.ibm.com/software/dw/db2/express-c/wiki/Getting_Started_with_DB2_App_Dev_p2.pdf"
+   "url": "https://public.dhe.ibm.com/software/dw/db2/express-c/wiki/Getting_Started_with_DB2_App_Dev_p2.pdf",
+   "altUrls": [
+    "http://public.dhe.ibm.com/software/dw/db2/express-c/wiki/Getting_Started_with_DB2_App_Dev_p2.pdf"
+   ],
+   "urlRepair": {
+    "from": "http://public.dhe.ibm.com/software/dw/db2/express-c/wiki/Getting_Started_with_DB2_App_Dev_p2.pdf",
+    "how": "repeat 404",
+    "at": "2027-01-01T15:42:06.735Z"
+   }
   },
   {
    "id": "data-management-for-analytics-and-applications-2021",
@@ -33455,7 +33508,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://homepages.mcs.vuw.ac.nz/~tk/fps/fps-sans-escher.pdf"
+   "url": "http://homepages.mcs.vuw.ac.nz/~tk/fps/fps-sans-escher.pdf",
+   "archiveUrl": "https://web.archive.org/web/20220705223010/https://homepages.mcs.vuw.ac.nz/~tk/fps/fps-sans-escher.pdf"
   },
   {
    "id": "30-days-of-elixir",
@@ -35241,7 +35295,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://www.bitsinthewind.com/about-dac/publications/using-c-on-the-unix-system"
+   "url": "http://www.bitsinthewind.com/about-dac/publications/using-c-on-the-unix-system",
+   "archiveUrl": "https://web.archive.org/web/20241011211042/https://www.bitsinthewind.com/about-dac/publications/using-c-on-the-unix-system"
   },
   {
    "id": "build-web-application-with-golang",
@@ -37097,7 +37152,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://learnyouahaskell.com"
+   "url": "http://learnyouahaskell.com",
+   "archiveUrl": "https://web.archive.org/web/20251124124112/https://learnyouahaskell.com/"
   },
   {
    "id": "parallel-and-concurrent-programming-in-haskell",
@@ -37150,7 +37206,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://book.realworldhaskell.org"
+   "url": "http://book.realworldhaskell.org",
+   "archiveUrl": "https://web.archive.org/web/20260310175111/https://book.realworldhaskell.org/"
   },
   {
    "id": "speeding-through-haskell",
@@ -37260,7 +37317,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://dev.stephendiehl.com/hask/"
+   "url": "http://dev.stephendiehl.com/hask/",
+   "archiveUrl": "https://web.archive.org/web/20220127030124/http://dev.stephendiehl.com/hask/"
   },
   {
    "id": "wise-man-s-haskell",
@@ -39141,7 +39199,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://www.cs.arizona.edu/icon/ibsale.htm"
+   "url": "http://www.cs.arizona.edu/icon/ibsale.htm",
+   "archiveUrl": "https://web.archive.org/web/20261110140554/https://www2.cs.arizona.edu/icon/ibsale.htm"
   },
   {
    "id": "cocoa-dev-central",
@@ -39357,7 +39416,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://everythingcomputerscience.com/books/RoadMapiOS.pdf"
+   "url": "http://everythingcomputerscience.com/books/RoadMapiOS.pdf",
+   "archiveUrl": "https://web.archive.org/web/20261110140411/http://everythingcomputerscience.com/books/RoadMapiOS.pdf"
   },
   {
    "id": "xcode-tutorial-for-beginners",
@@ -40907,7 +40967,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://javaworkshop.sourceforge.net"
+   "url": "http://javaworkshop.sourceforge.net",
+   "archiveUrl": "https://web.archive.org/web/20240214201756/https://javaworkshop.sourceforge.net/"
   },
   {
    "id": "what-s-new-in-java-8",
@@ -41419,7 +41480,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://www.2ality.com/2013/06/basic-javascript.html"
+   "url": "http://www.2ality.com/2013/06/basic-javascript.html",
+   "archiveUrl": "https://web.archive.org/web/20260510195056/https://2ality.com/2013/06/basic-javascript.html"
   },
   {
    "id": "bible-of-js",
@@ -41588,7 +41650,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "https://exploringjs.com/deep-js"
+   "url": "https://exploringjs.com/deep-js",
+   "archiveUrl": "https://web.archive.org/web/20260216093606/https://exploringjs.com/deep-js/"
   },
   {
    "id": "designing-scalable-javascript-applications",
@@ -41740,7 +41803,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://exploringjs.com/es6/"
+   "url": "http://exploringjs.com/es6/",
+   "archiveUrl": "https://web.archive.org/web/20260505014352/https://exploringjs.com/es6/"
   },
   {
    "id": "functional-light-javascript",
@@ -42098,7 +42162,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "https://exploringjs.com/impatient-js/toc.html"
+   "url": "https://exploringjs.com/impatient-js/toc.html",
+   "archiveUrl": "https://web.archive.org/web/20260510194713/https://exploringjs.com/impatient-js/toc.html"
   },
   {
    "id": "javascript-for-impatient-programmers-es2022-edition",
@@ -42126,7 +42191,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "https://exploringjs.com/impatient-js/"
+   "url": "https://exploringjs.com/impatient-js/",
+   "archiveUrl": "https://web.archive.org/web/20260319002034/https://exploringjs.com/impatient-js/"
   },
   {
    "id": "javascript-from-es5-to-esnext",
@@ -43029,7 +43095,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "https://exploringjs.com/es5/"
+   "url": "https://exploringjs.com/es5/",
+   "archiveUrl": "https://web.archive.org/web/20251211171153/https://exploringjs.com/es5/"
   },
   {
    "id": "standard-ecma-262-ecmascript-2016-language-specification",
@@ -43234,7 +43301,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.amazon.com/Thinking-JavaScript-Aravind-Shenoy-ebook/dp/B00JUI6LUQ"
+   "url": "https://www.amazon.com/Thinking-JavaScript-Aravind-Shenoy-ebook/dp/B00JUI6LUQ",
+   "archiveUrl": "https://web.archive.org/web/20221210001052/https://www.amazon.com/Thinking-JavaScript-Aravind-Shenoy-ebook/dp/B00JUI6LUQ"
   },
   {
    "id": "understanding-ecmascript-6",
@@ -45209,7 +45277,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "https://exploringjs.com/nodejs-shell-scripting/index.html"
+   "url": "https://exploringjs.com/nodejs-shell-scripting/index.html",
+   "archiveUrl": "https://web.archive.org/web/20260510194715/https://exploringjs.com/nodejs-shell-scripting/index.html"
   },
   {
    "id": "the-node-beginner-book",
@@ -48373,7 +48442,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://www.bitsinthewind.com/about-dac/publications/unix-systems-programming"
+   "url": "http://www.bitsinthewind.com/about-dac/publications/unix-systems-programming",
+   "archiveUrl": "https://web.archive.org/web/20241011202741/https://www.bitsinthewind.com/about-dac/publications/unix-systems-programming"
   },
   {
    "id": "upstart-intro-cookbook-and-best-practises",
@@ -52040,7 +52110,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.freepascal.org/docs-html/ref/ref.html"
+   "url": "https://www.freepascal.org/docs-html/ref/ref.html",
+   "archiveUrl": "https://web.archive.org/web/20261112055200/https://www.freepascal.org/docs-html/ref/ref.html"
   },
   {
    "id": "pascal-language-reference",
@@ -52687,7 +52758,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://perltraining.com.au/notes.html"
+   "url": "http://perltraining.com.au/notes.html",
+   "archiveUrl": "https://web.archive.org/web/20220505112036/http://www.perltraining.com.au/notes.html"
   },
   {
    "id": "plack-handbook",
@@ -55593,7 +55665,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "https://resources.montecarlodata.com/c/ebook-building-data-products?x=gEwOdf"
+   "url": "https://resources.montecarlodata.com/c/ebook-building-data-products?x=gEwOdf",
+   "archiveUrl": "https://web.archive.org/web/20250112234224/https://resources.montecarlodata.com/c/ebook-building-data-products?x=gEwOdf"
   },
   {
    "id": "building-skills-in-object-oriented-design-v4",
@@ -57202,7 +57275,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "https://dabeaz-course.github.io/practical-python/"
+   "url": "https://dabeaz-course.github.io/practical-python/",
+   "archiveUrl": "https://web.archive.org/web/20261207104609/https://dabeaz-course.github.io/practical-python/"
   },
   {
    "id": "practice-python-projects",
@@ -58257,7 +58331,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "https://merely-useful.tech/py-rse/"
+   "url": "https://merely-useful.tech/py-rse/",
+   "archiveUrl": "https://web.archive.org/web/20240205072450/https://merely-useful.tech/py-rse/"
   },
   {
    "id": "scientific-visualization-python-matplotlib",
@@ -59757,7 +59832,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "https://bitbucket.org/hrojas/learn-pandas"
+   "url": "https://bitbucket.org/hrojas/learn-pandas",
+   "archiveUrl": "https://web.archive.org/web/20260811140940/https://bitbucket.org/hrojas/learn-pandas"
   },
   {
    "id": "pandas-powerful-python-data-analysis-toolkit",
@@ -59894,7 +59970,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "https://bitbucket.org/hrojas/learn-web-programming"
+   "url": "https://bitbucket.org/hrojas/learn-web-programming",
+   "archiveUrl": "https://web.archive.org/web/20260809131449/https://bitbucket.org/hrojas/learn-web-programming"
   },
   {
    "id": "the-q-quantum-programming-language-user-guide",
@@ -64642,7 +64719,8 @@
    "url": "http://exploring.liftweb.net",
    "altUrls": [
     "http://groups.google.com/group/the-lift-book"
-   ]
+   ],
+   "archiveUrl": "https://web.archive.org/web/20260713130639/https://exploring.liftweb.net/"
   },
   {
    "id": "lift",
@@ -64723,7 +64801,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://simply.liftweb.net/Simply_Lift.pdf"
+   "url": "http://simply.liftweb.net/Simply_Lift.pdf",
+   "archiveUrl": "https://web.archive.org/web/20261110140550/https://simply.liftweb.net/Simply_Lift.pdf"
   },
   {
    "id": "essential-play",
@@ -65427,7 +65506,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://book.seaside.st/book/table-of-contents"
+   "url": "http://book.seaside.st/book/table-of-contents",
+   "archiveUrl": "https://web.archive.org/web/20230404073526/https://book.seaside.st/book/table-of-contents"
   },
   {
    "id": "enterprise-pharo-a-web-perspective",
@@ -65773,7 +65853,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "https://www2.cs.arizona.edu/~rts/tdbbook.pdf"
+   "url": "https://www2.cs.arizona.edu/~rts/tdbbook.pdf",
+   "archiveUrl": "https://web.archive.org/web/20261124141048/https://www2.cs.arizona.edu/~rts/tdbbook.pdf"
   },
   {
    "id": "essential-sql",
@@ -66219,7 +66300,8 @@
    ],
    "altUrls": [
     "https://www.red-gate.com/library/the-best-of-sqlservercentral-com-vol-7"
-   ]
+   ],
+   "archiveUrl": "https://web.archive.org/web/20151025160718/http://www.red-gate.com:80/community/books/ssc-7"
   },
   {
    "id": "brad-s-sure-guide-to-sql-server-maintenance-plans",
@@ -66247,7 +66329,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://www.red-gate.com/community/books/sql-server-maintenance-plans"
+   "url": "http://www.red-gate.com/community/books/sql-server-maintenance-plans",
+   "archiveUrl": "https://web.archive.org/web/20150908001433/http://www.red-gate.com/community/books/sql-server-maintenance-plans"
   },
   {
    "id": "defensive-database-programming",
@@ -66303,7 +66386,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.red-gate.com/library/fundamentals-of-sql-server-2012-replication"
+   "url": "https://www.red-gate.com/library/fundamentals-of-sql-server-2012-replication",
+   "archiveUrl": "https://web.archive.org/web/20250614115149/https://www.red-gate.com/library/fundamentals-of-sql-server-2012-replication"
   },
   {
    "id": "how-to-become-an-exceptional-dba-second-edition",
@@ -66331,7 +66415,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://www.red-gate.com/community/books/exceptional-dba-book"
+   "url": "http://www.red-gate.com/community/books/exceptional-dba-book",
+   "archiveUrl": "https://web.archive.org/web/20150908012934/http://www.red-gate.com/community/books/exceptional-dba-book"
   },
   {
    "id": "inside-the-sql-server-query-optimizer",
@@ -66457,7 +66542,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://www.red-gate.com/community/books/mastering-sql-server-profiler"
+   "url": "http://www.red-gate.com/community/books/mastering-sql-server-profiler",
+   "archiveUrl": "https://web.archive.org/web/20150908000023/http://www.red-gate.com/community/books/mastering-sql-server-profiler"
   },
   {
    "id": "performance-tuning-with-sql-server-dynamic-management-views",
@@ -66485,7 +66571,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://www.red-gate.com/community/books/dynamic-management-views"
+   "url": "http://www.red-gate.com/community/books/dynamic-management-views",
+   "archiveUrl": "https://web.archive.org/web/20150909221501/http://www.red-gate.com/community/books/dynamic-management-views"
   },
   {
    "id": "protecting-sql-server-data",
@@ -66567,7 +66654,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://www.red-gate.com/community/books/sql-server-backup-and-restore"
+   "url": "http://www.red-gate.com/community/books/sql-server-backup-and-restore",
+   "archiveUrl": "https://web.archive.org/web/20150912072658/https://www.red-gate.com/community/books/sql-server-backup-and-restore"
   },
   {
    "id": "sql-server-execution-plans-third-edition",
@@ -66649,7 +66737,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://www.red-gate.com/community/books/sql-server-hardware"
+   "url": "http://www.red-gate.com/community/books/sql-server-hardware",
+   "archiveUrl": "https://web.archive.org/web/20150908013004/http://www.red-gate.com/community/books/sql-server-hardware"
   },
   {
    "id": "sql-server-internals-in-memory-oltp",
@@ -66677,7 +66766,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://www.red-gate.com/library/sql-server-internals-in-memory-oltp"
+   "url": "http://www.red-gate.com/library/sql-server-internals-in-memory-oltp",
+   "archiveUrl": "https://web.archive.org/web/20260111030723/https://www.red-gate.com/library/sql-server-internals-in-memory-oltp"
   },
   {
    "id": "sql-server-metadata-succinctly",
@@ -66759,7 +66849,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://www.red-gate.com/community/books/sql-server-statistics"
+   "url": "http://www.red-gate.com/community/books/sql-server-statistics",
+   "archiveUrl": "https://web.archive.org/web/20150909221935/http://www.red-gate.com/community/books/sql-server-statistics"
   },
   {
    "id": "sql-server-stumpers-vol-5",
@@ -66787,7 +66878,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://www.red-gate.com/community/books/sql-server-stumpers-v5"
+   "url": "http://www.red-gate.com/community/books/sql-server-stumpers-v5",
+   "archiveUrl": "https://web.archive.org/web/20151027084413/http://www.red-gate.com:80/community/books/sql-server-stumpers-v5"
   },
   {
    "id": "sql-server-tacklebox",
@@ -66871,7 +66963,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://www.red-gate.com/community/books/art-of-filestream"
+   "url": "http://www.red-gate.com/community/books/art-of-filestream",
+   "archiveUrl": "https://web.archive.org/web/20150911225439/http://www.red-gate.com/community/books/art-of-filestream"
   },
   {
    "id": "the-art-of-xsd",
@@ -66899,7 +66992,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.red-gate.com/library/the-art-of-xsd"
+   "url": "https://www.red-gate.com/library/the-art-of-xsd",
+   "archiveUrl": "https://web.archive.org/web/20250623043659/https://www.red-gate.com/library/the-art-of-xsd"
   },
   {
    "id": "the-redgate-guide-to-sql-server-team-based-development",
@@ -66955,7 +67049,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://www.red-gate.com/community/books/accidental-dba"
+   "url": "http://www.red-gate.com/community/books/accidental-dba",
+   "archiveUrl": "https://web.archive.org/web/20150908001445/http://www.red-gate.com/community/books/accidental-dba"
   },
   {
    "id": "introduction-to-standard-ml",
@@ -66983,7 +67078,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "http://www.pllab.riec.tohoku.ac.jp/smlsharp/smlIntroSlides.pdf"
+   "url": "http://www.pllab.riec.tohoku.ac.jp/smlsharp/smlIntroSlides.pdf",
+   "archiveUrl": "https://web.archive.org/web/20240521040641/https://www.pllab.riec.tohoku.ac.jp/smlsharp/smlIntroSlides.pdf"
   },
   {
    "id": "ml-for-the-working-programmer-2nd-edition",
@@ -67651,7 +67747,8 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "https://exploringjs.com/tackling-ts/toc.html"
+   "url": "https://exploringjs.com/tackling-ts/toc.html",
+   "archiveUrl": "https://web.archive.org/web/20260510194801/https://exploringjs.com/tackling-ts/toc.html"
   },
   {
    "id": "the-concise-typescript-book",
@@ -90872,7 +90969,8 @@
    "url": "https://dev.mysql.com/doc/refman/5.7/en/query-cache.html",
    "altUrls": [
     "https://www.percona.com/blog/2016/10/12/mysql-5-7-performance-tuning-immediately-after-installation/"
-   ]
+   ],
+   "archiveUrl": "https://web.archive.org/web/20260811114045/https://dev.mysql.com/doc/refman/5.7/en/query-cache.html"
   },
   {
    "id": "tips-for-optimizing-mysql-queries",
@@ -92815,7 +92913,8 @@
     "path": "README.md",
     "commit": "ae9bbd7"
    },
-   "url": "https://engineering.heroku.com/"
+   "url": "https://engineering.heroku.com/",
+   "archiveUrl": "https://web.archive.org/web/20161129032220/https://engineering.heroku.com/"
   },
   {
    "id": "hubspot-engineering-blog",
@@ -93127,7 +93226,8 @@
     "path": "README.md",
     "commit": "ae9bbd7"
    },
-   "url": "https://developer.salesforce.com/blogs/engineering/"
+   "url": "https://developer.salesforce.com/blogs/engineering/",
+   "archiveUrl": "https://web.archive.org/web/20211025075209/https://developer.salesforce.com/blogs/engineering/"
   },
   {
    "id": "slack-engineering-blog",
@@ -95597,7 +95697,8 @@
     "path": "README.md",
     "commit": "cb2ae24"
    },
-   "url": "https://web.stanford.edu/class/cs346/2015/"
+   "url": "https://web.stanford.edu/class/cs346/2015/",
+   "archiveUrl": "https://web.archive.org/web/20260924064932/https://web.stanford.edu/class/cs346/2015/"
   },
   {
    "id": "let-s-build-a-simple-database",
@@ -95652,7 +95753,8 @@
     "path": "README.md",
     "commit": "cb2ae24"
    },
-   "url": "http://infolab.stanford.edu/~ullman/dscb.html"
+   "url": "http://infolab.stanford.edu/~ullman/dscb.html",
+   "archiveUrl": "https://web.archive.org/web/20261012032751/http://infolab.stanford.edu/~ullman/dscb.html"
   },
   {
    "id": "database-internals",
@@ -95974,7 +96076,8 @@
     "path": "README.md",
     "commit": "cb2ae24"
    },
-   "url": "https://cakebytheoceanluo.github.io/2020/03/10/books/"
+   "url": "https://cakebytheoceanluo.github.io/2020/03/10/books/",
+   "archiveUrl": "https://web.archive.org/web/20220329014708/https://cakebytheoceanluo.github.io/2020/03/10/books/"
   },
   {
    "id": "what-is-database-and-its-types",
@@ -96276,7 +96379,8 @@
     "path": "README.md",
     "commit": "cb2ae24"
    },
-   "url": "http://ftp.cs.wisc.edu/pub/techreports/1987/TR693.pdf"
+   "url": "http://ftp.cs.wisc.edu/pub/techreports/1987/TR693.pdf",
+   "archiveUrl": "https://web.archive.org/web/20260215202559/https://ftp.cs.wisc.edu/pub/techreports/1987/TR693.pdf"
   },
   {
    "id": "grammar-like-functional-rules-for-representing-query-optimiz",
@@ -96676,7 +96780,8 @@
     "path": "README.md",
     "commit": "cb2ae24"
    },
-   "url": "http://www.btw-2015.de/res/proceedings/Hauptband/Wiss/Neumann-Unnesting_Arbitrary_Querie.pdf"
+   "url": "http://www.btw-2015.de/res/proceedings/Hauptband/Wiss/Neumann-Unnesting_Arbitrary_Querie.pdf",
+   "archiveUrl": "https://web.archive.org/web/20240408200542/https://www.btw-2015.de/res/proceedings/Hauptband/Wiss/Neumann-Unnesting_Arbitrary_Querie.pdf"
   },
   {
    "id": "analysis-of-two-existing-and-one-new-dynamic-programming-alg",
@@ -96892,7 +96997,8 @@
     "path": "README.md",
     "commit": "cb2ae24"
    },
-   "url": "http://www.eng.uci.edu/faculty/klin/rtdb/LM.ps"
+   "url": "http://www.eng.uci.edu/faculty/klin/rtdb/LM.ps",
+   "archiveUrl": "https://web.archive.org/web/20060516001119/http://www.eng.uci.edu:80/faculty/klin/rtdb/LM.ps"
   },
   {
    "id": "approximation-schemes-for-many-objective-query-optimization",
@@ -97216,7 +97322,8 @@
     "path": "README.md",
     "commit": "cb2ae24"
    },
-   "url": "http://dimacs.rutgers.edu/~graham/pubs/papers/cm-full.pdf"
+   "url": "http://dimacs.rutgers.edu/~graham/pubs/papers/cm-full.pdf",
+   "archiveUrl": "https://web.archive.org/web/20260709152436/http://dimacs.rutgers.edu/~graham/pubs/papers/cm-full.pdf"
   },
   {
    "id": "new-estimation-algorithms-for-streaming-data-count-min-can-d",
@@ -97244,7 +97351,8 @@
     "path": "README.md",
     "commit": "cb2ae24"
    },
-   "url": "http://webdocs.cs.ualberta.ca/~drafiei/papers/cmm.pdf"
+   "url": "http://webdocs.cs.ualberta.ca/~drafiei/papers/cmm.pdf",
+   "archiveUrl": "https://web.archive.org/web/20260430064525/http://webdocs.cs.ualberta.ca/~drafiei/papers/cmm.pdf"
   },
   {
    "id": "preventing-bad-plans-by-bounding-the-impact-of-cardinality-e",
@@ -97895,7 +98003,8 @@
      "commit": "cb2ae24",
      "key": "item:pingcap/awesome-database-learning::what is a relational database::careerkarma.com/blog/relational-database"
     }
-   ]
+   ],
+   "archiveUrl": "https://web.archive.org/web/20210916212937/https://www.calebcurry.com/what-is-a-relational-database/"
   },
   {
    "id": "codd-s-rules-for-relational-database-systems",
@@ -98235,7 +98344,8 @@
     "path": "README.md",
     "commit": "cb2ae24"
    },
-   "url": "https://sites.fas.harvard.edu/~cs265/papers/bernstein-1983.pdf"
+   "url": "https://sites.fas.harvard.edu/~cs265/papers/bernstein-1983.pdf",
+   "archiveUrl": "https://web.archive.org/web/20210706211107/https://sites.fas.harvard.edu/~cs265/papers/bernstein-1983.pdf"
   },
   {
    "id": "serializable-snapshot-isolation-in-postgresql",
@@ -99100,7 +99210,8 @@
     "path": "README.md",
     "commit": "cb2ae24"
    },
-   "url": "https://stratos.seas.harvard.edu/files/stratos/files/rum.pdf"
+   "url": "https://stratos.seas.harvard.edu/files/stratos/files/rum.pdf",
+   "archiveUrl": "https://web.archive.org/web/20241226005346/https://stratos.seas.harvard.edu/files/stratos/files/rum.pdf"
   },
   {
    "id": "resource-459e36",
@@ -99671,7 +99782,8 @@
     "path": "README.md",
     "commit": "cb2ae24"
    },
-   "url": "http://pages.cs.wisc.edu/~ag/cad.pdf"
+   "url": "http://pages.cs.wisc.edu/~ag/cad.pdf",
+   "archiveUrl": "https://web.archive.org/web/20211022181430/http://pages.cs.wisc.edu/~ag/cad.pdf"
   },
   {
    "id": "distributed-consensus-revised",
@@ -106454,7 +106566,8 @@
    "url": "http://pages.tacc.utexas.edu/~eijkhout/istc/istc.html",
    "possibleDuplicateOf": [
     "high-performance-scientific-computing"
-   ]
+   ],
+   "archiveUrl": "https://web.archive.org/web/20220101230306/https://pages.tacc.utexas.edu/~eijkhout/istc/istc.html"
   },
   {
    "id": "introduction-to-computer-science-d49c3a",
@@ -125132,7 +125245,8 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://courses.edx.org/courses/course-v1:IITBombayX+CS213.1x+1T2017/course/"
+   "url": "https://courses.edx.org/courses/course-v1:IITBombayX+CS213.1x+1T2017/course/",
+   "archiveUrl": "https://web.archive.org/web/20191122105528/https://courses.edx.org/courses/course-v1:IITBombayX+CS213.1x+1T2017/course/"
   },
   {
    "id": "javascript-algorithms-and-data-structures",
@@ -128496,7 +128610,8 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.edx.org/learn/blockchain/university-of-california-berkeley-blockchain-technology"
+   "url": "https://www.edx.org/learn/blockchain/university-of-california-berkeley-blockchain-technology",
+   "archiveUrl": "https://web.archive.org/web/20251031053652/https://www.edx.org/learn/blockchain/university-of-california-berkeley-blockchain-technology"
   },
   {
    "id": "blockchain-developer-tutorials",
@@ -130167,7 +130282,8 @@
    "url": "https://www.edx.org/course/introduction-to-c-3",
    "possibleDuplicateOf": [
     "introduction-to-c"
-   ]
+   ],
+   "archiveUrl": "https://web.archive.org/web/20230606154853/https://www.edx.org/course/introduction-to-c-3"
   },
   {
    "id": "introduction-to-programming-through-c",
@@ -130803,7 +130919,8 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://javatodev.com/how-to-build-aws-vpc-using-terraform-step-by-step/"
+   "url": "https://javatodev.com/how-to-build-aws-vpc-using-terraform-step-by-step/",
+   "archiveUrl": "https://web.archive.org/web/20240518173304/https://javatodev.com/how-to-build-aws-vpc-using-terraform-step-by-step/"
   },
   {
    "id": "azure-administrator-certification",
@@ -131602,7 +131719,8 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-035-computer-language-engineering-sma-5502-fall-2005/lecture-notes/"
+   "url": "http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-035-computer-language-engineering-sma-5502-fall-2005/lecture-notes/",
+   "archiveUrl": "https://web.archive.org/web/20220122214723/https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-035-computer-language-engineering-sma-5502-fall-2005/lecture-notes/"
   },
   {
    "id": "mit-s-introduction-to-computer-science-and-programming",
@@ -133091,7 +133209,8 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.edx.org/course/analytics-edge-mitx-15-071x-3"
+   "url": "https://www.edx.org/course/analytics-edge-mitx-15-071x-3",
+   "archiveUrl": "https://web.archive.org/web/20180705201511/https://www.edx.org/course/analytics-edge-mitx-15-071x-3"
   },
   {
    "id": "time-series-modelling-and-analysis",
@@ -133709,7 +133828,8 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://university.cockroachlabs.com/courses/course-v1:crl+getting-started-with-sql-for-app-devs+self-paced/about"
+   "url": "https://university.cockroachlabs.com/courses/course-v1:crl+getting-started-with-sql-for-app-devs+self-paced/about",
+   "archiveUrl": "https://web.archive.org/web/20260208044645/https://university.cockroachlabs.com/courses/course-v1:crl+getting-started-with-sql-for-app-devs+self-paced/about"
   },
   {
    "id": "introduction-to-database-queries",
@@ -133735,7 +133855,8 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.edx.org/course/introduction-to-database-queries"
+   "url": "https://www.edx.org/course/introduction-to-database-queries",
+   "archiveUrl": "https://web.archive.org/web/20221013114744/https://www.edx.org/course/introduction-to-database-queries"
   },
   {
    "id": "introduction-to-databases-and-sql-querying",
@@ -133787,7 +133908,8 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://university.cockroachlabs.com/courses/course-v1:crl+intro-to-distributed-sql-and-cockroachdb+self-paced/about"
+   "url": "https://university.cockroachlabs.com/courses/course-v1:crl+intro-to-distributed-sql-and-cockroachdb+self-paced/about",
+   "archiveUrl": "https://web.archive.org/web/20260122105748/https://university.cockroachlabs.com/courses/course-v1:crl+intro-to-distributed-sql-and-cockroachdb+self-paced/about"
   },
   {
    "id": "learn-sql",
@@ -134491,7 +134613,8 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://selfdrivingcars.mit.edu"
+   "url": "https://selfdrivingcars.mit.edu",
+   "archiveUrl": "https://web.archive.org/web/20200515004346/https://selfdrivingcars.mit.edu/"
   },
   {
    "id": "mit-6-s191-introduction-to-deep-learning",
@@ -136236,7 +136359,8 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://fluttercrashcourse.com/courses/basics/lessons/materialapp-scaffold-appbar-text"
+   "url": "https://fluttercrashcourse.com/courses/basics/lessons/materialapp-scaffold-appbar-text",
+   "archiveUrl": "https://web.archive.org/web/20220829123829/https://fluttercrashcourse.com/courses/basics/lessons/materialapp-scaffold-appbar-text"
   },
   {
    "id": "flutter-state-management-course",
@@ -140077,7 +140201,8 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://itunes.apple.com/us/course/developing-ios-11-apps-with-swift/id1309275316"
+   "url": "https://itunes.apple.com/us/course/developing-ios-11-apps-with-swift/id1309275316",
+   "archiveUrl": "https://web.archive.org/web/20210413152331/https://itunes.apple.com/us/course/developing-ios-11-apps-with-swift/id1309275316"
   },
   {
    "id": "get-started-with-ios-development-ios-13-swift-5",
@@ -140427,7 +140552,8 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.edx.org/course/fundamentals-of-java-ee-development"
+   "url": "https://www.edx.org/course/fundamentals-of-java-ee-development",
+   "archiveUrl": "https://web.archive.org/web/20230513122614/https://www.edx.org/course/fundamentals-of-java-ee-development"
   },
   {
    "id": "hibernate-tutorial-for-beginners",
@@ -140639,7 +140765,8 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "http://courses.caveofprogramming.com/courses/java-for-complete-beginners"
+   "url": "http://courses.caveofprogramming.com/courses/java-for-complete-beginners",
+   "archiveUrl": "https://web.archive.org/web/20160907233403/http://courses.caveofprogramming.com:80/courses/java-for-complete-beginners"
   },
   {
    "id": "java-for-mobile-devices-introducing-codename-one",
@@ -147409,7 +147536,8 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.edx.org/course/fundamentals-of-red-hat-enterprise-linux"
+   "url": "https://www.edx.org/course/fundamentals-of-red-hat-enterprise-linux",
+   "archiveUrl": "https://web.archive.org/web/20230802020124/https://www.edx.org/course/fundamentals-of-red-hat-enterprise-linux/"
   },
   {
    "id": "iiec-rise-1-0-rhcsa8-and-python3",
@@ -148595,7 +148723,8 @@
    "url": "https://www.edx.org/learn/machine-learning/massachusetts-institute-of-technology-machine-learning-with-python-from-linear-models-to-deep-learning",
    "possibleDuplicateOf": [
     "machine-learning-with-python"
-   ]
+   ],
+   "archiveUrl": "https://web.archive.org/web/20260722194755/https://www.edx.org/learn/machine-learning/massachusetts-institute-of-technology-machine-learning-with-python-from-linear-models-to-deep-learning"
   },
   {
    "id": "machine-learning-with-python-zero-to-gbms",
@@ -155253,7 +155382,8 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://academy.ehacking.net/p/cyber-security-training-hacking-course"
+   "url": "https://academy.ehacking.net/p/cyber-security-training-hacking-course",
+   "archiveUrl": "https://web.archive.org/web/20221206112427/https://academy.ehacking.net/p/cyber-security-training-hacking-course"
   },
   {
    "id": "zero-to-hero-a-practical-network-penetration-testing-course",
@@ -156635,7 +156765,8 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "http://verificationexcellence.in/online-courses/soc-verification-using-systemverilog"
+   "url": "http://verificationexcellence.in/online-courses/soc-verification-using-systemverilog",
+   "archiveUrl": "https://web.archive.org/web/20180622015441/http://verificationexcellence.in:80/online-courses/soc-verification-using-systemverilog"
   },
   {
    "id": "systemverilog-learn-basics-of-systemverilog-for-hardware-ver",
@@ -161041,7 +161172,8 @@
    "altUrls": [
     "https://ocw.unican.es/course/view.php?id=217",
     "https://ocw.unican.es/course/view.php?id=240"
-   ]
+   ],
+   "archiveUrl": "https://web.archive.org/web/20190316124733/http://ocw.uc3m.es:80/historico/programacion-java"
   },
   {
    "id": "programacion-en-paralelo-perl-2012",
@@ -163463,7 +163595,8 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PL-tKrPVkKKE00meXoxmIy6EgldK5XE-Z",
-   "language": "fa-IR"
+   "language": "fa-IR",
+   "archiveUrl": "https://web.archive.org/web/20230225180743/https://www.youtube.com/playlist?list=PL-tKrPVkKKE00meXoxmIy6EgldK5XE-Z"
   },
   {
    "id": "resource-39e187",
@@ -187288,7 +187421,8 @@
     "commit": "3cf259b"
    },
    "url": "https://openu.kz/kz/courses/python-tilinde-badarlamalau-negizderi",
-   "language": "kk"
+   "language": "kk",
+   "archiveUrl": "https://web.archive.org/web/20260307063426/https://openu.kz/kz/courses/python-tilinde-badarlamalau-negizderi"
   },
   {
    "id": "resource-14c498",
@@ -198562,7 +198696,8 @@
    ],
    "altUrls": [
     "https://cursos.devsamurai.com.br/React%20-%20Fundamentos.zip"
-   ]
+   ],
+   "archiveUrl": "https://web.archive.org/web/20250328102342/https://cursos.devsamurai.com.br/React%20-%20API%20Github.zip"
   },
   {
    "id": "reactjs-basico",
@@ -200296,7 +200431,8 @@
     "commit": "3cf259b"
    },
    "url": "https://cursos.devsamurai.com.br/Backend%20-%20Dominando%20o%20Postgres.zip",
-   "language": "pt-BR"
+   "language": "pt-BR",
+   "archiveUrl": "https://web.archive.org/web/20250327175412/https://cursos.devsamurai.com.br/Backend%20-%20Dominando%20o%20Postgres.zip"
   },
   {
    "id": "algoritmos-de-ordenacao",
@@ -217780,7 +217916,8 @@
     "commit": "3cf259b"
    },
    "url": "https://www.codehub.com.vn/CSS-Co-Ban",
-   "language": "vi"
+   "language": "vi",
+   "archiveUrl": "https://web.archive.org/web/20231031081349/https://www.codehub.com.vn/CSS-Co-Ban"
   },
   {
    "id": "css-co-ban-11d370",
@@ -217834,7 +217971,8 @@
     "commit": "3cf259b"
    },
    "url": "https://www.codehub.com.vn/Hoc-HTML",
-   "language": "vi"
+   "language": "vi",
+   "archiveUrl": "https://web.archive.org/web/20241106060920/https://www.codehub.com.vn/Hoc-HTML"
   },
   {
    "id": "html-6d9ca6",
@@ -217862,7 +218000,8 @@
     "commit": "3cf259b"
    },
    "url": "https://www.codehub.com.vn/HTML",
-   "language": "vi"
+   "language": "vi",
+   "archiveUrl": "https://web.archive.org/web/20241009065814/https://www.codehub.com.vn/HTML"
   },
   {
    "id": "html-co-ban",
@@ -217890,7 +218029,8 @@
     "commit": "3cf259b"
    },
    "url": "https://www.codehub.com.vn/HTML-Co-Ban",
-   "language": "vi"
+   "language": "vi",
+   "archiveUrl": "https://web.archive.org/web/20231031081352/https://www.codehub.com.vn/HTML-Co-Ban"
   },
   {
    "id": "html-co-ban-50b1a8",
@@ -218030,7 +218170,8 @@
     "commit": "3cf259b"
    },
    "url": "https://www.codehub.com.vn/Tu-Hoc-Thiet-Ke-Website-voi-HTML-va-CSS",
-   "language": "vi"
+   "language": "vi",
+   "archiveUrl": "https://web.archive.org/web/20240921032507/https://www.codehub.com.vn/Tu-Hoc-Thiet-Ke-Website-voi-HTML-va-CSS"
   },
   {
    "id": "hoc-lap-trinh-java-co-ban",
@@ -218680,7 +218821,8 @@
     "commit": "3cf259b"
    },
    "url": "https://www.codehub.com.vn/JavaScript-Co-Ban",
-   "language": "vi"
+   "language": "vi",
+   "archiveUrl": "https://web.archive.org/web/20241106041514/https://www.codehub.com.vn/JavaScript-Co-Ban"
   },
   {
    "id": "javascript-co-ban-5ed45f",
@@ -218893,7 +219035,8 @@
    "language": "vi",
    "possibleDuplicateOf": [
     "tu-hoc-thiet-ke-website-voi-html-va-css"
-   ]
+   ],
+   "archiveUrl": "https://web.archive.org/web/20241009055117/https://www.codehub.com.vn/Tu-Hoc-Thiet-Ke-Website-voi-HTML-CSS-va-JavaScript/Tao-Hieu-Ung-Accordion"
   },
   {
    "id": "angularjs-cho-nguoi-moi-bat-au",
@@ -219112,7 +219255,8 @@
     "commit": "3cf259b"
    },
    "url": "https://www.codehub.com.vn/jQuery-Co-Ban",
-   "language": "vi"
+   "language": "vi",
+   "archiveUrl": "https://web.archive.org/web/20231031081244/https://www.codehub.com.vn/jQuery-Co-Ban"
   },
   {
    "id": "khoa-hoc-lap-trinh-jquery-voi-project-thuc-te",
@@ -220410,7 +220554,8 @@
     "commit": "3cf259b"
    },
    "url": "https://www.codehub.com.vn/Objective-C-Co-Ban",
-   "language": "vi"
+   "language": "vi",
+   "archiveUrl": "https://web.archive.org/web/20241009064838/https://www.codehub.com.vn/Objective-C-Co-Ban"
   },
   {
    "id": "hoc-lap-trinh-php-mysql",
@@ -220462,7 +220607,8 @@
     "commit": "3cf259b"
    },
    "url": "https://www.codehub.com.vn/PHP",
-   "language": "vi"
+   "language": "vi",
+   "archiveUrl": "https://web.archive.org/web/20240813183257/https://www.codehub.com.vn/PHP"
   },
   {
    "id": "hoc-php-tu-co-ban-en-nang-cao-web-ban-hang",
@@ -220540,7 +220686,8 @@
     "commit": "3cf259b"
    },
    "url": "https://www.codehub.com.vn/Lap-Trinh-Website-Voi-PHP-va-MySQL",
-   "language": "vi"
+   "language": "vi",
+   "archiveUrl": "https://web.archive.org/web/20240921033453/https://www.codehub.com.vn/Lap-Trinh-Website-Voi-PHP-va-MySQL"
   },
   {
    "id": "php-co-ban",
@@ -220566,7 +220713,8 @@
     "commit": "3cf259b"
    },
    "url": "https://www.codehub.com.vn/PHP-Co-Ban",
-   "language": "vi"
+   "language": "vi",
+   "archiveUrl": "https://web.archive.org/web/20241009064041/https://www.codehub.com.vn/PHP-Co-Ban"
   },
   {
    "id": "php-co-ban-af8f41",
@@ -220985,7 +221133,8 @@
     "commit": "3cf259b"
    },
    "url": "https://www.codehub.com.vn/Python-Co-Ban",
-   "language": "vi"
+   "language": "vi",
+   "archiveUrl": "https://web.archive.org/web/20240525115906/https://www.codehub.com.vn/Python-Co-Ban"
   },
   {
    "id": "python-co-ban-1a6468",
@@ -222164,7 +222313,8 @@
    "language": "vi",
    "possibleDuplicateOf": [
     "hoc-sql-co-ban"
-   ]
+   ],
+   "archiveUrl": "https://web.archive.org/web/20231031081300/https://www.codehub.com.vn/Hoc-SQL"
   },
   {
    "id": "lap-trinh-sql-server-can-ban",
@@ -225814,7 +225964,8 @@
     "path": "casts/free-podcasts-screencasts-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://towardsdatascience.com/podcast/home"
+   "url": "https://towardsdatascience.com/podcast/home",
+   "archiveUrl": "https://web.archive.org/web/20230105074423/https://towardsdatascience.com/podcast/home"
   },
   {
    "id": "adventures-in-devops",
@@ -226828,7 +226979,8 @@
     "path": "casts/free-podcasts-screencasts-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.podbean.com/podcast-detail/6mxhc-344f7/How-to-Program-with-Java-Podcast"
+   "url": "https://www.podbean.com/podcast-detail/6mxhc-344f7/How-to-Program-with-Java-Podcast",
+   "archiveUrl": "https://web.archive.org/web/20260817104015/https://www.podbean.com/podcast-detail/6mxhc-344f7/How-to-Program-with-Java-Podcast"
   },
   {
    "id": "inside-java",
@@ -227203,7 +227355,8 @@
     "path": "casts/free-podcasts-screencasts-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.thisdot.co/modern-web"
+   "url": "https://www.thisdot.co/modern-web",
+   "archiveUrl": "https://web.archive.org/web/20210508001719/https://www.thisdot.co/modern-web"
   },
   {
    "id": "node-tuts-node-js-video-tutorials",
@@ -228021,7 +228174,8 @@
     "path": "casts/free-podcasts-screencasts-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://devhell.info"
+   "url": "https://devhell.info",
+   "archiveUrl": "https://web.archive.org/web/20260810134222/https://devhell.info/"
   },
   {
    "id": "adsp-the-podcast",
@@ -228836,7 +228990,8 @@
     "path": "casts/free-podcasts-screencasts-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://looselycoupled.info"
+   "url": "https://looselycoupled.info",
+   "archiveUrl": "https://web.archive.org/web/20230608214847/https://www.looselycoupled.info/"
   },
   {
    "id": "merge-conflict",
@@ -229486,7 +229641,8 @@
     "path": "casts/free-podcasts-screencasts-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://thewebplatform.libsyn.com"
+   "url": "https://thewebplatform.libsyn.com",
+   "archiveUrl": "https://web.archive.org/web/20260716135544/https://thewebplatform.libsyn.com/"
   },
   {
    "id": "thinking-with-tanay",
@@ -230696,7 +230852,8 @@
     "path": "casts/free-podcasts-screencasts-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://rubyforall.com"
+   "url": "https://rubyforall.com",
+   "archiveUrl": "https://web.archive.org/web/20250616154340/https://www.rubyforall.com/"
   },
   {
    "id": "ruby-rogues",
@@ -232956,7 +233113,8 @@
     "commit": "3cf259b"
    },
    "url": "https://podcast.ausha.co/saas-club",
-   "language": "fr"
+   "language": "fr",
+   "archiveUrl": "https://web.archive.org/web/20260930101324/https://podcast.ausha.co/saas-club"
   },
   {
    "id": "resource-f415ce",
@@ -234902,7 +235060,8 @@
     "commit": "3cf259b"
    },
    "url": "http://radioma.org",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20260603233902/http://radioma.org/"
   },
   {
    "id": "resource-4613af",
@@ -236641,7 +236800,8 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://intelligencereborn.com/ArtificialIntelligence.html"
+   "url": "https://intelligencereborn.com/ArtificialIntelligence.html",
+   "archiveUrl": "https://web.archive.org/web/20250623145120/https://intelligencereborn.com/ArtificialIntelligence.html"
   },
   {
    "id": "101-blockchain-cheat-sheet-jargon-glossary-and-terminology",
@@ -238439,7 +238599,8 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://leanmind.es/docker-cheatsheet.pdf"
+   "url": "https://leanmind.es/docker-cheatsheet.pdf",
+   "archiveUrl": "https://web.archive.org/web/20240329042306/https://leanmind.es/docker-cheatsheet.pdf"
   },
   {
    "id": "the-definitive-docker-cheat-sheet",
@@ -238493,7 +238654,8 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://dockerlabs.collabnix.com/docker/cheatsheet/"
+   "url": "https://dockerlabs.collabnix.com/docker/cheatsheet/",
+   "archiveUrl": "https://web.archive.org/web/20260329024341/https://dockerlabs.collabnix.com/docker/cheatsheet/"
   },
   {
    "id": "jenkins-cheatsheet",
@@ -241242,7 +241404,8 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://gourav.io/blog/nextjs-cheatsheet"
+   "url": "https://gourav.io/blog/nextjs-cheatsheet",
+   "archiveUrl": "https://web.archive.org/web/20260614000115/https://gourav.io/blog/nextjs-cheatsheet"
   },
   {
    "id": "typescript-next-js-cheatsheet",
@@ -242154,7 +242317,8 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.lehman.edu/academics/cmacs/documents/refcard-a4.pdf"
+   "url": "https://www.lehman.edu/academics/cmacs/documents/refcard-a4.pdf",
+   "archiveUrl": "https://web.archive.org/web/20250429205642/https://www.lehman.edu/academics/cmacs/documents/refcard-a4.pdf"
   },
   {
    "id": "perl-cheat-sheet",
@@ -242181,7 +242345,8 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.pcwdld.com/perl-cheat-sheet"
+   "url": "https://www.pcwdld.com/perl-cheat-sheet",
+   "archiveUrl": "https://web.archive.org/web/20240226213748/https://www.pcwdld.com/perl-cheat-sheet/"
   },
   {
    "id": "perl-reference-card",
@@ -243723,7 +243888,8 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://iqss.github.io/dss-workshops/R/Rintro/base-r-cheat-sheet.pdf"
+   "url": "https://iqss.github.io/dss-workshops/R/Rintro/base-r-cheat-sheet.pdf",
+   "archiveUrl": "https://web.archive.org/web/20260206102941/https://iqss.github.io/dss-workshops/R/Rintro/base-r-cheat-sheet.pdf"
   },
   {
    "id": "cheat-sheet-for-r-and-rstudio",
@@ -243804,7 +243970,8 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://posit.co/wp-content/uploads/2022/10/data-transformation-1.pdf"
+   "url": "https://posit.co/wp-content/uploads/2022/10/data-transformation-1.pdf",
+   "archiveUrl": "https://web.archive.org/web/20260117071605/https://posit.co/wp-content/uploads/2022/10/data-transformation-1.pdf"
   },
   {
    "id": "r-color-cheatsheet",
@@ -245596,7 +245763,8 @@
     "path": "more/free-programming-interactive-tutorials-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://codeasy.net/course/csharp_elementary"
+   "url": "https://codeasy.net/course/csharp_elementary",
+   "archiveUrl": "https://web.archive.org/web/20220901151637/https://codeasy.net/course/csharp_elementary"
   },
   {
    "id": "learn-c-0d12fe",
@@ -249154,7 +249322,8 @@
     "path": "more/free-programming-interactive-tutorials-en.md",
     "commit": "3cf259b"
    },
-   "url": "http://bootcamp.laravel.com"
+   "url": "http://bootcamp.laravel.com",
+   "archiveUrl": "https://web.archive.org/web/20250217104846/https://bootcamp.laravel.com/"
   },
   {
    "id": "postgresql-exercises",
@@ -252108,7 +252277,8 @@
     "path": "more/free-programming-playgrounds.md",
     "commit": "3cf259b"
    },
-   "url": "https://code.labstack.com/cpp"
+   "url": "https://code.labstack.com/cpp",
+   "archiveUrl": "https://web.archive.org/web/20220316065638/https://code.labstack.com/cpp"
   },
   {
    "id": "onlinegdb-f07c1c",
@@ -252642,7 +252812,8 @@
     "path": "more/free-programming-playgrounds.md",
     "commit": "3cf259b"
    },
-   "url": "https://go-vim.appspot.com"
+   "url": "https://go-vim.appspot.com",
+   "archiveUrl": "https://web.archive.org/web/20240523152051/https://go-vim.appspot.com/"
   },
   {
    "id": "online-go-compiler",
@@ -253523,7 +253694,8 @@
     "path": "more/free-programming-playgrounds.md",
     "commit": "3cf259b"
    },
-   "url": "https://esfiddle.net"
+   "url": "https://esfiddle.net",
+   "archiveUrl": "https://web.archive.org/web/20250329175917/https://esfiddle.net/"
   },
   {
    "id": "grasshopper",
@@ -253548,7 +253720,8 @@
     "path": "more/free-programming-playgrounds.md",
     "commit": "3cf259b"
    },
-   "url": "https://grasshopper.app"
+   "url": "https://grasshopper.app",
+   "archiveUrl": "https://web.archive.org/web/20230615214717/https://grasshopper.app/"
   },
   {
    "id": "interviewbit-online-javascript-compiler-ide",
@@ -255703,7 +255876,8 @@
     "path": "more/free-programming-playgrounds.md",
     "commit": "3cf259b"
    },
-   "url": "http://online.swiftplayground.run"
+   "url": "http://online.swiftplayground.run",
+   "archiveUrl": "https://web.archive.org/web/20260325100706/https://online.swiftplayground.run/"
   },
   {
    "id": "sololearn-2082c7",
@@ -256243,7 +256417,8 @@
     "path": "more/problem-sets-competitive-programming.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.codeeval.com"
+   "url": "https://www.codeeval.com",
+   "archiveUrl": "https://web.archive.org/web/20180224052258/https://www.codeeval.com/"
   },
   {
    "id": "codefights",
@@ -256268,7 +256443,8 @@
     "path": "more/problem-sets-competitive-programming.md",
     "commit": "3cf259b"
    },
-   "url": "https://codefights.com"
+   "url": "https://codefights.com",
+   "archiveUrl": "https://web.archive.org/web/20180707081629/https://codefights.com/"
   },
   {
    "id": "codeforces",
@@ -256968,7 +257144,8 @@
     "path": "more/problem-sets-competitive-programming.md",
     "commit": "3cf259b"
    },
-   "url": "https://takeuforward.org/array/top-array-interview-questions-structured-path-with-video-solutions/"
+   "url": "https://takeuforward.org/array/top-array-interview-questions-structured-path-with-video-solutions/",
+   "archiveUrl": "https://web.archive.org/web/20260717074857/https://takeuforward.org/array/top-array-interview-questions-structured-path-with-video-solutions"
   },
   {
    "id": "top-coding-interview-problems",
@@ -257393,7 +257570,8 @@
     "path": "more/problem-sets-competitive-programming.md",
     "commit": "3cf259b"
    },
-   "url": "https://picoctf.org/resources.html"
+   "url": "https://picoctf.org/resources.html",
+   "archiveUrl": "https://web.archive.org/web/20260423230205/https://picoctf.org/resources.html"
   },
   {
    "id": "ringzer0ctf",
@@ -257793,7 +257971,8 @@
     "path": "more/problem-sets-competitive-programming.md",
     "commit": "3cf259b"
    },
-   "url": "https://takeuforward.org/interview-experience/strivers-cp-sheet/"
+   "url": "https://takeuforward.org/interview-experience/strivers-cp-sheet/",
+   "archiveUrl": "https://web.archive.org/web/20251113061406/https://takeuforward.org/interview-experience/strivers-cp-sheet"
   },
   {
    "id": "system-design-roadmap-with-videos-for-sdes",
@@ -257818,7 +257997,8 @@
     "path": "more/problem-sets-competitive-programming.md",
     "commit": "3cf259b"
    },
-   "url": "https://takeuforward.org/system-design/complete-system-design-roadmap-with-videos-for-sdes/"
+   "url": "https://takeuforward.org/system-design/complete-system-design-roadmap-with-videos-for-sdes/",
+   "archiveUrl": "https://web.archive.org/web/20260818181922/https://takeuforward.org/system-design/complete-system-design-roadmap-with-videos-for-sdes"
   },
   {
    "id": "resource-f143fe",
@@ -258171,7 +258351,8 @@
     "path": "more/problem-sets-competitive-programming.md",
     "commit": "3cf259b"
    },
-   "url": "https://codedrills.io/competitive"
+   "url": "https://codedrills.io/competitive",
+   "archiveUrl": "https://web.archive.org/web/20240301144518/https://codedrills.io/competitive"
   },
   {
    "id": "codeforces-40a128",
@@ -258299,7 +258480,8 @@
     "path": "more/problem-sets-competitive-programming.md",
     "commit": "3cf259b"
    },
-   "url": "https://a2oj.herokuapp.com"
+   "url": "https://a2oj.herokuapp.com",
+   "archiveUrl": "https://web.archive.org/web/20240112084915/https://a2oj.herokuapp.com/"
   },
   {
    "id": "edabit",
@@ -262748,7 +262930,8 @@
     "commit": "3cf259b"
    },
    "url": "https://github.com/michivo/go-tour-de",
-   "language": "de"
+   "language": "de",
+   "archiveUrl": "https://web.archive.org/web/20251013034536/https://github.com/michivo/go-tour-de"
   },
   {
    "id": "erstelle-webanwendungen-mit-go",
@@ -262993,7 +263176,8 @@
     "commit": "3cf259b"
    },
    "url": "http://examples.oreilly.de/openbooks/iosrecipesger.zip",
-   "language": "de"
+   "language": "de",
+   "archiveUrl": "https://web.archive.org/web/20251210174103/http://examples.oreilly.de/openbooks/iosrecipesger.zip"
   },
   {
    "id": "ipad-programmierung",
@@ -264040,7 +264224,8 @@
     "commit": "3cf259b"
    },
    "url": "http://ruby-auf-schienen.de/3.2/",
-   "language": "de"
+   "language": "de",
+   "archiveUrl": "https://web.archive.org/web/20250114191049/https://www.ruby-auf-schienen.de/3.2/"
   },
   {
    "id": "die-programmiersprache-rust",
@@ -265382,7 +265567,8 @@
     "commit": "3cf259b"
    },
    "url": "https://openlibra.com/es/collection",
-   "language": "es"
+   "language": "es",
+   "archiveUrl": "https://web.archive.org/web/20231004190232/https://openlibra.com/es/collection"
   },
   {
    "id": "universidad-nacional-autonoma-de-mexico-plan-2016",
@@ -265495,7 +265681,8 @@
     "commit": "3cf259b"
    },
    "url": "https://openlibra.com/en/book/download/apuntes-de-algoritmos-y-estructuras-de-datos",
-   "language": "es"
+   "language": "es",
+   "archiveUrl": "https://web.archive.org/web/20230705150817/https://openlibra.com/en/book/download/apuntes-de-algoritmos-y-estructuras-de-datos"
   },
   {
    "id": "breves-notas-sobre-analisis-de-algoritmos",
@@ -265764,7 +265951,8 @@
     "commit": "3cf259b"
    },
    "url": "https://openlibra.com/es/book/download/diseno-conceptual-de-bases-de-datos",
-   "language": "es"
+   "language": "es",
+   "archiveUrl": "https://web.archive.org/web/20230705150358/https://openlibra.com/es/book/download/diseno-conceptual-de-bases-de-datos"
   },
   {
    "id": "breves-notas-sobre-automatas-y-lenguajes",
@@ -265880,7 +266068,8 @@
     "commit": "3cf259b"
    },
    "url": "http://ciencias.bogota.unal.edu.co/fileadmin/Facultad_de_Ciencias/Publicaciones/Archivos_Libros/Libros_Matematicas/_Teoria_de_la_Computacion___lenguajes__automatas__gramaticas._/teoriacomputacion.pdf",
-   "language": "es"
+   "language": "es",
+   "archiveUrl": "https://web.archive.org/web/20230225181058/http://ciencias.bogota.unal.edu.co/fileadmin/Facultad_de_Ciencias/Publicaciones/Archivos_Libros/Libros_Matematicas/_Teoria_de_la_Computacion___lenguajes__automatas__gramaticas._/teoriacomputacion.pdf"
   },
   {
    "id": "deep-learning-404af3",
@@ -266390,7 +266579,8 @@
     "commit": "3cf259b"
    },
    "url": "https://www.develou.com/android/",
-   "language": "es"
+   "language": "es",
+   "archiveUrl": "https://web.archive.org/web/20251017050944/https://www.develou.com/android/"
   },
   {
    "id": "manual-de-programacion-android-v-2-0",
@@ -266695,7 +266885,8 @@
     "commit": "3cf259b"
    },
    "url": "http://www-cs-students.stanford.edu/~blynn/gitmagic/intl/es",
-   "language": "es"
+   "language": "es",
+   "archiveUrl": "https://web.archive.org/web/20260413192851/https://www-cs-students.stanford.edu/~blynn/gitmagic/intl/es/"
   },
   {
    "id": "aprender-go-guia-para-programadores-que-ya-saben-programar",
@@ -266813,7 +267004,8 @@
     "commit": "3cf259b"
    },
    "url": "http://aprendehaskell.es/main.html",
-   "language": "es"
+   "language": "es",
+   "archiveUrl": "https://web.archive.org/web/20260921124023/http://aprendehaskell.es/main.html"
   },
   {
    "id": "piensa-en-haskell-ejercicios-de-programacion-funcional",
@@ -267071,7 +267263,8 @@
     "commit": "3cf259b"
    },
    "url": "https://openlibra.com/es/book/html5",
-   "language": "es"
+   "language": "es",
+   "archiveUrl": "https://web.archive.org/web/20231004230822/https://openlibra.com/es/book/html5"
   },
   {
    "id": "introduccion-a-css",
@@ -267157,7 +267350,8 @@
     "commit": "3cf259b"
    },
    "url": "https://danielme.com/curso-jakarta-ee-indice/",
-   "language": "es"
+   "language": "es",
+   "archiveUrl": "https://web.archive.org/web/20250826131354/https://danielme.com/curso-jakarta-ee-indice/"
   },
   {
    "id": "desarrollando-con-java-8-poker",
@@ -267213,7 +267407,8 @@
     "commit": "3cf259b"
    },
    "url": "http://www3.uji.es/~belfern/libroJava.pdf",
-   "language": "es"
+   "language": "es",
+   "archiveUrl": "https://web.archive.org/web/20250614110542/http://www3.uji.es/~belfern/libroJava.pdf"
   },
   {
    "id": "ejercicios-de-programacion-en-java",
@@ -267241,7 +267436,8 @@
     "commit": "3cf259b"
    },
    "url": "https://www.arkaitzgarro.com/java/",
-   "language": "es"
+   "language": "es",
+   "archiveUrl": "https://web.archive.org/web/20240120041633/https://www.arkaitzgarro.com/java/"
   },
   {
    "id": "notas-de-introduccion-al-lenguaje-de-programacion-java-2004",
@@ -267297,7 +267493,8 @@
     "commit": "3cf259b"
    },
    "url": "http://www.ungs.edu.ar/cm/uploaded_files/publicaciones/476_cid03-Pensar%20la%20computacion.pdf",
-   "language": "es"
+   "language": "es",
+   "archiveUrl": "https://web.archive.org/web/20210709233232/https://www.ungs.edu.ar/cm/uploaded_files/publicaciones/476_cid03-Pensar%20la%20computacion.pdf"
   },
   {
    "id": "plugin-apache-tapestry-desarrollo-de-aplicaciones-y-paginas",
@@ -268065,7 +268262,8 @@
     "commit": "3cf259b"
    },
    "url": "https://es.survivejs.com",
-   "language": "es"
+   "language": "es",
+   "archiveUrl": "https://web.archive.org/web/20231202153717/https://es.survivejs.com/"
   },
   {
    "id": "curso-programacion-android-en-kotlin",
@@ -268121,7 +268319,8 @@
     "commit": "3cf259b"
    },
    "url": "https://tecdigital.tec.ac.cr/servicios/revistamatematica/Libros/LaTeX/MoraW_BorbonA_LibroLaTeX.pdf",
-   "language": "es"
+   "language": "es",
+   "archiveUrl": "https://web.archive.org/web/20251125111035/https://tecdigital.tec.ac.cr/servicios/revistamatematica/Libros/LaTeX/MoraW_BorbonA_LibroLaTeX.pdf"
   },
   {
    "id": "la-introduccion-no-tan-corta-a-latex-2",
@@ -268149,7 +268348,8 @@
     "commit": "3cf259b"
    },
    "url": "http://osl.ugr.es/CTAN/info/lshort/spanish/lshort-a4.pdf",
-   "language": "es"
+   "language": "es",
+   "archiveUrl": "https://web.archive.org/web/20260921124215/https://osl.ugr.es/CTAN/info/lshort/spanish/lshort-a4.pdf"
   },
   {
    "id": "bash-scripting-avanzado-utilizando-declare-para-definicion-d",
@@ -268621,7 +268821,8 @@
     "commit": "3cf259b"
    },
    "url": "https://openlibra.com/es/book/programacion-en-php-a-traves-de-ejemplos",
-   "language": "es"
+   "language": "es",
+   "archiveUrl": "https://web.archive.org/web/20230328080205/https://openlibra.com/es/book/programacion-en-php-a-traves-de-ejemplos"
   },
   {
    "id": "programacion-web-avanzada-ajax-y-google-maps",
@@ -269869,7 +270070,8 @@
     "commit": "3cf259b"
    },
    "url": "http://lsi.vc.ehu.es/pablogn/docencia/FdI/Scratch/Aprenda%20a%20programar%20con%20Scratch%20en%20un%20par%20de%20tardes.pdf",
-   "language": "es"
+   "language": "es",
+   "archiveUrl": "https://web.archive.org/web/20260307181210/http://lsi.vc.ehu.es/pablogn/docencia/FdI/Scratch/Aprenda%20a%20programar%20con%20Scratch%20en%20un%20par%20de%20tardes.pdf"
   },
   {
    "id": "manual-de-sql",
@@ -270037,7 +270239,8 @@
     "commit": "3cf259b"
    },
    "url": "https://neliosoftware.com/es/blog/uso-avanzado-de-typescript/",
-   "language": "es"
+   "language": "es",
+   "archiveUrl": "https://web.archive.org/web/20261215111620/https://neliosoftware.com/es/blog/uso-avanzado-de-typescript/"
   },
   {
    "id": "aprendizaje-angular",
@@ -273003,7 +273206,8 @@
     "commit": "3cf259b"
    },
    "url": "http://myflex.org/books/java4kids/java4kids.htm",
-   "language": "fr"
+   "language": "fr",
+   "archiveUrl": "https://web.archive.org/web/20260610035519/http://myflex.org/books/java4kids/java4kids.htm"
   },
   {
    "id": "play-rules",
@@ -273245,7 +273449,8 @@
     "commit": "3cf259b"
    },
    "url": "http://math.univ-lyon1.fr/irem/IMG/pdf/LatexPourLeProfDeMaths.pdf",
-   "language": "fr"
+   "language": "fr",
+   "archiveUrl": "https://web.archive.org/web/20260409224842/https://math.univ-lyon1.fr/irem/IMG/pdf/LatexPourLeProfDeMaths.pdf"
   },
   {
    "id": "tout-ce-que-vous-avez-toujours-voulu-savoir-sur-latex-sans-j",
@@ -277196,7 +277401,8 @@
     "commit": "3cf259b"
    },
    "url": "https://degananda.com/tutorial-angular-indonesia-daftar-isi-download-pdf/",
-   "language": "id"
+   "language": "id",
+   "archiveUrl": "https://web.archive.org/web/20220519092454/https://degananda.com/tutorial-angular-indonesia-daftar-isi-download-pdf/"
   },
   {
    "id": "tutorial-series-belajar-angular-2019",
@@ -278954,7 +279160,8 @@
     "commit": "3cf259b"
    },
    "url": "http://apav.it/informatica_file1.pdf",
-   "language": "it"
+   "language": "it",
+   "archiveUrl": "https://web.archive.org/web/20251218002150/http://apav.it/informatica_file1.pdf"
   },
   {
    "id": "corso-di-storia-dell-informatica",
@@ -279438,7 +279645,8 @@
     "commit": "3cf259b"
    },
    "url": "https://www.dmi.unipg.it/~baioletti/didattica/materiale/dispense-progr1-c++.pdf",
-   "language": "it"
+   "language": "it",
+   "archiveUrl": "https://web.archive.org/web/20230225181059/https://www.dmi.unipg.it/~baioletti/didattica/materiale/dispense-progr1-c++.pdf"
   },
   {
    "id": "il-linguaggio-c",
@@ -279980,7 +280188,8 @@
    "language": "it",
    "possibleDuplicateOf": [
     "fondamenti-di-informatica"
-   ]
+   ],
+   "archiveUrl": "https://web.archive.org/web/20251218003235/http://www.dei.unipd.it/~filira/fi/etc/eserciziario.pdf"
   },
   {
    "id": "guida-a-java-8",
@@ -280202,7 +280411,8 @@
    "altUrls": [
     "http://www.html.it"
    ],
-   "language": "it"
+   "language": "it",
+   "archiveUrl": "https://web.archive.org/web/20210820013756/https://www.grimaldi.napoli.it/pdf/manuale_unite_224_2_html_1000213680.pdf"
   },
   {
    "id": "guida-di-riferimento",
@@ -280459,7 +280669,8 @@
     "commit": "3cf259b"
    },
    "url": "http://www.guitex.org/home/images/doc/guidaguit-b5.pdf",
-   "language": "it"
+   "language": "it",
+   "archiveUrl": "https://web.archive.org/web/20221008210416/http://www.guitex.org/home/images/doc/GuidaGuIT-B5.pdf"
   },
   {
    "id": "l-arte-di-scrivere-con-latex",
@@ -281482,7 +281693,8 @@
     "commit": "3cf259b"
    },
    "url": "http://matsu-www.is.titech.ac.jp/~endo/gc/gc.pdf",
-   "language": "ja"
+   "language": "ja",
+   "archiveUrl": "https://web.archive.org/web/20250502003818/http://matsu-www.is.titech.ac.jp/~endo/gc/gc.pdf"
   },
   {
    "id": "g1gc",
@@ -282431,7 +282643,8 @@
     "commit": "3cf259b"
    },
    "url": "https://dforest.watch.impress.co.jp/library/p/proipv6/11948/ao-ipv6-2-book-20211220.pdf",
-   "language": "ja"
+   "language": "ja",
+   "archiveUrl": "https://web.archive.org/web/20220326210656/https://dforest.watch.impress.co.jp/library/p/proipv6/11948/ao-ipv6-2-book-20211220.pdf"
   },
   {
    "id": "jubatus",
@@ -289899,7 +290112,8 @@
     "commit": "3cf259b"
    },
    "url": "https://wikidocs.net/book/9059",
-   "language": "ko"
+   "language": "ko",
+   "archiveUrl": "https://web.archive.org/web/20250801011942/https://wikidocs.net/book/9059"
   },
   {
    "id": "resource-e770d9",
@@ -300135,7 +300349,8 @@
     "commit": "3cf259b"
    },
    "url": "http://www-cs-students.stanford.edu/~blynn/gitmagic/intl/ru",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20261006030208/http://www-cs-students.stanford.edu/~blynn/gitmagic/intl/ru/"
   },
   {
    "id": "resource-1c8f26",
@@ -300217,7 +300432,8 @@
     "commit": "3cf259b"
    },
    "url": "http://golang-book.ru",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20260606114010/https://golang-book.ru/"
   },
   {
    "id": "resource-e8d1c4",
@@ -300905,7 +301121,8 @@
     "commit": "3cf259b"
    },
    "url": "https://easyjava.ru/java/yazyk-java/",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20240921034322/https://easyjava.ru/java/yazyk-java/"
   },
   {
    "id": "java-basics",
@@ -301012,7 +301229,8 @@
     "commit": "3cf259b"
    },
    "url": "https://easyjava.ru/testirovanie/easymock/",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20241014021251/https://easyjava.ru/testirovanie/easymock/"
   },
   {
    "id": "hibernate",
@@ -301066,7 +301284,8 @@
     "commit": "3cf259b"
    },
    "url": "https://easyjava.ru/data/hibernate/",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20240617035134/https://easyjava.ru/data/hibernate/"
   },
   {
    "id": "jdbc",
@@ -301120,7 +301339,8 @@
     "commit": "3cf259b"
    },
    "url": "https://easyjava.ru/data/jdbc/",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20240921040457/https://easyjava.ru/data/jdbc/"
   },
   {
    "id": "junit",
@@ -301174,7 +301394,8 @@
     "commit": "3cf259b"
    },
    "url": "https://easyjava.ru/testirovanie/junit-2/",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20240617032118/https://easyjava.ru/testirovanie/junit-2/"
   },
   {
    "id": "maven-05ba34",
@@ -301228,7 +301449,8 @@
     "commit": "3cf259b"
    },
    "url": "https://easyjava.ru/ekosistema/sredstva-sborki/apache-maven/",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20240725150256/https://easyjava.ru/ekosistema/sredstva-sborki/apache-maven/"
   },
   {
    "id": "maven-tutorial",
@@ -301255,7 +301477,8 @@
     "commit": "3cf259b"
    },
    "url": "https://coderlessons.com/tutorials/java-tekhnologii/uchitsia-maven/maven-nastroika-sredy",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20240229225642/https://coderlessons.com/tutorials/java-tekhnologii/uchitsia-maven/maven-nastroika-sredy"
   },
   {
    "id": "spring-ea91a3",
@@ -301309,7 +301532,8 @@
     "commit": "3cf259b"
    },
    "url": "https://easyjava.ru/spring/",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20240921042049/https://easyjava.ru/spring/"
   },
   {
    "id": "spring-mvc-tutorial",
@@ -301336,7 +301560,8 @@
     "commit": "3cf259b"
    },
    "url": "https://coderlessons.com/tutorials/java-tekhnologii/uchis-spring-mvc/spring-mvc-tutorial",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20260711021629/https://coderlessons.com/tutorials/java-tekhnologii/uchis-spring-mvc/spring-mvc-tutorial"
   },
   {
    "id": "java-swing",
@@ -301522,7 +301747,8 @@
     "commit": "3cf259b"
    },
    "url": "https://coderlessons.com/tutorials/veb-razrabotka/uchit-javascript/uchebnik-po-javascript",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20240229225641/https://coderlessons.com/tutorials/veb-razrabotka/uchit-javascript/uchebnik-po-javascript"
   },
   {
    "id": "javascript-jquery",
@@ -301605,7 +301831,8 @@
    "language": "ru",
    "possibleDuplicateOf": [
     "angularjs-tutorial"
-   ]
+   ],
+   "archiveUrl": "https://web.archive.org/web/20260722010820/https://coderlessons.com/tutorials/veb-razrabotka/vyuchit-angularjs/angularjs-tutorial"
   },
   {
    "id": "jquery-93b114",
@@ -301713,7 +301940,8 @@
     "commit": "3cf259b"
    },
    "url": "https://coderlessons.com/tutorials/veb-razrabotka/jquery/jquery-tutorial",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20240229225508/https://coderlessons.com/tutorials/veb-razrabotka/jquery/jquery-tutorial"
   },
   {
    "id": "node-js-c10574",
@@ -301767,7 +301995,8 @@
     "commit": "3cf259b"
    },
    "url": "https://coderlessons.com/tutorials/veb-razrabotka/uchebnik-node-js/uchebnik-node-js",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20260209145536/https://coderlessons.com/tutorials/veb-razrabotka/uchebnik-node-js/uchebnik-node-js"
   },
   {
    "id": "resource-1826cf",
@@ -301905,7 +302134,8 @@
     "commit": "3cf259b"
    },
    "url": "http://old.code.mu/books/advanced/javascript/react/",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20240630095316/http://old.code.mu/books/advanced/javascript/react"
   },
   {
    "id": "reactjs",
@@ -301932,7 +302162,8 @@
     "commit": "3cf259b"
    },
    "url": "https://coderlessons.com/tutorials/veb-razrabotka/uznaite-reactjs/uchebnik-reactjs",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20260305234811/https://coderlessons.com/tutorials/veb-razrabotka/uznaite-reactjs/uchebnik-reactjs"
   },
   {
    "id": "resource-e1b4e5",
@@ -302016,7 +302247,8 @@
     "commit": "3cf259b"
    },
    "url": "https://coderlessons.com/tutorials/veb-razrabotka/vyuchit-vuejs/vuejs-uchebnik",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20240229225643/https://coderlessons.com/tutorials/veb-razrabotka/vyuchit-vuejs/vuejs-uchebnik"
   },
   {
    "id": "kotlin-e0e48b",
@@ -302071,7 +302303,8 @@
     "commit": "3cf259b"
    },
    "url": "https://coderlessons.com/tutorials/mobilnaia-razrabotka/uchebnik-kotlin/1-uchebnik-po-kotlinu",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20210804131712/https://coderlessons.com/tutorials/mobilnaia-razrabotka/uchebnik-kotlin/1-uchebnik-po-kotlinu"
   },
   {
    "id": "latex-15fac2",
@@ -302654,7 +302887,8 @@
     "commit": "3cf259b"
    },
    "url": "https://phpunit.readthedocs.io/ru/latest/",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20221127103231/https://phpunit.readthedocs.io/ru/latest/"
   },
   {
    "id": "resource-2bcae1",
@@ -302706,7 +302940,8 @@
     "commit": "3cf259b"
    },
    "url": "https://coderlessons.com/tutorials/veb-razrabotka/vyuchit-php/uchebnik-po-php",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20240229225643/https://coderlessons.com/tutorials/veb-razrabotka/vyuchit-php/uchebnik-po-php"
   },
   {
    "id": "php-7",
@@ -302732,7 +302967,8 @@
     "commit": "3cf259b"
    },
    "url": "https://coderlessons.com/tutorials/veb-razrabotka/vyuchit-php-7/uchebnik-po-php-7",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20260305230327/https://coderlessons.com/tutorials/veb-razrabotka/vyuchit-php-7/uchebnik-po-php-7"
   },
   {
    "id": "resource-f297e7",
@@ -302812,7 +303048,8 @@
     "commit": "3cf259b"
    },
    "url": "https://coderlessons.com/tutorials/veb-razrabotka/uznaite-cakephp/cakephp-uchebnoe-posobie",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20260816105807/https://coderlessons.com/tutorials/veb-razrabotka/uznaite-cakephp/cakephp-uchebnoe-posobie"
   },
   {
    "id": "codeigniter",
@@ -302866,7 +303103,8 @@
     "commit": "3cf259b"
    },
    "url": "https://coderlessons.com/tutorials/veb-razrabotka/vyuchit-codeigniter/codeigniter-osnovnye-poniatiia",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20251015143750/https://coderlessons.com/tutorials/veb-razrabotka/vyuchit-codeigniter/codeigniter-osnovnye-poniatiia"
   },
   {
    "id": "codeigniter-14a1f7",
@@ -302893,7 +303131,8 @@
     "commit": "3cf259b"
    },
    "url": "https://coderlessons.com/tutorials/veb-razrabotka/codeigniter-freimvork/codeigniter-freimvork",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20240229225551/https://coderlessons.com/tutorials/veb-razrabotka/codeigniter-freimvork/codeigniter-freimvork"
   },
   {
    "id": "resource-40b06c",
@@ -302977,7 +303216,8 @@
     "commit": "3cf259b"
    },
    "url": "https://coderlessons.com/tutorials/veb-razrabotka/vyuchi-laravel/uchebnik-laravel",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20240229225550/https://coderlessons.com/tutorials/veb-razrabotka/vyuchi-laravel/uchebnik-laravel"
   },
   {
    "id": "symfony",
@@ -303004,7 +303244,8 @@
     "commit": "3cf259b"
    },
    "url": "https://coderlessons.com/tutorials/veb-razrabotka/uchit-symfony/uchebnik-po-symfony",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20240229225509/https://coderlessons.com/tutorials/veb-razrabotka/uchit-symfony/uchebnik-po-symfony"
   },
   {
    "id": "symfony-5-4",
@@ -303145,7 +303386,8 @@
     "commit": "3cf259b"
    },
    "url": "https://mastergroosha.github.io/telegram-tutorial-2/",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20240927105901/https://mastergroosha.github.io/telegram-tutorial-2/"
   },
   {
    "id": "python-857bf6",
@@ -303493,7 +303735,8 @@
     "commit": "3cf259b"
    },
    "url": "https://coderlessons.com/tutorials/python-technologies/jupyter/uchebnik-po-jupyter",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20260710112856/https://coderlessons.com/tutorials/python-technologies/jupyter/uchebnik-po-jupyter"
   },
   {
    "id": "numpy-tutorial",
@@ -303520,7 +303763,8 @@
     "commit": "3cf259b"
    },
    "url": "https://coderlessons.com/tutorials/python-technologies/uchitsia-numpy/numpy-tutorial",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20220401175140/https://coderlessons.com/tutorials/python-technologies/uchitsia-numpy/numpy-tutorial"
   },
   {
    "id": "pycharm",
@@ -303547,7 +303791,8 @@
     "commit": "3cf259b"
    },
    "url": "https://coderlessons.com/tutorials/python-technologies/uznaite-pycharm/pycharm-vvedenie",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20210724081847/https://coderlessons.com/tutorials/python-technologies/uznaite-pycharm/pycharm-vvedenie"
   },
   {
    "id": "resource-43aa1a",
@@ -303655,7 +303900,8 @@
     "commit": "3cf259b"
    },
    "url": "http://linux.yaroslavl.ru/docs/prog/ruby.html",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20230927125305/http://linux.yaroslavl.ru/docs/prog/ruby.html"
   },
   {
    "id": "ruby-c01f3d",
@@ -303891,7 +304137,8 @@
     "commit": "3cf259b"
    },
    "url": "https://coderlessons.com/tutorials/kompiuternoe-programmirovanie/nauchitsia-programmirovaniiu-na-rust/rust-tutorial",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20210725032320/https://coderlessons.com/tutorials/kompiuternoe-programmirovanie/nauchitsia-programmirovaniiu-na-rust/rust-tutorial"
   },
   {
    "id": "scala-8ada76",
@@ -304453,7 +304700,8 @@
     "commit": "3cf259b"
    },
    "url": "https://coderlessons.com/tutorials/kompiuternoe-programmirovanie/nauchites-programmirovaniiu-swift/swift-tutorial",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20260715130707/https://coderlessons.com/tutorials/kompiuternoe-programmirovanie/nauchites-programmirovaniiu-swift/swift-tutorial"
   },
   {
    "id": "symbian-c",
@@ -304559,7 +304807,8 @@
     "commit": "3cf259b"
    },
    "url": "https://angular24.ru",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20250524100646/https://angular24.ru/"
   },
   {
    "id": "angular-5",
@@ -304586,7 +304835,8 @@
     "commit": "3cf259b"
    },
    "url": "https://bxnotes.ru/conspect/angular-5-the-complete-guide/",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20240519072843/https://bxnotes.ru/conspect/angular-5-the-complete-guide/"
   },
   {
    "id": "unix-a22486",
@@ -304690,7 +304940,8 @@
     "commit": "3cf259b"
    },
    "url": "http://man-pages-ru.sourceforge.net",
-   "language": "ru"
+   "language": "ru",
+   "archiveUrl": "https://web.archive.org/web/20260310062554/https://man-pages-ru.sourceforge.net/"
   },
   {
    "id": "linux-aa9bde",
@@ -307942,7 +308193,8 @@
     "commit": "3cf259b"
    },
    "url": "https://tr.d2l.ai/d2l-tr-pytorch.pdf",
-   "language": "tr"
+   "language": "tr",
+   "archiveUrl": "https://web.archive.org/web/20260314034737/https://tr.d2l.ai/d2l-tr-pytorch.pdf"
   },
   {
    "id": "resource-1bf308",
@@ -308808,8 +309060,16 @@
     "path": "books/free-programming-books-zh.md",
     "commit": "3cf259b"
    },
-   "url": "http://www.kancloud.cn/kancloud/intro-to-prog/52592",
-   "language": "zh"
+   "url": "https://www.kancloud.cn/kancloud/intro-to-prog/52592",
+   "language": "zh",
+   "altUrls": [
+    "http://www.kancloud.cn/kancloud/intro-to-prog/52592"
+   ],
+   "urlRepair": {
+    "from": "http://www.kancloud.cn/kancloud/intro-to-prog/52592",
+    "how": "repeat 522",
+    "at": "2027-01-01T16:03:29.254Z"
+   }
   },
   {
    "id": "resource-e326d4",
@@ -309214,7 +309474,8 @@
     "commit": "3cf259b"
    },
    "url": "http://works.jinbuguo.com/lfs/lfs62/index.html",
-   "language": "zh"
+   "language": "zh",
+   "archiveUrl": "https://web.archive.org/web/20171011183251/http://works.jinbuguo.com:80/lfs/lfs62/index.html"
   },
   {
    "id": "linux-de66ff",
@@ -309705,7 +309966,8 @@
     "commit": "3cf259b"
    },
    "url": "http://udn.yyuap.com/doc/mastering-elasticsearch/",
-   "language": "zh"
+   "language": "zh",
+   "archiveUrl": "https://web.archive.org/web/20170627215902/http://udn.yyuap.com:80/doc/mastering-elasticsearch/"
   },
   {
    "id": "puppet-2-7-cookbook",
@@ -311639,7 +311901,8 @@
     "commit": "3cf259b"
    },
    "url": "http://works.jinbuguo.com/apache/menu22/index.html",
-   "language": "zh"
+   "language": "zh",
+   "archiveUrl": "https://web.archive.org/web/20171115014751/http://works.jinbuguo.com:80/apache/menu22/index.html"
   },
   {
    "id": "nginx",
@@ -311668,7 +311931,8 @@
     "commit": "3cf259b"
    },
    "url": "http://www.ttlsa.com/nginx/nginx-stu-pdf/",
-   "language": "zh"
+   "language": "zh",
+   "archiveUrl": "https://web.archive.org/web/20240117141418/https://www.ttlsa.com/nginx/nginx-stu-pdf/"
   },
   {
    "id": "nginx-59f206",
@@ -314035,7 +314299,8 @@
     "commit": "3cf259b"
    },
    "url": "https://java.quanke.name",
-   "language": "zh"
+   "language": "zh",
+   "archiveUrl": "https://web.archive.org/web/20250823163027/https://java.quanke.name/"
   },
   {
    "id": "java-550200",
@@ -314442,7 +314707,8 @@
     "commit": "3cf259b"
    },
    "url": "http://justjavac.com/named-function-expressions-demystified.html",
-   "language": "zh"
+   "language": "zh",
+   "archiveUrl": "https://web.archive.org/web/20260911004027/https://justjavac.com/named-function-expressions-demystified.html"
   },
   {
    "id": "javascript-fcc16d",
@@ -315019,7 +315285,8 @@
     "commit": "3cf259b"
    },
    "url": "http://d3.decembercafe.org",
-   "language": "zh"
+   "language": "zh",
+   "archiveUrl": "https://web.archive.org/web/20231002003240/http://d3.decembercafe.org/"
   },
   {
    "id": "electron",
@@ -315595,7 +315862,8 @@
     "commit": "3cf259b"
    },
    "url": "https://discountry.github.io/react/",
-   "language": "zh"
+   "language": "zh",
+   "archiveUrl": "https://web.archive.org/web/20170718190655/https://discountry.github.io/react/"
   },
   {
    "id": "vue3-0",
@@ -316571,7 +316839,8 @@
     "commit": "3cf259b"
    },
    "url": "http://works.jinbuguo.com/postgresql/menu823/index.html",
-   "language": "zh"
+   "language": "zh",
+   "archiveUrl": "https://web.archive.org/web/20170903020811/http://works.jinbuguo.com/postgresql/menu823/index.html"
   },
   {
    "id": "postgresql-9-3-1",
@@ -317143,7 +317412,8 @@
     "commit": "3cf259b"
    },
    "url": "https://www.dusaiphoto.com/article/detail/2",
-   "language": "zh"
+   "language": "zh",
+   "archiveUrl": "https://web.archive.org/web/20260813083420/https://www.dusaiphoto.com/article/detail/2"
   },
   {
    "id": "django-book-2-0",
@@ -317913,7 +318183,8 @@
     "commit": "3cf259b"
    },
    "url": "http://me.52fhy.com/shell-book/",
-   "language": "zh"
+   "language": "zh",
+   "archiveUrl": "https://web.archive.org/web/20240717134131/http://me.52fhy.com/shell-book/"
   },
   {
    "id": "the-linux-command-line-d644ad",
