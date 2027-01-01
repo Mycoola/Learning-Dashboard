@@ -58,7 +58,7 @@ const clean = (s) => String(s).replace(/<[^>]+>/g, '').replace(/[*_`]+/g, '').re
 
 // Markdown: headings give the category path; list items give candidates. mode: 'links' (first external link per item),
 // 'plain' (items without links: "Title by Author"), 'cn-books' (《Title》; third-party share links are dropped, never stored).
-export function parseMarkdown(text, { repo, path, defaultType = 'book', mode = 'links', dropHosts = [] } = {}) {
+export function parseMarkdown(text, { repo, path, defaultType = 'book', mode = 'links', dropHosts = [], includeHeadings = null, titleSuffix = '', lang = null } = {}) {
   const out = [], heads = []; let skipped = 0, inFence = false;
   const repoUrl = `https://github.com/${repo}`;
   for (const raw of String(text).split(/\r?\n/)) {
@@ -67,6 +67,7 @@ export function parseMarkdown(text, { repo, path, defaultType = 'book', mode = '
     const h = raw.match(/^(#{1,6})\s+(.*?)\s*#*$/);
     if (h) { heads.length = h[1].length - 1; heads[h[1].length - 1] = clean(h[2].replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')); continue; }
     const li = mode === 'table' ? raw.match(/^\s*\|\s*([^|\s][^\n]*)$/) : raw.match(/^\s*(?:[-*+]|\d+\.)\s+(.*)$/); if (!li) continue;
+    if (includeHeadings && !heads.some((h) => h && includeHeadings.some((x) => x.toLowerCase() === h.toLowerCase()))) continue; // only the listed sections
     const item = mode === 'table' ? li[1].replace(/\|\s*$/, '') : li[1], headingPath = heads.filter(Boolean);
     if (mode === 'table' && (/^[-:\s|]+$/.test(item) || /^\*?\*?(title|name|book)\b/i.test(item))) continue; // separator / header row
     if (/^\[[^\]]*\]\(#[^)]*\)\s*$/.test(item) || /^\[[^\]]*\]\(#/.test(item)) continue; // table-of-contents entry
@@ -81,10 +82,11 @@ export function parseMarkdown(text, { repo, path, defaultType = 'book', mode = '
       rest = item.slice(item.indexOf(links[0][0]) + links[0][0].length);
       if (/^(link|here|source|download|pdf|epub|website|read)$/i.test(title)) { skipped++; continue; }
     }
+    if (titleSuffix) title = `${title}${titleSuffix}`;
     if (title.length < 3 || title.length > 200) { skipped++; continue; }
     const am = rest.match(/^\s*(?:[-\u2013\u2014:]|by)\s+([^-\u2013\u2014(\[]+?)\s*(?:$|[-\u2013\u2014(\[])/i) || (mode === 'plain' ? [0, rest] : null);
     const author = am ? clean(am[1]).replace(/(\w{2,})\.$/, '$1') : '';
-    out.push({ title, author: /^(free|pdf|epub|html)$/i.test(author) || author.length > 120 ? '' : author, url, altUrls: alt, formats: fmtFrom(`${title} ${rest}`, url || ''), isbn: isbnOf(item), headingPath, type: typeFrom(headingPath.slice(-1).join(' '), defaultType), repoPath: path, repoUrl });
+    out.push({ title, author: /^(free|pdf|epub|html)$/i.test(author) || author.length > 120 ? '' : author, url, altUrls: alt, formats: fmtFrom(`${title} ${rest}`, url || ''), isbn: isbnOf(item), headingPath, type: typeFrom(headingPath.slice(-1).join(' '), defaultType), repoPath: path, repoUrl, ...(lang && lang !== 'en' ? { lang } : {}) });
   }
   return { candidates: out, skipped };
 }
@@ -99,7 +101,7 @@ export function candidatesFromTree(tree, { repo, branch = 'HEAD', exts = ['pdf',
     name = name.replace(/([a-z])([A-Z])/g, '$1 $2').replace(/\s*\(\d+\)\s*$/, '');
     const by = name.match(/^(.*?)\s+by\s+(.+)$/i), sq = name.match(/^(.*?)\s*\[([^\]]+)\]\s*$/);
     const title = clean(by ? by[1] : sq ? sq[1] : name), author = clean(by ? by[2] : sq ? sq[2].replace(/_/g, ' ') : '');
-    out.push({ title, author, url: `https://github.com/${repo}/blob/${branch}/${n.path.split('/').map(encodeURIComponent).join('/')}`, altUrls: [], formats: [m[3].toLowerCase()], isbn: null, headingPath: m[1].replace(/\/$/, '').split('/').filter(Boolean).map((d) => d.replace(/[^\w &+#.-]+/g, ' ').trim()), type: 'book', repoPath: n.path, repoUrl: `https://github.com/${repo}`, fromFile: true, sizeBytes: n.size });
+    out.push({ title, author, url: `https://github.com/${repo}/blob/${branch}/${n.path.split('/').map(encodeURIComponent).join('/')}`, altUrls: [], formats: [m[3].toLowerCase()], isbn: null, headingPath: m[1].replace(/\/$/, '').split('/').filter(Boolean).map((d) => d.replace(/[^\w &+#.-]+/g, ' ').trim()), type: 'book', repoPath: n.path, repoUrl: `https://github.com/${repo}`, fromFile: true, sizeBytes: n.size, blobSha: n.sha || null });
   }
   return out;
 }
@@ -109,6 +111,12 @@ export function candidatesFromDirs(tree, { repo, under, type = 'roadmap', urlTem
   const seen = new Set(), out = [];
   for (const n of tree) { const m = n.path.startsWith(under) && n.path.slice(under.length).match(/^([^/]+)\//); if (!m || seen.has(m[1])) continue; seen.add(m[1]); const t = m[1].replace(/-/g, ' ').replace(/\b\w/g, (c) => (titleCase ? c.toUpperCase() : c)); out.push({ title: `${t} Roadmap`, author: '', url: urlTemplate.replace('{slug}', m[1]), altUrls: [], formats: ['html'], isbn: null, headingPath: [], type, repoPath: `${under}${m[1]}`, repoUrl: `https://github.com/${repo}`, fromDir: true }); }
   return out;
+}
+
+// A JSON file listing slugs (e.g. freeCodeCamp curriculum.json) -> one resource per slug.
+export function candidatesFromJsonList(json, { repo, path, key, urlTemplate, type = 'course', exclude = [] } = {}) {
+  const list = key.split('.').reduce((o, k) => (o ? o[k] : null), json) || [];
+  return list.filter((slug) => !exclude.includes(slug)).map((slug) => ({ title: slug.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase()), author: '', url: urlTemplate.replace('{slug}', slug), altUrls: [], formats: ['html'], isbn: null, headingPath: [slug.replace(/-/g, ' ')], type, repoPath: path, repoUrl: `https://github.com/${repo}` }));
 }
 
 // ---------- categories ----------
@@ -136,7 +144,7 @@ export function buildIndex(books) {
 }
 const push = (m, k, v) => { if (!k) return; const a = m.get(k); if (a) { if (!a.includes(v)) a.push(v); } else m.set(k, [v]); };
 function indexBook(ix, b) {
-  for (const k of [...urlKeys(b), srcKey(b.source), ...(b.alsoFrom || []).map(srcKey), ...(b.source && b.source.name ? [itemKey(b.source.name, b.title, b.url)] : []), ...(b.alsoFrom || []).map((x) => x.key), ...(b.source && b.source.name ? (b.files || []).map((f) => srcKey({ name: b.source.name, path: f })) : [])]) if (k) ix.key.set(k, b.id);
+  for (const k of [...urlKeys(b), srcKey(b.source), ...(b.alsoFrom || []).map(srcKey), ...(b.source && b.source.name ? [itemKey(b.source.name, b.title, b.url), ...(b.altUrls || []).map((u) => itemKey(b.source.name, b.title, u))] : []), ...(b.alsoFrom || []).map((x) => x.key), ...(b.source && b.source.name ? (b.files || []).map((f) => srcKey({ name: b.source.name, path: f })) : [])]) if (k) ix.key.set(k, b.id);
   if (b.isbn) push(ix.isbn, b.isbn, b.id);
   const fk = titleKey(b.title); push(ix.full, fk, b.id); push(ix.main, mainKey(b.title), b.id);
   for (const t of new Set(tokens(fk))) push(ix.tok, t, b.id);
@@ -185,18 +193,26 @@ const mkId = (ix, title, key) => { let id = slug(title); if (id.length < 4) id =
 
 // Merge candidates into `books` (array, mutated). Returns a per-source summary. `review` is the persistent review queue
 // (array of { key, status, decision? }); a decision of 'merge' links to the first match, 'separate' imports as new.
-export function mergeCandidates(books, candidates, { source, categorizer, fallbackCategory, review = [], license, type }) {
-  const ix = buildIndex(books), stat = { discovered: candidates.length, new: 0, duplicates: 0, versions: 0, review: 0, withinBatch: 0 };
+export function mergeCandidates(books, candidates, { source, categorizer, fallbackCategory, review = [], license, type, hasProgress = () => false }) {
+  let ix = buildIndex(books); const stat = { discovered: candidates.length, new: 0, duplicates: 0, versions: 0, review: 0, withinBatch: 0, blocked: 0 };
   const rev = new Map(review.map((r) => [r.key, r]));
   const ref = (c) => ({ name: source.name, url: c.repoUrl || source.url, path: c.repoPath || '', commit: source.commit });
   for (const c0 of candidates) {
     const c = { ...c0, repoName: source.name }, key = candKeys(c)[0] || `src:${source.name}::${titleKey(c.title)}`.toLowerCase();
-    let r = classify(ix, c); const q = rev.get(key);
+    const q = rev.get(key), own = ix.byId.get(ix.key.get(itemKey(source.name, c.title, c.url)));
+    if (own && own.possibleDuplicateOf) { // provisional entry kept while its review is pending
+      if (q && q.decision === 'separate') { delete own.possibleDuplicateOf; continue; }
+      if (q && q.decision === 'merge') { if (hasProgress(own.id)) { stat.blocked++; continue; } books.splice(books.indexOf(own), 1); ix = buildIndex(books); } // safe only while it has no reading progress
+      else { stat.review++; if (!q) { const item = { key, status: 'pending', title: c.title, author: c.author, url: c.url || null, source: source.name, matches: own.possibleDuplicateOf, reason: 'provisional entry (queue item restored)' }; rev.set(key, item); review.push(item); } continue; }
+    }
+    let r = classify(ix, c);
     if (r.kind === 'review' && q && q.decision === 'merge') r = { kind: 'duplicate', id: r.ids[0], reason: 'review decision: merge' };
     else if (r.kind === 'review' && q && q.decision === 'separate') r = { kind: 'new' };
-    if (r.kind !== 'review' && q && !q.decision) { rev.delete(key); review.splice(review.indexOf(q), 1); } // resolved by later data: no longer uncertain
+    const holder = ix.byId.get(ix.key.get(key)); // another source's provisional entry may share this URL key and still need its queue item
+    if (r.kind !== 'review' && q && !q.decision && !(holder && holder.possibleDuplicateOf)) { rev.delete(key); review.splice(review.indexOf(q), 1); } // resolved by later data: no longer uncertain
     if (r.kind === 'duplicate') {
       const b = ix.byId.get(r.id); stat.duplicates++;
+      if (c.blobSha && c.repoPath) (b.blobShas = b.blobShas || {})[c.repoPath] = c.blobSha; // lets a local copy be matched by hash
       if (r.seen) continue; // this exact item from this source is already recorded: no mutation
       const sameFile = (c.fromFile || c.fromDir) && (srcKey(ref(c)) === srcKey(b.source) || (b.files || []).some((f) => srcKey({ name: source.name, path: f }) === srcKey(ref(c))));
       if (!sameFile) (b.alsoFrom = b.alsoFrom || []).push({ ...ref(c), key: itemKey(source.name, c.title, c.url) });
@@ -207,13 +223,14 @@ export function mergeCandidates(books, candidates, { source, categorizer, fallba
       const cat = categorizer.pick(c.headingPath, c.title, fallbackCategory); if (cat !== b.category && !(b.alsoIn || []).includes(cat)) b.alsoIn = [...(b.alsoIn || []), cat];
       indexBook(ix, b); continue;
     }
-    if (r.kind === 'review') { stat.review++; const item = { key, status: 'pending', title: c.title, author: c.author, url: c.url || null, source: source.name, matches: r.ids, reason: r.reason }; if (!rev.has(key)) { rev.set(key, item); review.push(item); } continue; }
+    let provisional = null;
+    if (r.kind === 'review') { stat.review++; provisional = r.ids; const item = { key, status: 'pending', title: c.title, author: c.author, url: c.url || null, source: source.name, matches: r.ids, reason: r.reason }; if (!rev.has(key)) { rev.set(key, item); review.push(item); } }
     const cat = categorizer.pick(c.headingPath, c.title, fallbackCategory);
     const lic = license || { status: 'link-only', redistributable: false, note: 'External link; license of the linked work not verified.' };
     const b = { id: mkId(ix, c.title, key), title: c.title, author: c.author || '', category: cat, topics: [...new Set(c.headingPath.slice(-2).map((h) => h.toLowerCase()).filter((h) => h && h.length < 40))].slice(0, 3), formats: c.formats.length ? c.formats : [], files: [], type: c.type || type || 'book', totalPagesHint: null, license: c.fromFile ? { status: 'unverified-copyright', redistributable: false, note: 'File hosted in a third-party repository; assumed in copyright. Not copied here.' } : lic, source: ref(c) };
-    if (c.url) b.url = c.url; if (c.altUrls && c.altUrls.length) b.altUrls = [...new Set(c.altUrls)].filter((u) => canonUrl(u) !== canonUrl(c.url)); if (c.isbn) b.isbn = c.isbn; if (r.kind === 'version') { b.versionOf = r.id; stat.versions++; }
-    if (c.sizeBytes) b.source.sizeBytes = c.sizeBytes;
-    books.push(b); ix.ids.add(b.id); ix.byId.set(b.id, b); indexBook(ix, b); stat.new++;
+    if (c.url) b.url = c.url; if (c.altUrls && c.altUrls.length) b.altUrls = [...new Set(c.altUrls)].filter((u) => canonUrl(u) !== canonUrl(c.url)); if (c.isbn) b.isbn = c.isbn; if (c.lang) b.language = c.lang; if (r.kind === 'version') { b.versionOf = r.id; stat.versions++; } if (provisional) b.possibleDuplicateOf = provisional;
+    if (c.sizeBytes) b.source.sizeBytes = c.sizeBytes; if (c.blobSha) b.blobShas = { [c.repoPath]: c.blobSha };
+    books.push(b); ix.ids.add(b.id); ix.byId.set(b.id, b); indexBook(ix, b); if (!provisional) stat.new++;
   }
   return stat;
 }

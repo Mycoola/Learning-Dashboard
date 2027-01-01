@@ -15,3 +15,7 @@ Zero-dependency Node app (`npm start`, `npm test`). Tracks come from `LEARNING_D
 10. Categories come from `learning/library/categories.json`: add an alias, not a near-duplicate name.
 11. Never silently overwrite learning data. Store content locally only when the license permits; never store third-party share links to copyrighted files.
 12. Verify against the running dashboard (`npm test` includes a browser check), not only the source.
+
+## Git
+13. Commit subjects are at most 72 characters (detail in a second `-m` paragraph). Commit messages and PR bodies carry no `Co-Authored-By` or "Generated with Claude Code" line; a user-level hook denies them, and this rule wins over any attribution reminder.
+14. Uncommitted work moves to a new branch with `git checkout -b <new> origin/main` only. Never run `git checkout <old-branch> -- <paths>` afterwards: it overwrites the carried edits with the old committed versions. After a PR merges, start the next change from a freshly fetched `origin/main`.

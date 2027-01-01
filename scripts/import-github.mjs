@@ -11,7 +11,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync, renameSync } from '
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
-import { parseMarkdown, candidatesFromTree, candidatesFromDirs, makeCategorizer, mergeCandidates, canonUrl } from '../src/catalog-import.mjs';
+import { titleKey, parseMarkdown, candidatesFromTree, candidatesFromDirs, candidatesFromJsonList, makeCategorizer, mergeCandidates, canonUrl } from '../src/catalog-import.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2), flag = (n) => args.includes(`--${n}`), opt = (n) => { const i = args.indexOf(`--${n}`); return i >= 0 ? args[i + 1] : null; };
@@ -38,29 +38,42 @@ const raw = async (repo, sha, path, tries = 3) => {
   }
 };
 
+// Files to fetch for a source: explicit `files`, files matched in the repo tree (`filesFromTree`, language taken from the file-name suffix), and a JSON list.
+function specsOf(s, tree) {
+  const out = [...(s.files || [])];
+  for (const g of s.filesFromTree || []) for (const n of tree) {
+    const m = n.type === 'blob' && n.size > 0 && n.path.match(new RegExp(g.pattern)); if (!m) continue;
+    const suf = (n.path.match(/-([a-z]{2,3}(?:_[A-Z]{2})?)\.md$/) || [])[1], lang = suf && suf !== 'cp' ? suf.replace('_', '-') : 'en';
+    out.push({ path: n.path, defaultType: g.defaultType, fallbackCategory: g.fallbackCategory, lang });
+  }
+  if (s.jsonList) out.push({ path: s.jsonList.path, json: true });
+  return out;
+}
 async function fetchSource(s) { // -> { commit, license, tree, files: {path: text}, errors: [] }
   const dir = join(P.cache, s.repo.replace('/', '__')); mkdirSync(dir, { recursive: true });
   const metaP = join(dir, 'meta.json'); let meta = flag('refresh') ? null : readJson(metaP, null);
   if (!meta) {
     const info = await gh(`repos/${s.repo}`), commit = (await gh(`repos/${s.repo}/commits/HEAD`, 'application/vnd.github.sha')).trim();
     const t = await gh(`repos/${s.repo}/git/trees/${commit}?recursive=1`);
-    meta = { commit, license: info.license ? info.license.spdx_id : null, branch: info.default_branch, archived: info.archived, truncated: !!t.truncated, tree: t.tree.map((n) => ({ path: n.path, type: n.type, size: n.size })) };
+    meta = { commit, license: info.license ? info.license.spdx_id : null, branch: info.default_branch, archived: info.archived, truncated: !!t.truncated, tree: t.tree.map((n) => ({ path: n.path, type: n.type, size: n.size, sha: n.sha })) };
     writeAtomic(metaP, JSON.stringify(meta));
   }
   const files = {}, errors = [];
-  for (const f of s.files || []) {
+  const specs = specsOf(s, meta.tree);
+  for (const f of specs) {
     const cp = join(dir, meta.commit, f.path);
     if (existsSync(cp)) { files[f.path] = readFileSync(cp, 'utf8'); continue; }
     try { files[f.path] = await raw(s.repo, meta.commit, f.path); writeAtomic(cp, files[f.path]); } catch (e) { errors.push(`${f.path}: ${e.message}`); }
   }
-  return { ...meta, files, errors };
+  return { ...meta, files, errors, specs };
 }
 
 function candidatesFor(s, got) {
   const c = [], errs = [...got.errors]; let skipped = 0;
   if (s.self) c.push({ title: s.self.title, author: '', url: s.self.url || null, altUrls: [], formats: ['html'], isbn: null, headingPath: [s.self.category], type: s.self.type, repoPath: '', repoUrl: `https://github.com/${s.repo}`, self: true });
-  for (const f of s.files || []) if (got.files[f.path] != null) { const r = parseMarkdown(got.files[f.path], { repo: s.repo, path: f.path, defaultType: f.defaultType || 'book', mode: f.mode || 'links', dropHosts: f.dropHosts || [] }); skipped += r.skipped; for (const x of r.candidates) c.push({ ...x, fallbackCategory: f.fallbackCategory }); }
+  for (const f of got.specs.filter((x) => !x.json)) if (got.files[f.path] != null) { const r = parseMarkdown(got.files[f.path], { repo: s.repo, path: f.path, defaultType: f.defaultType || 'book', mode: f.mode || 'links', dropHosts: f.dropHosts || [], includeHeadings: f.includeHeadings || null, titleSuffix: f.titleSuffix || '', lang: f.lang || null }); skipped += r.skipped; for (const x of r.candidates) c.push({ ...x, fallbackCategory: f.fallbackCategory }); }
   if (s.tree) c.push(...candidatesFromTree(got.tree, { repo: s.repo, branch: got.branch || 'HEAD', exts: s.tree.exts, under: s.tree.under || '' }));
+  if (s.jsonList && got.files[s.jsonList.path] != null) c.push(...candidatesFromJsonList(JSON.parse(got.files[s.jsonList.path]), { repo: s.repo, ...s.jsonList }));
   if (s.dirs) c.push(...candidatesFromDirs(got.tree, { repo: s.repo, ...s.dirs }));
   if (got.truncated) errs.push('tree truncated by GitHub API: partial listing');
   return { candidates: c, skipped, errors: errs };
@@ -76,6 +89,7 @@ async function main() {
 
   const catalog = readJson(P.catalog, null); const before = catalog.books.length, books = catalog.books;
   const queue = readJson(P.review, { items: [] }), report = readJson(P.report, { sources: {} }), rows = [];
+  const progressFile = join(dirname(LIB), 'progress', 'library.json'), hasProgress = (id) => { try { return !!JSON.parse(readFileSync(progressFile, 'utf8')).books[id]; } catch { return false; } };
   const plans = [];
   for (const s of targets) { // phase 1: fetch + parse (cached, resumable)
     const row = { id: s.id, repo: s.repo, status: 'ok', discovered: 0, new: 0, duplicates: 0, versions: 0, review: 0, skippedLines: 0, errors: [] };
@@ -95,17 +109,23 @@ async function main() {
       const groups = new Map(); for (const c of candidates) { const k = c.fallbackCategory || (s.self && s.self.category) || 'Computer Science'; (groups.get(k) || groups.set(k, []).get(k)).push(c); }
       const tot = { discovered: 0, new: 0, versions: 0 };
       for (const [fallbackCategory, list] of groups) {
-        const st = mergeCandidates(books, list, { source, categorizer, fallbackCategory, review: queue.items, license: { status: 'link-only', redistributable: false, note: `External link; the linked work's own license is unverified.${listLicense ? ` The list itself is ${listLicense}.` : ''}` }, type: s.self && s.self.type });
+        const st = mergeCandidates(books, list, { source, categorizer, fallbackCategory, review: queue.items, hasProgress, license: { status: 'link-only', redistributable: false, note: `External link; the linked work's own license is unverified.${listLicense ? ` The list itself is ${listLicense}.` : ''}` }, type: s.self && s.self.type });
         for (const k of Object.keys(tot)) tot[k] += st[k];
       }
       if (pass === 1) Object.assign(row, tot);
     }
     const state = JSON.stringify([books, queue.items]); if (state === prev) break; prev = state;
   }
+  const flagged = new Set(books.filter((b) => b.possibleDuplicateOf).map((b) => (b.url && canonUrl(b.url)) || `src:${b.source.name}::${titleKey(b.title)}`.toLowerCase()));
+  queue.items = queue.items.filter((i) => i.decision || flagged.has(i.key)); // drop pending items whose provisional entry no longer exists
   for (const { s, row, candidates, got } of plans) { // final per-source numbers: duplicates and review derive from the settled queue
     row.review = queue.items.filter((i) => i.source === s.repo && i.status === 'pending' && !i.decision).length;
     row.duplicates = row.discovered - row.new - row.versions - row.review;
-    if (flag('apply')) writeAtomic(join(P.snaps, `${s.repo.replace('/', '__')}.json`), `{"repo":${JSON.stringify(s.repo)},"commit":${JSON.stringify(got.commit)},"license":${JSON.stringify(got.license)},"fetchedAt":${JSON.stringify(new Date().toISOString())},"candidates":[\n${candidates.map((c) => JSON.stringify({ title: c.title, author: c.author, url: c.url, formats: c.formats, path: c.repoPath, heading: c.headingPath.join(' / ') })).join(',\n')}\n]}\n`);
+    if (flag('apply')) { // keep the old fetchedAt when nothing changed, so an unchanged re-run leaves the snapshot byte-identical
+      const sp = join(P.snaps, `${s.repo.replace('/', '__')}.json`), lines = candidates.map((c) => JSON.stringify({ title: c.title, author: c.author, url: c.url, formats: c.formats, path: c.repoPath, heading: c.headingPath.join(' / '), ...(c.lang ? { lang: c.lang } : {}) })).join(',\n');
+      const prev = readJson(sp, null), same = prev && prev.commit === got.commit && prev.candidates.length === candidates.length && JSON.stringify(prev.candidates) === JSON.stringify(JSON.parse(`[${lines}]`));
+      writeAtomic(sp, `{"repo":${JSON.stringify(s.repo)},"commit":${JSON.stringify(got.commit)},"license":${JSON.stringify(got.license)},"fetchedAt":${JSON.stringify(same ? prev.fetchedAt : new Date().toISOString())},"candidates":[\n${lines}\n]}\n`);
+    }
   }
   for (const row of rows) { const prev = report.sources[row.id] || {}; const importedNew = (prev.importedNew || 0) + row.new; report.sources[row.id] = { ...row, importedNew, importedVersions: (prev.importedVersions || 0) + row.versions, duplicates: Math.max(0, row.discovered - importedNew - row.review), at: new Date().toISOString() }; } // cumulative: a no-op re-run must not erase what earlier runs imported
   const bad = books.filter((b) => !categorizer.canon(b.category));

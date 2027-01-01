@@ -33,3 +33,15 @@ Add an entry to `catalog.json` (unique `id`, `files`), run `npm test`, then opti
 
 ## Availability and licensing states
 Local (private file present) · External link · Unavailable (link dead) · Catalog entry only. "License review" = link-only or unverified-copyright entries. Nothing is `redistributable`; no book files or third-party share links (e.g. Baidu pan) are stored. `forthespada/CS-Books` is imported by title only for that reason.
+
+## Review queue, provisional entries
+`node scripts/resolve-review.mjs --apply` judges each `review-queue.json` item (`src/review-judge.mjs`: title/main title, author surnames, edition, ISBN) and records `evidence`, `recommendation`, `confidence`. Only high-confidence cases get a `decision` (same author + title + edition = `merge`; generic title with one different named author each = `separate`). Everything else stays pending: the importer keeps the candidate as its own entry flagged `possibleDuplicateOf` (shown on its detail page) and `docs/REVIEW-REPORT.md` lists it with a recommendation. Decide an item by setting `decision` (`merge`/`separate`) and re-running `node scripts/import-github.mjs --apply`: `separate` clears the flag, `merge` folds the entry into the canonical record as attribution, but is refused while the flagged entry has reading progress. `--accept-separate` bulk-accepts the "probably different books" recommendations.
+
+## Languages and coverage
+Entries from non-English lists carry `language` (ISO code; English is the default and omitted) and have a language filter. Free Programming Books is imported from all `books/`, `courses/`, `casts/` and `more/` lists. freeCodeCamp is imported as one course per live superblock (`curriculum.json`). `awesome` is imported as a curated subset (learning-relevant sections only); the repos it links to are reference entries, not crawled.
+
+## Local file hashes
+`learning/library/books/` files are matched to entries by file name first. Otherwise by content: entries from repo-hosted files store `blobShas` (the git blob SHA GitHub's tree API lists, so no download was needed), and a local file with the same git blob SHA-1 (or an entry `sha256`) is treated as that resource's local copy, whatever it is named. Hashes are computed only for local files (`src/file-hash.mjs`, cache in `books/.hash-cache.json`, gitignored). Matching never requires hashes.
+
+## Link repair
+`node scripts/repair-links.mjs [--apply]` re-verifies dead links twice, re-checks blocked/error links with browser-like headers (a success upgrades them; they are never downgraded to dead without a repeated 404/410/DNS failure), then looks for a replacement: URL variant, GitHub rename (API), Wayback snapshot. Results: `link-repairs.json`. `--apply` moves a verified replacement into `url` (old URL kept in `altUrls` so attribution and dedup survive) or stores `archiveUrl`.

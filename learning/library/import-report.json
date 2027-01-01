@@ -15,24 +15,24 @@
    "license": "MIT",
    "importedNew": 0,
    "importedVersions": 0,
-   "at": "2027-01-01T15:17:59.853Z"
+   "at": "2027-01-01T15:35:45.160Z"
   },
   "free-programming-books": {
    "id": "free-programming-books",
    "repo": "EbookFoundation/free-programming-books",
    "status": "ok",
-   "discovered": 2521,
+   "discovered": 10745,
    "new": 0,
-   "duplicates": 89,
+   "duplicates": 686,
    "versions": 0,
-   "review": 64,
-   "skippedLines": 3,
+   "review": 487,
+   "skippedLines": 63,
    "errors": [],
    "commit": "3cf259b83f08b121a6368ac91f4630c9f1b9ccac",
    "license": "CC-BY-4.0",
-   "importedNew": 2368,
-   "importedVersions": 4,
-   "at": "2027-01-01T15:17:59.853Z"
+   "importedNew": 9572,
+   "importedVersions": 6,
+   "at": "2027-01-01T15:35:45.161Z"
   },
   "cs-books-forthespada": {
    "id": "cs-books-forthespada",
@@ -49,7 +49,7 @@
    "license": null,
    "importedNew": 554,
    "importedVersions": 0,
-   "at": "2027-01-01T15:17:59.853Z"
+   "at": "2027-01-01T15:35:45.161Z"
   },
   "cs-book-iamshuaidi": {
    "id": "cs-book-iamshuaidi",
@@ -66,7 +66,7 @@
    "license": null,
    "importedNew": 1,
    "importedVersions": 0,
-   "at": "2027-01-01T15:17:59.853Z"
+   "at": "2027-01-01T15:35:45.161Z"
   },
   "books-thisissakshi": {
    "id": "books-thisissakshi",
@@ -74,16 +74,16 @@
    "status": "ok",
    "discovered": 60,
    "new": 0,
-   "duplicates": 7,
+   "duplicates": 9,
    "versions": 0,
-   "review": 8,
+   "review": 6,
    "skippedLines": 0,
    "errors": [],
    "commit": "0ba1d2b275b55c234c5ca8e65717d128bd0a1942",
    "license": "MIT",
    "importedNew": 45,
    "importedVersions": 0,
-   "at": "2027-01-01T15:17:59.853Z"
+   "at": "2027-01-01T15:35:45.161Z"
   },
   "curated-fullstack-books": {
    "id": "curated-fullstack-books",
@@ -91,16 +91,16 @@
    "status": "ok",
    "discovered": 151,
    "new": 0,
-   "duplicates": 28,
+   "duplicates": 29,
    "versions": 0,
-   "review": 13,
+   "review": 12,
    "skippedLines": 0,
    "errors": [],
    "commit": "a002b83a412a5dc400553b3a500438c30d890364",
    "license": "NOASSERTION",
    "importedNew": 110,
    "importedVersions": 0,
-   "at": "2027-01-01T15:17:59.853Z"
+   "at": "2027-01-01T15:35:45.161Z"
   },
   "cs-books-afondiel": {
    "id": "cs-books-afondiel",
@@ -117,7 +117,7 @@
    "license": null,
    "importedNew": 1,
    "importedVersions": 0,
-   "at": "2027-01-01T15:17:59.853Z"
+   "at": "2027-01-01T15:35:45.161Z"
   },
   "cs-programming-books-pavith19": {
    "id": "cs-programming-books-pavith19",
@@ -125,16 +125,16 @@
    "status": "ok",
    "discovered": 108,
    "new": 0,
-   "duplicates": 28,
+   "duplicates": 30,
    "versions": 0,
-   "review": 10,
+   "review": 8,
    "skippedLines": 0,
    "errors": [],
    "commit": "4efd54eef8b8c49e5803ead950c64723a5ad5ebc",
    "license": "MIT",
    "importedNew": 70,
    "importedVersions": 0,
-   "at": "2027-01-01T15:17:59.853Z"
+   "at": "2027-01-01T15:35:45.161Z"
   },
   "system-design-primer": {
    "id": "system-design-primer",
@@ -151,7 +151,7 @@
    "license": "NOASSERTION",
    "importedNew": 159,
    "importedVersions": 0,
-   "at": "2027-01-01T15:17:59.853Z"
+   "at": "2027-01-01T15:35:45.161Z"
   },
   "software-architecture-books": {
    "id": "software-architecture-books",
@@ -168,7 +168,7 @@
    "license": null,
    "importedNew": 68,
    "importedVersions": 0,
-   "at": "2027-01-01T15:17:59.853Z"
+   "at": "2027-01-01T15:35:45.161Z"
   },
   "awesome-database-learning": {
    "id": "awesome-database-learning",
@@ -185,7 +185,7 @@
    "license": null,
    "importedNew": 162,
    "importedVersions": 0,
-   "at": "2027-01-01T15:17:59.853Z"
+   "at": "2027-01-01T15:35:45.161Z"
   },
   "security-guide-for-developers": {
    "id": "security-guide-for-developers",
@@ -202,7 +202,7 @@
    "license": null,
    "importedNew": 0,
    "importedVersions": 0,
-   "at": "2027-01-01T15:17:59.853Z"
+   "at": "2027-01-01T15:35:45.161Z"
   },
   "developer-roadmap": {
    "id": "developer-roadmap",
@@ -219,41 +219,41 @@
    "license": "NOASSERTION",
    "importedNew": 98,
    "importedVersions": 0,
-   "at": "2027-01-01T15:17:59.853Z"
+   "at": "2027-01-01T15:35:45.161Z"
   },
   "freecodecamp": {
    "id": "freecodecamp",
    "repo": "freeCodeCamp/freeCodeCamp",
    "status": "ok",
-   "discovered": 1,
+   "discovered": 102,
    "new": 0,
-   "duplicates": 0,
+   "duplicates": 10,
    "versions": 0,
-   "review": 0,
+   "review": 9,
    "skippedLines": 0,
    "errors": [],
    "commit": "08edc915ecdfca7dd56694a56c8800095f8b7b61",
    "license": "BSD-3-Clause",
-   "importedNew": 1,
+   "importedNew": 83,
    "importedVersions": 0,
-   "at": "2027-01-01T15:17:59.853Z"
+   "at": "2027-01-01T15:35:45.161Z"
   },
   "awesome": {
    "id": "awesome",
    "repo": "sindresorhus/awesome",
    "status": "ok",
-   "discovered": 1,
+   "discovered": 339,
    "new": 0,
-   "duplicates": 0,
+   "duplicates": 11,
    "versions": 0,
-   "review": 0,
+   "review": 1,
    "skippedLines": 0,
    "errors": [],
    "commit": "bc98e517ddca672f55f9857d714fc3ea3c3540b2",
    "license": "CC0-1.0",
-   "importedNew": 1,
+   "importedNew": 327,
    "importedVersions": 0,
-   "at": "2027-01-01T15:17:59.853Z"
+   "at": "2027-01-01T15:35:45.161Z"
   },
   "devops-roadmap": {
    "id": "devops-roadmap",
@@ -261,21 +261,21 @@
    "status": "ok",
    "discovered": 141,
    "new": 0,
-   "duplicates": 11,
+   "duplicates": 13,
    "versions": 0,
-   "review": 6,
+   "review": 4,
    "skippedLines": 28,
    "errors": [],
    "commit": "5a3de5967d87dd0e84c6d4d0e1d93ebb70a36f89",
    "license": "Apache-2.0",
    "importedNew": 124,
    "importedVersions": 0,
-   "at": "2027-01-01T15:17:59.853Z"
+   "at": "2027-01-01T15:35:45.161Z"
   }
  },
  "totals": {
-  "resources": 3816,
-  "pendingReview": 131
+  "resources": 12185,
+  "pendingReview": 557
  },
- "updatedAt": "2027-01-01T15:17:59.862Z"
+ "updatedAt": "2027-01-01T15:35:45.185Z"
 }

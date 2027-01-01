@@ -1,8 +1,9 @@
 // Learning Library: catalog (learning/library/catalog.json, committed metadata) + durable reading progress (learning/progress/library.json, written here).
 // Book files live in learning/library/books/ (gitignored, private). Progress writes are atomic (tmp + rename), keep one .bak, and are revision-checked so a stale tab cannot clobber newer data.
-import { readFileSync, writeFileSync, renameSync, copyFileSync, existsSync, mkdirSync, realpathSync, statSync } from 'node:fs';
+import { readFileSync, writeFileSync, renameSync, copyFileSync, existsSync, mkdirSync, realpathSync, statSync, readdirSync } from 'node:fs';
 import { join, dirname, sep } from 'node:path';
 import { canonUrl, needsLicenseReview } from './catalog-import.mjs';
+import { localHashIndex } from './file-hash.mjs';
 
 export const STATUSES = ['not_started', 'reading', 'completed', 'on_hold'];
 const NOTE_MAX = 20000, MARKS_MAX = 200;
@@ -33,15 +34,29 @@ export function createLibrary({ dir }) {
   const links = () => cached(linkPath, (t) => JSON.parse(t).results || {}, {});
   const load = () => { if (!existsSync(progressPath)) return { rev: 0, books: {} }; const d = JSON.parse(readFileSync(progressPath, 'utf8')); return { rev: d.rev || 0, books: d.books || {} }; }; // corrupt file throws: never silently start empty and overwrite
   const save = (d) => { mkdirSync(dirname(progressPath), { recursive: true }); if (existsSync(progressPath)) copyFileSync(progressPath, `${progressPath}.bak`); const tmp = `${progressPath}.${process.pid}.tmp`; writeFileSync(tmp, JSON.stringify({ app: 'learning-library', rev: d.rev, books: d.books }, null, 1) + '\n'); renameSync(tmp, progressPath); };
-  const localFile = (b) => { // first format file present in the private books dir, confined to it
-    for (const f of b.files) { try { const p = realpathSync(join(booksDir, f)); if (p.startsWith(realpathSync(booksDir) + sep) && statSync(p).isFile()) return p; } catch { /* not present */ } }
+  // Local copy of a book: by catalog file name first (works without any hash); otherwise by content hash (git blob sha listed by the source repo,
+  // or a user-provided sha256) for files in the private dir that no catalog entry names. Always confined to the books dir.
+  const inBooks = (f) => { try { const p = realpathSync(join(booksDir, f)); return p.startsWith(realpathSync(booksDir) + sep) && statSync(p).isFile() ? p : null; } catch { return null; } };
+  let hashIdx = { sig: '', byHash: new Map() }, namedFor = null, named = null;
+  const namedSet = () => { const c = catalog(); if (namedFor !== c) { namedFor = c; named = new Set(c.flatMap((b) => b.files)); } return named; };
+  const byHash = () => { // hash every unnamed local file once; re-done only when the books dir listing changes
+    let names; try { names = readdirSync(booksDir).filter((n) => !n.startsWith('.')).sort(); } catch { return hashIdx.byHash; }
+    const named = namedSet(), loose = names.filter((n) => !named.has(n)), sig = loose.join('\0') + catalog().length;
+    if (sig === hashIdx.sig) return hashIdx.byHash;
+    const m = new Map(); if (loose.length) for (const [n, h] of localHashIndex(booksDir)) if (loose.includes(n)) { m.set(h.blob, n); m.set(h.sha256, n); }
+    hashIdx = { sig, byHash: m }; return m;
+  };
+  const localFile = (b, idx = byHash()) => {
+    for (const f of b.files) { const p = inBooks(f); if (p) return p; }
+    if (!idx.size) return null;
+    for (const h of [...Object.values(b.blobShas || {}), b.sha256].filter(Boolean)) { const n = idx.get(h); const p = n && inBooks(n); if (p) return p; }
     return null;
   };
   // availability: local (private file present) | external (link) | unavailable (link checked dead, no local copy) | catalog-only (metadata, no link or file)
   const view = () => {
-    const p = load(), ls = links();
+    const p = load(), ls = links(), idx = byHash();
     return { rev: p.rev, books: catalog().map((b) => {
-      const available = !!localFile(b), link = b.url ? (ls[canonUrl(b.url)] || null) : null, alsoFrom = (b.alsoFrom || []).map(({ key, ...r }) => r);
+      const available = !!localFile(b, idx), link = b.url ? (ls[canonUrl(b.url)] || null) : null, alsoFrom = (b.alsoFrom || []).map(({ key, ...r }) => r);
       const availability = available ? 'local' : link && link.s === 'dead' ? 'unavailable' : b.url ? 'external' : 'catalog-only';
       return { ...b, alsoFrom, available, availability, licenseReview: needsLicenseReview(b), linkStatus: link ? link.s : null, sources: [b.source.name, ...alsoFrom.map((x) => x.name)].filter((n, i, a) => a.indexOf(n) === i), progress: p.books[b.id] ? { ...p.books[b.id], percent: percent(p.books[b.id]) } : null };
     }) };
@@ -73,6 +88,7 @@ export function createLibrary({ dir }) {
     const m = url.pathname.match(/^\/api\/library\/progress\/([\w-]+)$/);
     try {
       if (req.method === 'GET' && url.pathname === '/api/library') return send(200, JSON.stringify(view()));
+      if (req.method === 'GET' && url.pathname === '/api/library/summary') { const v = view().books, n = (st) => v.filter((b) => (b.progress ? b.progress.status : 'not_started') === st).length; return send(200, JSON.stringify({ total: v.length, not_started: n('not_started'), reading: n('reading'), completed: n('completed'), on_hold: n('on_hold'), local: v.filter((b) => b.availability === 'local').length })); }
       if (req.method === 'GET' && url.pathname === '/api/library/export') return send(200, JSON.stringify(exportAll(), null, 1), 'application/json', { 'content-disposition': 'attachment; filename="learning-library-progress.json"' });
       if (req.method === 'PUT' && m) { const b = await body(); return send(200, JSON.stringify({ rev: put(m[1], b.progress, b.rev).rev })); }
       if (req.method === 'POST' && url.pathname === '/api/library/import') return send(200, JSON.stringify(importMerge(await body())));
