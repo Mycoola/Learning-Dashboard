@@ -1,0 +1,12 @@
+# Learning Dashboard: project rules
+
+Zero-dependency Node app (`npm start`, `npm test`). Tracks come from `LEARNING_DIR`; the reading library lives in this repo under `learning/`.
+
+## Learning library rules
+1. Register every learning material in `learning/library/catalog.json`. Reuse an existing entry (same title/edition/file) before adding one; never add duplicates (`npm test` checks ids and files).
+2. Never make an external repository the only home of an important resource: keep title, author, category, topics, source URL/path/commit and license in the catalog.
+3. Preserve `source` and `license` metadata on every entry. Set `redistributable: true` only with written/verifiable permission.
+4. Do not download, commit or redistribute copyrighted books. Files go in `learning/library/books/` (gitignored, private, user-supplied). Prefer a local copy when present.
+5. Reading progress, notes and bookmarks live in `learning/progress/library.json` (server-written, atomic, revision-checked). Never overwrite, reset, delete or hand-edit it; imports are merge-only. The user commits it manually; do not auto-commit progress.
+6. Stay compatible with existing tracks, browser-stored lesson progress, and the Career API. Reuse `public/app.js` helpers and family CSS; add no dependencies.
+7. Keep changes small; run `npm test` before finishing. Docs: `docs/LIBRARY.md`.

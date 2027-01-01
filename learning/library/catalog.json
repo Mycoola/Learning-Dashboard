@@ -1,0 +1,1615 @@
+{
+ "version": 1,
+ "note": "Source of truth for the library. Metadata only: book files are NOT committed (see learning/library/README.md).",
+ "books": [
+  {
+   "id": "hands-on-machine-learning-with-scikit-learn-keras-and-tensor",
+   "title": "Hands-On Machine Learning with Scikit-Learn, Keras and TensorFlow (2nd ed.)",
+   "author": "Aurélien Géron",
+   "category": "Machine Learning & AI",
+   "topics": [
+    "machine learning",
+    "deep learning",
+    "tensorflow"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "2-Aurélien-Géron-Hands-On-Machine-Learning-with-Scikit-Learn-Keras-and-Tensorflow_-Concepts-Tools-and-Techniques-to-Build-Intelligent-Systems-O’Reilly-Media-2019.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "2-Aurélien-Géron-Hands-On-Machine-Learning-with-Scikit-Learn-Keras-and-Tensorflow_-Concepts-Tools-and-Techniques-to-Build-Intelligent-Systems-O’Reilly-Media-2019.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 33053848
+   },
+   "localPath": "books/2-Aurélien-Géron-Hands-On-Machine-Learning-with-Scikit-Learn-Keras-and-Tensorflow_-Concepts-Tools-and-Techniques-to-Build-Intelligent-Systems-O’Reilly-Media-2019.pdf"
+  },
+  {
+   "id": "algorithms-unplugged",
+   "title": "Algorithms Unplugged",
+   "author": "Berthold Vöcking et al.",
+   "category": "Algorithms & Data Structures",
+   "topics": [
+    "algorithms"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "2011_Book_AlgorithmsUnplugged.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "2011_Book_AlgorithmsUnplugged.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 12592726
+   },
+   "localPath": "books/2011_Book_AlgorithmsUnplugged.pdf"
+  },
+  {
+   "id": "concise-guide-to-databases",
+   "title": "Concise Guide to Databases",
+   "author": "Peter Lake, Paul Crowther",
+   "category": "Databases",
+   "topics": [
+    "databases",
+    "sql"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "2013_Book_ConciseGuideToDatabases.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "2013_Book_ConciseGuideToDatabases.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 9010328
+   },
+   "localPath": "books/2013_Book_ConciseGuideToDatabases.pdf"
+  },
+  {
+   "id": "pro-angular-9",
+   "title": "Pro Angular 9",
+   "author": "Adam Freeman",
+   "category": "Web & Angular",
+   "topics": [
+    "angular",
+    "typescript"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "2020_Book_ProAngular9.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "2020_Book_ProAngular9.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 21758240
+   },
+   "localPath": "books/2020_Book_ProAngular9.pdf"
+  },
+  {
+   "id": "asp-net-mvc-interview-questions-answers",
+   "title": "ASP.NET MVC Interview Questions & Answers",
+   "author": "Shailendra Chauhan",
+   "category": "Interview Prep",
+   "topics": [
+    "asp.net",
+    "mvc"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "ASP_NET-MVC-Interview-Questions-Answers-By-Shailendra-Chauhan.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "ASP_NET-MVC-Interview-Questions-Answers-By-Shailendra-Chauhan.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 2476522
+   },
+   "localPath": "books/ASP_NET-MVC-Interview-Questions-Answers-By-Shailendra-Chauhan.pdf"
+  },
+  {
+   "id": "advanced-network-programming-principles-and-techniques",
+   "title": "Advanced Network Programming: Principles and Techniques",
+   "author": "Bogdan Ciubotaru, Gabriel-Miro Muntean",
+   "category": "Networking & Security",
+   "topics": [
+    "networking",
+    "sockets"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "Advanced_Network_Programming-Principles_And_Techniques.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "Advanced_Network_Programming-Principles_And_Techniques.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 6506435
+   },
+   "localPath": "books/Advanced_Network_Programming-Principles_And_Techniques.pdf"
+  },
+  {
+   "id": "algorithms-notes-for-professionals",
+   "title": "Algorithms Notes for Professionals",
+   "author": "GoalKicker.com (Stack Overflow contributors)",
+   "category": "Algorithms & Data Structures",
+   "topics": [
+    "algorithms"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "AlgorithmsNotesForProfessionals.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "cc-by-sa-claimed",
+    "redistributable": false,
+    "note": "Book carries its own CC BY-SA notice; verify before redistributing."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "AlgorithmsNotesForProfessionals.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 2753940
+   },
+   "localPath": "books/AlgorithmsNotesForProfessionals.pdf"
+  },
+  {
+   "id": "architecting-modern-web-applications-with-asp-net-core-and-a",
+   "title": "Architecting Modern Web Applications with ASP.NET Core and Azure",
+   "author": "Steve Smith",
+   "category": "Architecture & System Design",
+   "topics": [
+    "asp.net core",
+    "azure",
+    "architecture"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "Architecting-Modern-Web-Applications-with-ASP.NET-Core-and-Azure.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "Architecting-Modern-Web-Applications-with-ASP.NET-Core-and-Azure.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 3209057
+   },
+   "localPath": "books/Architecting-Modern-Web-Applications-with-ASP.NET-Core-and-Azure.pdf"
+  },
+  {
+   "id": "artificial-intelligence-a-modern-approach-3rd-ed",
+   "title": "Artificial Intelligence: A Modern Approach (3rd ed.)",
+   "author": "Stuart Russell, Peter Norvig",
+   "category": "Machine Learning & AI",
+   "topics": [
+    "ai",
+    "search",
+    "knowledge representation"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "Artificial Intelligence A Modern Approach, 3rd Edition.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "Artificial Intelligence A Modern Approach, 3rd Edition.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 18087485
+   },
+   "localPath": "books/Artificial Intelligence A Modern Approach, 3rd Edition.pdf"
+  },
+  {
+   "id": "artificial-intelligence-by-example",
+   "title": "Artificial Intelligence By Example",
+   "author": "Denis Rothman",
+   "category": "Machine Learning & AI",
+   "topics": [
+    "ai",
+    "deep learning"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "Artificial Intelligence By Example Acquire Advanced AI, Machine Learning and Deep Learning design skills.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "Artificial Intelligence By Example Acquire Advanced AI, Machine Learning and Deep Learning design skills.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 11874495
+   },
+   "localPath": "books/Artificial Intelligence By Example Acquire Advanced AI, Machine Learning and Deep Learning design skills.pdf"
+  },
+  {
+   "id": "bayesian-reasoning-and-machine-learning",
+   "title": "Bayesian Reasoning and Machine Learning",
+   "author": "David Barber",
+   "category": "Machine Learning & AI",
+   "topics": [
+    "bayesian",
+    "probability"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "Bayesian reasoning and machine learning ( PDFDrive.com ).pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "Bayesian reasoning and machine learning ( PDFDrive.com ).pdf",
+    "commit": "71177c0",
+    "sizeBytes": 12007875
+   },
+   "localPath": "books/Bayesian reasoning and machine learning ( PDFDrive.com ).pdf"
+  },
+  {
+   "id": "building-microservices-1st-ed",
+   "title": "Building Microservices (1st ed.)",
+   "author": "Sam Newman",
+   "category": "Architecture & System Design",
+   "topics": [
+    "microservices"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "Building Microservices - Designing Fine-Grained Systems.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "Building Microservices - Designing Fine-Grained Systems.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 6072479
+   },
+   "localPath": "books/Building Microservices - Designing Fine-Grained Systems.pdf"
+  },
+  {
+   "id": "building-microservices-2nd-ed",
+   "title": "Building Microservices (2nd ed.)",
+   "author": "Sam Newman",
+   "category": "Architecture & System Design",
+   "topics": [
+    "microservices"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "Building Microservices Designing Fine-Grained Systems 2nd By Sam Newman.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "Building Microservices Designing Fine-Grained Systems 2nd By Sam Newman.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 12618992
+   },
+   "localPath": "books/Building Microservices Designing Fine-Grained Systems 2nd By Sam Newman.pdf"
+  },
+  {
+   "id": "c-7-and-net-core-2-0-blueprints",
+   "title": "C# 7 and .NET Core 2.0 Blueprints",
+   "author": "Dirk Strauss, Jas Rademeyer",
+   "category": ".NET & C#",
+   "topics": [
+    "c#",
+    ".net core"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "C 7 and .NET Core 2.0 Blueprints Build effective applications that meet modern software requirements by Dirk Strauss, Jas Rademeyer (z-lib.org).pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "C 7 and .NET Core 2.0 Blueprints Build effective applications that meet modern software requirements by Dirk Strauss, Jas Rademeyer (z-lib.org).pdf",
+    "commit": "71177c0",
+    "sizeBytes": 39038262
+   },
+   "localPath": "books/C 7 and .NET Core 2.0 Blueprints Build effective applications that meet modern software requirements by Dirk Strauss, Jas Rademeyer (z-lib.org).pdf"
+  },
+  {
+   "id": "c-5-0-in-a-nutshell",
+   "title": "C# 5.0 in a Nutshell",
+   "author": "Joseph Albahari, Ben Albahari",
+   "category": ".NET & C#",
+   "topics": [
+    "c#"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "C# 5.0 in a Nutshell.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "C# 5.0 in a Nutshell.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 9442983
+   },
+   "localPath": "books/C# 5.0 in a Nutshell.pdf"
+  },
+  {
+   "id": "cracking-the-coding-interview",
+   "title": "Cracking the Coding Interview",
+   "author": "Gayle Laakmann McDowell",
+   "category": "Interview Prep",
+   "topics": [
+    "interviews",
+    "algorithms"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "CRACKING the CODING INTERVIEW.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "CRACKING the CODING INTERVIEW.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 56423124
+   },
+   "localPath": "books/CRACKING the CODING INTERVIEW.pdf"
+  },
+  {
+   "id": "c-notes-for-professionals",
+   "title": "C# Notes for Professionals",
+   "author": "GoalKicker.com (Stack Overflow contributors)",
+   "category": ".NET & C#",
+   "topics": [
+    "c#"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "CSharpNotesForProfessionals.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "cc-by-sa-claimed",
+    "redistributable": false,
+    "note": "Book carries its own CC BY-SA notice; verify before redistributing."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "CSharpNotesForProfessionals.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 6120243
+   },
+   "localPath": "books/CSharpNotesForProfessionals.pdf"
+  },
+  {
+   "id": "clean-architecture",
+   "title": "Clean Architecture",
+   "author": "Robert C. Martin",
+   "category": "Architecture & System Design",
+   "topics": [
+    "architecture",
+    "design principles"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "Clean Architecture.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "Clean Architecture.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 8616907
+   },
+   "localPath": "books/Clean Architecture.pdf"
+  },
+  {
+   "id": "clean-code",
+   "title": "Clean Code",
+   "author": "Robert C. Martin",
+   "category": "Software Engineering",
+   "topics": [
+    "clean code",
+    "refactoring"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "Clean Code.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "Clean Code.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 3077897
+   },
+   "localPath": "books/Clean Code.pdf"
+  },
+  {
+   "id": "data-analysis-for-network-cyber-security",
+   "title": "Data Analysis for Network Cyber-Security",
+   "author": "Niall Adams, Nicholas Heard (eds.)",
+   "category": "Networking & Security",
+   "topics": [
+    "security",
+    "data analysis"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "Data Analysis For Network Cyber-Security.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "Data Analysis For Network Cyber-Security.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 6188988
+   },
+   "localPath": "books/Data Analysis For Network Cyber-Security.pdf"
+  },
+  {
+   "id": "data-communications-and-networking",
+   "title": "Data Communications and Networking",
+   "author": "Behrouz A. Forouzan",
+   "category": "Networking & Security",
+   "topics": [
+    "networking"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "Data Communications and Networking By Behrouz A.Forouzan.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "Data Communications and Networking By Behrouz A.Forouzan.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 11363830
+   },
+   "localPath": "books/Data Communications and Networking By Behrouz A.Forouzan.pdf"
+  },
+  {
+   "id": "designing-data-intensive-applications",
+   "title": "Designing Data-Intensive Applications",
+   "author": "Martin Kleppmann",
+   "category": "Architecture & System Design",
+   "topics": [
+    "distributed systems",
+    "databases"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "Designing Data Intensive Applications.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "Designing Data Intensive Applications.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 24975901
+   },
+   "localPath": "books/Designing Data Intensive Applications.pdf"
+  },
+  {
+   "id": "discrete-mathematical-structures-4th-ed",
+   "title": "Discrete Mathematical Structures (4th ed.)",
+   "author": "Bernard Kolman et al.",
+   "category": "Mathematics",
+   "topics": [
+    "discrete math"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "Discrete Mathematical Structures (Fourth Edition).pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "Discrete Mathematical Structures (Fourth Edition).pdf",
+    "commit": "71177c0",
+    "sizeBytes": 46459433
+   },
+   "localPath": "books/Discrete Mathematical Structures (Fourth Edition).pdf"
+  },
+  {
+   "id": "net-book-zero-v1-1",
+   "title": ".NET Book Zero (v1.1)",
+   "author": "Charles Petzold",
+   "category": ".NET & C#",
+   "topics": [
+    ".net",
+    "c#"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "DotNetBookZero11.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "DotNetBookZero11.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 1284231
+   },
+   "localPath": "books/DotNetBookZero11.pdf"
+  },
+  {
+   "id": "entity-framework-notes-for-professionals",
+   "title": "Entity Framework Notes for Professionals",
+   "author": "GoalKicker.com (Stack Overflow contributors)",
+   "category": ".NET & C#",
+   "topics": [
+    "entity framework",
+    "orm"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "EntityFrameworkNotesForProfessionals.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "cc-by-sa-claimed",
+    "redistributable": false,
+    "note": "Book carries its own CC BY-SA notice; verify before redistributing."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "EntityFrameworkNotesForProfessionals.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 1549006
+   },
+   "localPath": "books/EntityFrameworkNotesForProfessionals.pdf"
+  },
+  {
+   "id": "fundamentals-of-database-systems-6th-ed",
+   "title": "Fundamentals of Database Systems (6th ed.)",
+   "author": "Ramez Elmasri, Shamkant Navathe",
+   "category": "Databases",
+   "topics": [
+    "databases",
+    "sql"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "Fundamentals of Database Systems (6th Edition).pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "Fundamentals of Database Systems (6th Edition).pdf",
+    "commit": "71177c0",
+    "sizeBytes": 5999271
+   },
+   "localPath": "books/Fundamentals of Database Systems (6th Edition).pdf"
+  },
+  {
+   "id": "good-code-bad-code",
+   "title": "Good Code, Bad Code",
+   "author": "Tom Long",
+   "category": "Software Engineering",
+   "topics": [
+    "code quality"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "Good_Code_Bad_Code_Think_like_a_software_engineer_by_Tom_Long_Z_Library.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "Good_Code_Bad_Code_Think_like_a_software_engineer_by_Tom_Long_Z_Library.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 10645946
+   },
+   "localPath": "books/Good_Code_Bad_Code_Think_like_a_software_engineer_by_Tom_Long_Z_Library.pdf"
+  },
+  {
+   "id": "grokking-the-system-design-interview",
+   "title": "Grokking the System Design Interview",
+   "author": "Design Gurus",
+   "category": "Interview Prep",
+   "topics": [
+    "system design"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "Grokking System Design Interview.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "Grokking System Design Interview.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 2198714
+   },
+   "localPath": "books/Grokking System Design Interview.pdf"
+  },
+  {
+   "id": "hands-on-data-science-title-inferred-from-filename",
+   "title": "Hands-On Data Science (title inferred from filename)",
+   "author": null,
+   "category": "Machine Learning & AI",
+   "topics": [
+    "data science"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "Hands-on-data-science.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "Hands-on-data-science.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 16024943
+   },
+   "localPath": "books/Hands-on-data-science.pdf"
+  },
+  {
+   "id": "head-first-design-patterns",
+   "title": "Head First Design Patterns",
+   "author": "Eric Freeman, Elisabeth Robson et al.",
+   "category": "Software Engineering",
+   "topics": [
+    "design patterns",
+    "oop"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "Head First Design Patterns.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "Head First Design Patterns.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 28022821
+   },
+   "localPath": "books/Head First Design Patterns.pdf"
+  },
+  {
+   "id": "introduction-to-algorithms-3rd-ed",
+   "title": "Introduction to Algorithms (3rd ed.)",
+   "author": "Cormen, Leiserson, Rivest, Stein",
+   "category": "Algorithms & Data Structures",
+   "topics": [
+    "algorithms",
+    "data structures"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "Intoduction to Algorithms 3rd.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "Intoduction to Algorithms 3rd.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 5076764
+   },
+   "localPath": "books/Intoduction to Algorithms 3rd.pdf"
+  },
+  {
+   "id": "machine-learning-algorithms-mastering-machine-learning-algor",
+   "title": "Machine Learning Algorithms / Mastering Machine Learning Algorithms (2nd ed.)",
+   "author": "Giuseppe Bonaccorso",
+   "category": "Machine Learning & AI",
+   "topics": [
+    "machine learning",
+    "algorithms"
+   ],
+   "formats": [
+    "pdf",
+    "epub"
+   ],
+   "files": [
+    "MachineLearningAlgorithmsSecondEdition_ColorImages.pdf",
+    "Mastering Machine Learning Algorithms - Second Edition.epub"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "MachineLearningAlgorithmsSecondEdition_ColorImages.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 46724993
+   },
+   "localPath": "books/MachineLearningAlgorithmsSecondEdition_ColorImages.pdf"
+  },
+  {
+   "id": "microsoft-sql-server-notes-for-professionals",
+   "title": "Microsoft SQL Server Notes for Professionals",
+   "author": "GoalKicker.com (Stack Overflow contributors)",
+   "category": "Databases",
+   "topics": [
+    "sql server",
+    "t-sql"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "MicrosoftSQLServerNotesForProfessionals.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "cc-by-sa-claimed",
+    "redistributable": false,
+    "note": "Book carries its own CC BY-SA notice; verify before redistributing."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "MicrosoftSQLServerNotesForProfessionals.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 2770847
+   },
+   "localPath": "books/MicrosoftSQLServerNotesForProfessionals.pdf"
+  },
+  {
+   "id": "object-oriented-programming-in-c-4th-ed",
+   "title": "Object-Oriented Programming in C++ (4th ed.)",
+   "author": "Robert Lafore",
+   "category": "Programming Languages",
+   "topics": [
+    "c++",
+    "oop"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "ObjectOrientedProgramminginC4thEdition.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "ObjectOrientedProgramminginC4thEdition.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 8935317
+   },
+   "localPath": "books/ObjectOrientedProgramminginC4thEdition.pdf"
+  },
+  {
+   "id": "opencv-4-with-python-blueprints",
+   "title": "OpenCV 4 with Python Blueprints",
+   "author": "Dr. Menua Gevorgyan et al.",
+   "category": "Machine Learning & AI",
+   "topics": [
+    "computer vision",
+    "python"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "OpenCV 4 with Python Blueprints Become proficient in computer vision by designing advanced projects using OpenCV 4 with Python 3.8.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "OpenCV 4 with Python Blueprints Become proficient in computer vision by designing advanced projects using OpenCV 4 with Python 3.8.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 37142427
+   },
+   "localPath": "books/OpenCV 4 with Python Blueprints Become proficient in computer vision by designing advanced projects using OpenCV 4 with Python 3.8.pdf"
+  },
+  {
+   "id": "patterns-of-enterprise-application-architecture",
+   "title": "Patterns of Enterprise Application Architecture",
+   "author": "Martin Fowler",
+   "category": "Architecture & System Design",
+   "topics": [
+    "patterns",
+    "enterprise"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "Patterns of Enterprise Application Architecture - Martin Fowler.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "Patterns of Enterprise Application Architecture - Martin Fowler.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 4865691
+   },
+   "localPath": "books/Patterns of Enterprise Application Architecture - Martin Fowler.pdf"
+  },
+  {
+   "id": "postgresql-notes-for-professionals",
+   "title": "PostgreSQL Notes for Professionals",
+   "author": "GoalKicker.com (Stack Overflow contributors)",
+   "category": "Databases",
+   "topics": [
+    "postgresql",
+    "sql"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "PostgreSQLNotesForProfessionals.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "cc-by-sa-claimed",
+    "redistributable": false,
+    "note": "Book carries its own CC BY-SA notice; verify before redistributing."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "PostgreSQLNotesForProfessionals.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 960146
+   },
+   "localPath": "books/PostgreSQLNotesForProfessionals.pdf"
+  },
+  {
+   "id": "progressive-web-apps-with-angular",
+   "title": "Progressive Web Apps with Angular",
+   "author": "Majid Hajian",
+   "category": "Web & Angular",
+   "topics": [
+    "angular",
+    "pwa"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "Progressive Web Apps with Angular.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "Progressive Web Apps with Angular.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 9675746
+   },
+   "localPath": "books/Progressive Web Apps with Angular.pdf"
+  },
+  {
+   "id": "python-notes-for-professionals",
+   "title": "Python Notes for Professionals",
+   "author": "GoalKicker.com (Stack Overflow contributors)",
+   "category": "Programming Languages",
+   "topics": [
+    "python"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "PythonNotesForProfessionals.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "cc-by-sa-claimed",
+    "redistributable": false,
+    "note": "Book carries its own CC BY-SA notice; verify before redistributing."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "PythonNotesForProfessionals.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 6361425
+   },
+   "localPath": "books/PythonNotesForProfessionals.pdf"
+  },
+  {
+   "id": "soft-skills-the-software-developer-s-life-manual",
+   "title": "Soft Skills: The Software Developer's Life Manual",
+   "author": "John Sonmez",
+   "category": "Career & Soft Skills",
+   "topics": [
+    "career",
+    "soft skills"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "Soft Skills The Software Developer's Life Manual.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "Soft Skills The Software Developer's Life Manual.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 15376268
+   },
+   "localPath": "books/Soft Skills The Software Developer's Life Manual.pdf"
+  },
+  {
+   "id": "software-engineering-at-google",
+   "title": "Software Engineering at Google",
+   "author": "Titus Winters, Tom Manshreck, Hyrum Wright",
+   "category": "Software Engineering",
+   "topics": [
+    "engineering practices",
+    "testing"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "Software Engineering at Google.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "Software Engineering at Google.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 7812038
+   },
+   "localPath": "books/Software Engineering at Google.pdf"
+  },
+  {
+   "id": "systems-analysis-and-design-9th-ed",
+   "title": "Systems Analysis and Design (9th ed.)",
+   "author": "Gary Shelly, Harry Rosenblatt",
+   "category": "Software Engineering",
+   "topics": [
+    "systems analysis",
+    "requirements"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "Systems Analysis and Design, 9th Edition (Shelly Cashman).pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "Systems Analysis and Design, 9th Edition (Shelly Cashman).pdf",
+    "commit": "71177c0",
+    "sizeBytes": 59947299
+   },
+   "localPath": "books/Systems Analysis and Design, 9th Edition (Shelly Cashman).pdf"
+  },
+  {
+   "id": "introduction-to-java-programming-10th-ed",
+   "title": "Introduction to Java Programming (10th ed.)",
+   "author": "Y. Daniel Liang",
+   "category": "Programming Languages",
+   "topics": [
+    "java"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "TextBook_Introduction to Java Programming (10th ed.).pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "TextBook_Introduction to Java Programming (10th ed.).pdf",
+    "commit": "71177c0",
+    "sizeBytes": 14664009
+   },
+   "localPath": "books/TextBook_Introduction to Java Programming (10th ed.).pdf"
+  },
+  {
+   "id": "the-algorithm-design-manual-2nd-ed",
+   "title": "The Algorithm Design Manual (2nd ed.)",
+   "author": "Steven S. Skiena",
+   "category": "Algorithms & Data Structures",
+   "topics": [
+    "algorithms"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "The Algorithm Design Manual (2nd ed.).pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "The Algorithm Design Manual (2nd ed.).pdf",
+    "commit": "71177c0",
+    "sizeBytes": 6135092
+   },
+   "localPath": "books/The Algorithm Design Manual (2nd ed.).pdf"
+  },
+  {
+   "id": "the-pragmatic-programmer",
+   "title": "The Pragmatic Programmer",
+   "author": "Andrew Hunt, David Thomas",
+   "category": "Software Engineering",
+   "topics": [
+    "craftsmanship"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "The Pragmatic Programmer.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "The Pragmatic Programmer.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 1676158
+   },
+   "localPath": "books/The Pragmatic Programmer.pdf"
+  },
+  {
+   "id": "asp-net-core-3-and-angular-9",
+   "title": "ASP.NET Core 3 and Angular 9",
+   "author": "Valerio De Sanctis",
+   "category": "Web & Angular",
+   "topics": [
+    "asp.net core",
+    "angular"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "Valerio De Sanctis - ASP.NET Core 3 and Angular 9-Packt Publishing (2020).pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "Valerio De Sanctis - ASP.NET Core 3 and Angular 9-Packt Publishing (2020).pdf",
+    "commit": "71177c0",
+    "sizeBytes": 13774114
+   },
+   "localPath": "books/Valerio De Sanctis - ASP.NET Core 3 and Angular 9-Packt Publishing (2020).pdf"
+  },
+  {
+   "id": "working-effectively-with-legacy-code",
+   "title": "Working Effectively with Legacy Code",
+   "author": "Michael Feathers",
+   "category": "Software Engineering",
+   "topics": [
+    "legacy code",
+    "testing",
+    "refactoring"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "Working Effectively With Legacy Code.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "Working Effectively With Legacy Code.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 105916
+   },
+   "localPath": "books/Working Effectively With Legacy Code.pdf"
+  },
+  {
+   "id": "ai-and-machine-learning-for-coders",
+   "title": "AI and Machine Learning for Coders",
+   "author": "Laurence Moroney",
+   "category": "Machine Learning & AI",
+   "topics": [
+    "tensorflow",
+    "machine learning"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "ai-machine-learning-coders-programmers.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "ai-machine-learning-coders-programmers.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 40695097
+   },
+   "localPath": "books/ai-machine-learning-coders-programmers.pdf"
+  },
+  {
+   "id": "code-complete-2nd-ed",
+   "title": "Code Complete (2nd ed.)",
+   "author": "Steve McConnell",
+   "category": "Software Engineering",
+   "topics": [
+    "construction",
+    "best practices"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "code-complete-2nd-edition-v413hav.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "code-complete-2nd-edition-v413hav.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 8880461
+   },
+   "localPath": "books/code-complete-2nd-edition-v413hav.pdf"
+  },
+  {
+   "id": "elements-of-programming-interviews-in-java",
+   "title": "Elements of Programming Interviews in Java",
+   "author": "Adnan Aziz, Tsung-Hsien Lee, Amit Prakash",
+   "category": "Interview Prep",
+   "topics": [
+    "interviews",
+    "java",
+    "algorithms"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "elements-of-programming-interviews-adnan-aziz-in-java.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "elements-of-programming-interviews-adnan-aziz-in-java.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 10639733
+   },
+   "localPath": "books/elements-of-programming-interviews-adnan-aziz-in-java.pdf"
+  },
+  {
+   "id": "grokking-algorithms",
+   "title": "Grokking Algorithms",
+   "author": "Aditya Bhargava",
+   "category": "Algorithms & Data Structures",
+   "topics": [
+    "algorithms"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "grokking-algorithms-illustrated-programmers-curious.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "grokking-algorithms-illustrated-programmers-curious.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 26021262
+   },
+   "localPath": "books/grokking-algorithms-illustrated-programmers-curious.pdf"
+  },
+  {
+   "id": "ng-book-the-complete-guide-to-angular-8",
+   "title": "ng-book: The Complete Guide to Angular 8",
+   "author": "Nate Murray et al.",
+   "category": "Web & Angular",
+   "topics": [
+    "angular"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "ng-book The Complete Guide on Angular 8.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "ng-book The Complete Guide on Angular 8.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 21287809
+   },
+   "localPath": "books/ng-book The Complete Guide on Angular 8.pdf"
+  },
+  {
+   "id": "system-design-interview-an-insider-s-guide",
+   "title": "System Design Interview: An Insider's Guide",
+   "author": "Alex Xu",
+   "category": "Interview Prep",
+   "topics": [
+    "system design"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "system-design-interview-an-insiders-guide.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "system-design-interview-an-insiders-guide.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 10450988
+   },
+   "localPath": "books/system-design-interview-an-insiders-guide.pdf"
+  },
+  {
+   "id": "writing-secure-code-2nd-ed",
+   "title": "Writing Secure Code (2nd ed.)",
+   "author": "Michael Howard, David LeBlanc",
+   "category": "Networking & Security",
+   "topics": [
+    "security",
+    "secure coding"
+   ],
+   "formats": [
+    "pdf"
+   ],
+   "files": [
+    "writing secure code 2nd edition.pdf"
+   ],
+   "totalPagesHint": null,
+   "license": {
+    "status": "unverified-copyright",
+    "redistributable": false,
+    "note": "Assumed in copyright. Repository MIT license covers the repo, not the books."
+   },
+   "source": {
+    "name": "iamindian/References_Books",
+    "url": "https://github.com/iamindian/References_Books",
+    "path": "writing secure code 2nd edition.pdf",
+    "commit": "71177c0",
+    "sizeBytes": 9940741
+   },
+   "localPath": "books/writing secure code 2nd edition.pdf"
+  }
+ ]
+}
