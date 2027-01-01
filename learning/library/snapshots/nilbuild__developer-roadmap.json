@@ -1,4 +1,4 @@
-{"repo":"nilbuild/developer-roadmap","commit":"07c5e6b16b73ba4120971fdfe9be0a90eb642b26","license":"NOASSERTION","fetchedAt":"2027-01-01T15:17:59.852Z","candidates":[
+{"repo":"nilbuild/developer-roadmap","commit":"07c5e6b16b73ba4120971fdfe9be0a90eb642b26","license":"NOASSERTION","fetchedAt":"2027-01-01T15:35:03.214Z","candidates":[
 {"title":"Developer Roadmaps (roadmap.sh)","author":"","url":"https://roadmap.sh","formats":["html"],"path":"","heading":"Learning Roadmaps"},
 {"title":"Ai Agents Roadmap","author":"","url":"https://roadmap.sh/ai-agents","formats":["html"],"path":"roadmaps/ai-agents","heading":""},
 {"title":"Ai Data Scientist Roadmap","author":"","url":"https://roadmap.sh/ai-data-scientist","formats":["html"],"path":"roadmaps/ai-data-scientist","heading":""},

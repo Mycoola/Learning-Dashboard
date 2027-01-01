@@ -27,7 +27,28 @@
     }
    ],
    "listLicense": "CC-BY-4.0",
-   "note": "English files only (subjects, langs). Other-language files not imported."
+   "note": "All lists: books (all languages), courses, podcasts/screencasts, cheatsheets/interactive tutorials/problem sets. Non-English entries carry `language`.",
+   "filesFromTree": [
+    {
+     "pattern": "^books/free-programming-books-(?!subjects|langs|en\\.)[\\w-]+\\.md$",
+     "fallbackCategory": "Programming Languages"
+    },
+    {
+     "pattern": "^courses/free-courses-[\\w-]+\\.md$",
+     "defaultType": "course",
+     "fallbackCategory": "Computer Science"
+    },
+    {
+     "pattern": "^casts/free-podcasts-screencasts-[\\w-]+\\.md$",
+     "defaultType": "talk",
+     "fallbackCategory": "Computer Science"
+    },
+    {
+     "pattern": "^more/[\\w-]+\\.md$",
+     "defaultType": "tutorial",
+     "fallbackCategory": "Computer Science"
+    }
+   ]
   },
   {
    "id": "cs-books-forthespada",
@@ -180,7 +201,13 @@
     "category": "Web & Angular",
     "url": "https://www.freecodecamp.org/learn"
    },
-   "note": "Curriculum registered as one course; its 17k lesson files are not individually imported."
+   "note": "Each live superblock (certification course) is one course entry (URL checked via the site's page-data). Lesson-level files are not imported individually.",
+   "jsonList": {
+    "path": "curriculum/structure/curriculum.json",
+    "key": "superblocks",
+    "urlTemplate": "https://www.freecodecamp.org/learn/{slug}/",
+    "type": "course"
+   }
   },
   {
    "id": "awesome",
@@ -192,8 +219,28 @@
     "category": "Learning Roadmaps",
     "url": "https://github.com/sindresorhus/awesome"
    },
-   "files": [],
-   "note": "Registered as one reference; the ~670 linked repositories are unrelated discovery leads and are NOT imported."
+   "files": [
+    {
+     "path": "readme.md",
+     "defaultType": "reference",
+     "titleSuffix": " (awesome list)",
+     "includeHeadings": [
+      "Programming Languages",
+      "Front-End Development",
+      "Back-End Development",
+      "Computer Science",
+      "Theory",
+      "Books",
+      "Databases",
+      "Learn",
+      "Security",
+      "Testing",
+      "Networking",
+      "Big Data"
+     ]
+    }
+   ],
+   "note": "Curated subset: only learning-relevant sections (languages, front/back end, CS, theory, books, databases, learn, security, testing, networking, big data). Other sections (gaming, media, hardware...) are not imported."
   },
   {
    "id": "devops-roadmap",

@@ -25,7 +25,7 @@ test('normalization: titles, editions, URLs', () => {
   assert.equal(canonUrl('https://arxiv.org/abs/1706.03762v5'), canonUrl('https://arxiv.org/pdf/1706.03762.pdf'));
   assert.equal(canonUrl('https://github.com/O/R/blob/main/x.pdf'), canonUrl('https://github.com/o/r/blob/master/x.pdf'));
 });
-test('duplicates link to the canonical record (other source, format, URL); editions become versions; uncertain goes to review', () => {
+test('duplicates link to the canonical record (other source, format, URL); editions become versions; uncertain goes to review (kept provisionally)', () => {
   const bs = base(), q = [];
   const st = run(bs, [
     cand({ title: 'Clean Code (EPUB)', author: 'Robert Martin', url: 'https://x.example/cc.epub', formats: ['epub'] }),            // same book, new format/source
@@ -34,7 +34,7 @@ test('duplicates link to the canonical record (other source, format, URL); editi
     cand({ title: 'Brand New Book', author: 'A. Writer', url: 'https://z.example/n' }),
   ], { review: q });
   assert.deepEqual([st.new, st.duplicates, st.versions, st.review], [2, 1, 1, 1]);
-  assert.equal(bs.length, 4); const cc = bs[0];
+  assert.equal(bs.length, 5); assert.deepEqual(bs.find((b) => b.possibleDuplicateOf).possibleDuplicateOf, ['clean-code']); const cc = bs[0]; // the uncertain candidate is kept as its own flagged entry
   assert.deepEqual(cc.formats, ['pdf', 'epub']); assert.equal(cc.alsoFrom.length, 1); assert.equal(cc.alsoFrom[0].name, 'o/r'); assert.deepEqual(cc.files, ['cc.pdf']);
   assert.equal(bs.find((b) => b.versionOf).versionOf, 'building-microservices-1st-ed');
   assert.equal(q.length, 1); assert.equal(q[0].matches[0], 'clean-code');
