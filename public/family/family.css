@@ -54,3 +54,10 @@
 .fam-tools { flex: none; }
 @media (max-width: 640px) { .fam-switch { position: static; } .fam-menu { position: fixed; top: auto; left: 8px; right: 8px; margin-top: 4px; min-width: 0; } }
 .fam-switch:not([open]) > .fam-menu { display: none; }
+
+/* Breadcrumb trail used in page headers: muted parents, strong current page */
+.fam-crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font: var(--fs-sm)/1.3 var(--fam-font); color: var(--muted); }
+.fam-crumbs a { color: var(--muted); text-decoration: none; } .fam-crumbs a:hover { color: var(--ink); text-decoration: underline; }
+.fam-crumbs [aria-current="page"] { color: var(--ink); font-weight: 600; }
+.fam-crumbs li { list-style: none; display: inline; } .fam-crumbs li + li::before { content: "/"; margin-right: 6px; color: var(--baseline); }
+.fam-crumbs { margin: 0; padding: 0; }

@@ -36,7 +36,7 @@
 
   async function fileView(kind, t, file) {
     const item = (kind === 'lesson' ? t.lessons : t.records).find((x) => x.file === file); if (!item) return missing();
-    const dir = kind === 'lesson' ? 'lessons' : 'learning-records', url = `/api/file/${t.id}/${dir}/${file}`; setCrumbs(['Overview', '#overview'], [t.title, `#track/${t.id}`], [item.title]);
+    const dir = kind === 'lesson' ? 'lessons' : 'learning-records', url = `/api/file/${t.id}/${dir}/${file}?t=${document.documentElement.classList.contains('dark') ? 'dark' : 'light'}`; setCrumbs(['Overview', '#overview'], [t.title, `#track/${t.id}`], [item.title]);
     if (kind === 'lesson') { const id = `${t.id}/${file}`; main.replaceChildren(el('h2', {}, item.title), el('div', { class: 'toolbar' }, el('button', { class: 'primary', onclick: (e) => { done.add(id); save(); e.target.textContent = 'Completed ✓'; toast('Lesson marked complete', 'ok'); drawNav(`track/${t.id}`); } }, done.has(id) ? 'Completed ✓' : 'Mark complete')), el('iframe', { src: url, title: item.title, sandbox: 'allow-scripts' })); return; }
     main.replaceChildren(el('h2', {}, item.title), el('p', { class: 'fam-skeleton', style: 'width:60%' }));
     try { const r = await fetch(url); if (!r.ok) throw new Error(r.status); main.replaceChildren(el('h2', {}, item.title), el('pre', { class: 'mission' }, await r.text())); } catch (e) { main.replaceChildren(el('h2', {}, item.title), el('p', { class: 'fam-empty', role: 'alert' }, `Could not load record (${e.message}).`)); }
@@ -52,6 +52,7 @@
   $('#side-toggle').onclick = () => { const on = document.body.classList.toggle('nav-open'); $('#side-toggle').setAttribute('aria-expanded', String(on)); };
   q.addEventListener('input', () => { if (location.hash.startsWith('#track/')) route(); });
   addEventListener('hashchange', route);
+  new MutationObserver(() => { const f = $('iframe'); if (f) { const u = new URL(f.src); u.searchParams.set('t', document.documentElement.classList.contains('dark') ? 'dark' : 'light'); f.src = u.href; } }).observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
   main.replaceChildren(el('p', { class: 'fam-skeleton', style: 'width:40%' }));
   fetch('/api/tracks').then((r) => r.json()).then((d) => { tracks = d; route(); }).catch(() => { main.replaceChildren(el('p', { class: 'fam-empty', role: 'alert' }, 'Could not load tracks. Is the server running (npm start)?')); });
 })();

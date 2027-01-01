@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = resolve(fileURLToPath(import.meta.url), '..', '..');
 const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.md': 'text/markdown; charset=utf-8', '.json': 'application/json' };
+const LESSON_THEME = { dark: '<style>:root{color-scheme:dark;--ink:#fff;--bg:#1a1a19;--line:#302f2d;--accent:#3987e5}</style>', light: '<style>:root{color-scheme:light;--ink:#0b0b0b;--bg:#fcfcfb;--line:#e1e0d9;--accent:#1f65b8}</style>' };
 const SAFE = /^[\w.-]+$/;
 
 const titleOf = (text, ext) => {
@@ -34,7 +35,8 @@ export function createApp(base) {
     if (f) {
       const p = join(base, f[1], f[2], f[3]);
       if (!p.startsWith(resolve(base) + sep) || !existsSync(p)) return send(404, '{"error":"not found"}');
-      return send(200, readFileSync(p), TYPES[extname(p)] || 'text/plain', { 'content-security-policy': 'sandbox allow-scripts' });
+      const body = extname(p) === '.html' ? readFileSync(p, 'utf8').replace(/<\/head>|(?=<body)/i, `<link rel="stylesheet" href="/lesson.css">${LESSON_THEME[url.searchParams.get('t')] || ''}$&`) : readFileSync(p); // family look for lessons
+      return send(200, body, TYPES[extname(p)] || 'text/plain', { 'content-security-policy': 'sandbox allow-scripts' });
     }
     const rel = url.pathname === '/' ? 'index.html' : url.pathname.slice(1);
     const p = resolve(ROOT, 'public', rel);
