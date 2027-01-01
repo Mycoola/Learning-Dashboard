@@ -1,0 +1,49 @@
+/* Shared design tokens: the QA copy of the Atlassian Reports palette (src/ui/styles/01-tokens.css).
+   Edit values here only; `npm run check:tokens` compares them with the Development Dashboard and fails on drift. */
+/* Design tokens follow the Atlassian Reports dashboard: warm neutral surface ladder
+   (page < surface-1 card < surface-2 nested < surface-3 hover), depth from surfaces not heavy borders. */
+:root {
+  color-scheme: light;
+  --bg: #f1f1ed; --panel: #fcfcfb; --panel-2: #f4f4f0; --surface-3: #e8e7e1;
+  --ink: #0b0b0b; --muted: #52514e; --faint: #6a6964;
+  --line: rgba(11, 11, 11, .13); --line-soft: #e1e0d9; --baseline: #c3c2b7;
+  --accent: #1f65b8; --accent-soft: rgba(42, 120, 214, .10); --accent-ink: #ffffff;
+  --ok: #006300; --ok-bg: #e6f4e6; --ok-border: #a9d6a9;
+  --bad: #b52f2f; --bad-bg: #fbeaea; --bad-border: #efb9b9;
+  --run: #8a6100; --run-bg: #fdf3d9; --run-border: #efd48a;
+  --idle: #52514e; --idle-bg: #ecebe5; --idle-border: #d6d5cb;
+  --skip: #4a3aa7; --skip-bg: #ecebfa; --skip-border: #cbc5ee;
+  --med: #8a6100;
+  --radius: 8px; --shadow: none;
+}
+:root[data-theme="dark"] { color-scheme: dark; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; } }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #080807; --panel: #1a1a19; --panel-2: #262624; --surface-3: #333331;
+    --ink: #ffffff; --muted: #c3c2b7; --faint: #a3a29b;
+    --line: rgba(255, 255, 255, .14); --line-soft: #302f2d; --baseline: #383835;
+    --accent: #3987e5; --accent-soft: rgba(57, 135, 229, .16); --accent-ink: #ffffff;
+    --ok: #0ca30c; --ok-bg: rgba(12, 163, 12, .14); --ok-border: rgba(12, 163, 12, .36);
+    --bad: #e66767; --bad-bg: rgba(230, 103, 103, .14); --bad-border: rgba(230, 103, 103, .36);
+    --run: #e0a53a; --run-bg: rgba(224, 165, 58, .14); --run-border: rgba(224, 165, 58, .36);
+    --idle: #c3c2b7; --idle-bg: rgba(195, 194, 183, .10); --idle-border: rgba(195, 194, 183, .24);
+    --skip: #9085e9; --skip-bg: rgba(144, 133, 233, .16); --skip-border: rgba(144, 133, 233, .36);
+    --med: #e0a53a;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #080807; --panel: #1a1a19; --panel-2: #262624; --surface-3: #333331;
+  --ink: #ffffff; --muted: #c3c2b7; --faint: #a3a29b;
+  --line: rgba(255, 255, 255, .14); --line-soft: #302f2d; --baseline: #383835;
+  --accent: #3987e5; --accent-soft: rgba(57, 135, 229, .16); --accent-ink: #ffffff;
+  --ok: #0ca30c; --ok-bg: rgba(12, 163, 12, .14); --ok-border: rgba(12, 163, 12, .36);
+  --bad: #e66767; --bad-bg: rgba(230, 103, 103, .14); --bad-border: rgba(230, 103, 103, .36);
+  --run: #e0a53a; --run-bg: rgba(224, 165, 58, .14); --run-border: rgba(224, 165, 58, .36);
+  --idle: #c3c2b7; --idle-bg: rgba(195, 194, 183, .10); --idle-border: rgba(195, 194, 183, .24);
+  --skip: #9085e9; --skip-bg: rgba(144, 133, 233, .16); --skip-border: rgba(144, 133, 233, .36);
+  --med: #e0a53a;
+}
+
+/* Visually hidden, still read by screen readers (shared by every page that loads tokens.css). */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
