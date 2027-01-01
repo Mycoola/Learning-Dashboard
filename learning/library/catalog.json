@@ -105958,10 +105958,7 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "https://algs4.cs.princeton.edu/home/",
-   "possibleDuplicateOf": [
-    "algorithms"
-   ]
+   "url": "https://algs4.cs.princeton.edu/home/"
   },
   {
    "id": "data-structures-f0e89b",
@@ -106013,10 +106010,7 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "https://web.archive.org/web/20170715160229/http://dotnetslackers.com/Community/files/folders/data-structures-and-algorithms/entry30283.aspx",
-   "possibleDuplicateOf": [
-    "data-structures-and-algorithms"
-   ]
+   "url": "https://web.archive.org/web/20170715160229/http://dotnetslackers.com/Community/files/folders/data-structures-and-algorithms/entry30283.aspx"
   },
   {
    "id": "the-algorithm-design-manual",
@@ -106104,10 +106098,7 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "https://courses.csail.mit.edu/6.034f/ai3/rest.pdf",
-   "possibleDuplicateOf": [
-    "artificial-intelligence-by-example"
-   ]
+   "url": "https://courses.csail.mit.edu/6.034f/ai3/rest.pdf"
   },
   {
    "id": "artificial-intelligence-foundations-of-computational-agents",
@@ -106135,10 +106126,7 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "https://artint.info/aifca1e.html",
-   "possibleDuplicateOf": [
-    "artificial-intelligence-a-modern-approach-3rd-ed"
-   ]
+   "url": "https://artint.info/aifca1e.html"
   },
   {
    "id": "artificial-intelligence-foundations-of-computational--51af2f",
@@ -106208,10 +106196,7 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "https://szeliski.org/Book/",
-   "possibleDuplicateOf": [
-    "computer-vision"
-   ]
+   "url": "https://szeliski.org/Book/"
   },
   {
    "id": "computer-vision-foundations-and-applications",
@@ -106239,10 +106224,7 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "http://vision.stanford.edu/teaching/cs131_fall1718/files/cs131-class-notes.pdf",
-   "possibleDuplicateOf": [
-    "computer-vision"
-   ]
+   "url": "http://vision.stanford.edu/teaching/cs131_fall1718/files/cs131-class-notes.pdf"
   },
   {
    "id": "computer-vision-models-learning-and-inference",
@@ -106268,10 +106250,7 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "http://www.computervisionmodels.com",
-   "possibleDuplicateOf": [
-    "computer-vision"
-   ]
+   "url": "http://www.computervisionmodels.com"
   },
   {
    "id": "docker-tutorial-b8b857",
@@ -106357,10 +106336,7 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "https://mml-book.github.io",
-   "possibleDuplicateOf": [
-    "mathematics-for-machine-learning"
-   ]
+   "url": "https://mml-book.github.io"
   },
   {
    "id": "differential-equations-1922",
@@ -106414,10 +106390,7 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "https://cseweb.ucsd.edu/~gill/BWLectSite/",
-   "possibleDuplicateOf": [
-    "discrete-mathematics-an-open-introduction"
-   ]
+   "url": "https://cseweb.ucsd.edu/~gill/BWLectSite/"
   },
   {
    "id": "number-theory-in-context-and-interactive",
@@ -106472,10 +106445,7 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "http://joshua.smcvt.edu/linearalgebra/",
-   "possibleDuplicateOf": [
-    "linear-algebra"
-   ]
+   "url": "http://joshua.smcvt.edu/linearalgebra/"
   },
   {
    "id": "2016-software-development-salary-survey",
@@ -106534,10 +106504,7 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
-   "possibleDuplicateOf": [
-    "operating-systems-from-0-to-1"
-   ]
+   "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/"
   },
   {
    "id": "introduction-to-high-performance-scientific-computing",
@@ -106593,10 +106560,7 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.cse.iitd.ernet.in/~suban/CSL102/",
-   "possibleDuplicateOf": [
-    "introduction-to-computer-science"
-   ]
+   "url": "https://www.cse.iitd.ernet.in/~suban/CSL102/"
   },
   {
    "id": "prompt-engineering-guide-98d787",
@@ -106624,10 +106588,7 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.promptingguide.ai",
-   "possibleDuplicateOf": [
-    "prompt-engineering-guide"
-   ]
+   "url": "https://www.promptingguide.ai"
   },
   {
    "id": "programming-languages-theory-and-practice",
@@ -106655,10 +106616,7 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "http://people.cs.uchicago.edu/~blume/classes/aut2008/proglang/text/offline.pdf",
-   "possibleDuplicateOf": [
-    "programming-languages-application-and-interpretation-2nd-edi"
-   ]
+   "url": "http://people.cs.uchicago.edu/~blume/classes/aut2008/proglang/text/offline.pdf"
   },
   {
    "id": "introduction-to-git-and-github-tutorial",
@@ -106686,10 +106644,7 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "https://cse.unl.edu/~cbourke/gitTutorial.pdf",
-   "possibleDuplicateOf": [
-    "introduction-to-git-and-github"
-   ]
+   "url": "https://cse.unl.edu/~cbourke/gitTutorial.pdf"
   },
   {
    "id": "introduction-to-git-and-github-ebook",
@@ -106717,10 +106672,7 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "https://github.com/bobbyiliev/introduction-to-git-and-github-ebook",
-   "possibleDuplicateOf": [
-    "introduction-to-git-and-github"
-   ]
+   "url": "https://github.com/bobbyiliev/introduction-to-git-and-github-ebook"
   },
   {
    "id": "mercurial-the-definitive-guide-2nd-edition",
@@ -106746,10 +106698,7 @@
     "path": "books/free-programming-books-subjects.md",
     "commit": "3cf259b"
    },
-   "url": "https://book.mercurial-scm.org",
-   "possibleDuplicateOf": [
-    "mercurial-the-definitive-guide"
-   ]
+   "url": "https://book.mercurial-scm.org"
   },
   {
    "id": "architecting-modern-web-applications-with-asp-net-core-and-m",
@@ -106806,10 +106755,7 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.programming-books.io/essential/c/",
-   "possibleDuplicateOf": [
-    "essential-c"
-   ]
+   "url": "https://www.programming-books.io/essential/c/"
   },
   {
    "id": "programming-in-c-c856b8",
@@ -106835,10 +106781,7 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.freetechbooks.com/programming-in-c-t1337.html",
-   "possibleDuplicateOf": [
-    "programming-in-c"
-   ]
+   "url": "https://www.freetechbooks.com/programming-in-c-t1337.html"
   },
   {
    "id": "c-programming-code-patterns-design",
@@ -106866,10 +106809,7 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "https://en.wikibooks.org/wiki/C%2B%2B_Programming/Code/Design_Patterns",
-   "possibleDuplicateOf": [
-    "c-programming-71416b"
-   ]
+   "url": "https://en.wikibooks.org/wiki/C%2B%2B_Programming/Code/Design_Patterns"
   },
   {
    "id": "how-to-make-an-operating-system",
@@ -106986,10 +106926,7 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "https://web.stanford.edu/class/me200c/tutorial_90/",
-   "possibleDuplicateOf": [
-    "fortran-90-tutorial"
-   ]
+   "url": "https://web.stanford.edu/class/me200c/tutorial_90/"
   },
   {
    "id": "the-go-tutorial",
@@ -107076,10 +107013,7 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "https://math.hws.edu/eck/cs124/javanotes5",
-   "possibleDuplicateOf": [
-    "introduction-to-programming-using-java"
-   ]
+   "url": "https://math.hws.edu/eck/cs124/javanotes5"
   },
   {
    "id": "think-java-how-to-think-like-a-computer-scientist-2nd-editio",
@@ -107290,10 +107224,7 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "https://inf.ethz.ch/personal/wirth/AD.pdf",
-   "possibleDuplicateOf": [
-    "algorithms-and-data-structures"
-   ]
+   "url": "https://inf.ethz.ch/personal/wirth/AD.pdf"
   },
   {
    "id": "composing-programs-52cd58",
@@ -107351,10 +107282,7 @@
     "path": "books/free-programming-books-langs.md",
     "commit": "3cf259b"
    },
-   "url": "https://greenteapress.com/wp/learning-with-python/",
-   "possibleDuplicateOf": [
-    "how-to-think-like-a-computer-scientist"
-   ]
+   "url": "https://greenteapress.com/wp/learning-with-python/"
   },
   {
    "id": "how-to-think-like-a-computer-scientist-learning-with--88a1e2",
@@ -108059,10 +107987,7 @@
     "url": "https://github.com/haidar47x/curated-fullstack-books",
     "path": "README.md",
     "commit": "a002b83"
-   },
-   "possibleDuplicateOf": [
-    "inside-the-python-virtual-machine"
-   ]
+   }
   },
   {
    "id": "python-cookbook-977bf3",
@@ -108171,10 +108096,7 @@
     "url": "https://github.com/haidar47x/curated-fullstack-books",
     "path": "README.md",
     "commit": "a002b83"
-   },
-   "possibleDuplicateOf": [
-    "kafka-the-definitive-guide"
-   ]
+   }
   },
   {
    "id": "you-don-t-know-js-series",
@@ -108262,9 +108184,9 @@
     "sizeBytes": 4038726
    },
    "url": "https://github.com/Pavith19/CS-and-Programming-Books/blob/main/Algorithm/Simply%20Logical-%20Intelligent%20Reasoning%20by%20Example.pdf",
-   "possibleDuplicateOf": [
-    "simply-logical-intelligent-reasoning-by-example"
-   ]
+   "blobShas": {
+    "Algorithm/Simply Logical- Intelligent Reasoning by Example.pdf": "b1dc913eb2a43c3ffff1a42505afdd1ee9fac557"
+   }
   },
   {
    "id": "fundamentals-of-database-systems",
@@ -109667,10 +109589,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLwCMLs3sjOY4UQq4vXgGPwGLVX1Y5faaS",
-   "language": "ar",
-   "possibleDuplicateOf": [
-    "data-structure-rlm"
-   ]
+   "language": "ar"
   },
   {
    "id": "data-structure-javascript-leetcode-problem-solving-rlm",
@@ -111286,10 +111205,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLnrlZUDQofUv7JE4QIahAyztrQU9bnJmd",
-   "language": "ar",
-   "possibleDuplicateOf": [
-    "cs50-in-arabic-rlm"
-   ]
+   "language": "ar"
   },
   {
    "id": "cs50-in-arabic-2022-rlm-cs50-rlm",
@@ -111393,10 +111309,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLV1fXIAyjeuZjLghr9X4NcpnOvhAmtTZq",
-   "language": "ar",
-   "possibleDuplicateOf": [
-    "object-oriented-programming"
-   ]
+   "language": "ar"
   },
   {
    "id": "database-1-rlm-fundamentals-of-database-systems-rlm",
@@ -111460,10 +111373,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLkzDzmo9y3VHDFKp7LuXd-FwbefvTL5o0",
-   "language": "ar",
-   "possibleDuplicateOf": [
-    "database-design-2nd-edition"
-   ]
+   "language": "ar"
   },
   {
    "id": "designing-data-intensive-applications-rlm",
@@ -113221,10 +113131,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLsECTUuTGe7okDiRTQjUOilwYssOyx-t4",
-   "language": "ar",
-   "possibleDuplicateOf": [
-    "java-programming"
-   ]
+   "language": "ar"
   },
   {
    "id": "java-programming-course-level-2-object-oriented-programming",
@@ -113484,10 +113391,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PL1DUmTEdeA6Icttz-O9C3RPRF8R8Px5vk",
-   "language": "ar",
-   "possibleDuplicateOf": [
-    "programming-2-object-oriented-programming-with-c-lrm-rlm"
-   ]
+   "language": "ar"
   },
   {
    "id": "resource-c0a9cd",
@@ -117863,10 +117767,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLsV97AQt78NRT1GmH2EJ-o-2_ILFM9feq",
-   "language": "ar",
-   "possibleDuplicateOf": [
-    "solid-principles-rlm"
-   ]
+   "language": "ar"
   },
   {
    "id": "solid-principles-uncle-bob-rlm",
@@ -118583,10 +118484,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLrDxN3bRTRn0MuyOVcJi016T7i1LTOPRm",
-   "language": "bn",
-   "possibleDuplicateOf": [
-    "c-programming-bangla-tutorial-for-beginners-2023"
-   ]
+   "language": "bn"
   },
   {
    "id": "c-programming-in-bangla-from-zero-to-hero",
@@ -119028,10 +118926,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLy0nhnjSE4irkzR9mbo70J2iKbf4a36y5",
-   "language": "bn",
-   "possibleDuplicateOf": [
-    "dart-bangla-tutorial"
-   ]
+   "language": "bn"
   },
   {
    "id": "dart-bangla-tutorial-fd9a0e",
@@ -119057,10 +118952,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLg87mxEuu8-68krJBfgF3yjIPAwdgz1T2",
-   "language": "bn",
-   "possibleDuplicateOf": [
-    "dart-bangla-tutorial"
-   ]
+   "language": "bn"
   },
   {
    "id": "docker-and-kubernetes-2022",
@@ -119216,10 +119108,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLg87mxEuu8-692INeEsxudyVifz7M3efy",
-   "language": "bn",
-   "possibleDuplicateOf": [
-    "flutter-bangla-tutorial"
-   ]
+   "language": "bn"
   },
   {
    "id": "flutter-tutorial-bangla",
@@ -119271,10 +119160,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLZJlOXxGEkuyZQ-vA7B5vpvvtWU3Upo6p",
-   "language": "bn",
-   "possibleDuplicateOf": [
-    "flutter-tutorial-bangla"
-   ]
+   "language": "bn"
   },
   {
    "id": "flutter-tutorial-bangla-full-course-mobile-app-development",
@@ -119352,10 +119238,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/watch?v=oe21Nlq8GS4",
-   "language": "bn",
-   "possibleDuplicateOf": [
-    "crash-course-regular-expression-regex-rlm"
-   ]
+   "language": "bn"
   },
   {
    "id": "git-github-complete-course-bangla-beginner-to-advanced",
@@ -124377,10 +124260,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/playlist?list=PLv9sD0fPjvSHqIOLTIvHJWjkdH0IdzmXT",
-   "possibleDuplicateOf": [
-    "advanced-data-structures"
-   ]
+   "url": "https://www.youtube.com/playlist?list=PLv9sD0fPjvSHqIOLTIvHJWjkdH0IdzmXT"
   },
   {
    "id": "algorithms-6a0d67",
@@ -124680,10 +124560,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://stepik.org/course/579/syllabus",
-   "possibleDuplicateOf": [
-    "data-structures"
-   ]
+   "url": "https://stepik.org/course/579/syllabus"
   },
   {
    "id": "data-structures-45787e",
@@ -124783,10 +124660,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/playlist?list=PLBZBJbE_rGRV8D7XZ08LK6z-4zPoWzu5H",
-   "possibleDuplicateOf": [
-    "data-structures-and-algorithms"
-   ]
+   "url": "https://www.youtube.com/playlist?list=PLBZBJbE_rGRV8D7XZ08LK6z-4zPoWzu5H"
   },
   {
    "id": "data-structures-and-algorithms-b3e8b4",
@@ -124811,10 +124685,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/playlist?list=PLdo5W4Nhv31bbKJzrsKfMpo_grxuLl8LU",
-   "possibleDuplicateOf": [
-    "data-structures-and-algorithms"
-   ]
+   "url": "https://www.youtube.com/playlist?list=PLdo5W4Nhv31bbKJzrsKfMpo_grxuLl8LU"
   },
   {
    "id": "data-structures-and-algorithms-a92453",
@@ -124839,10 +124710,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://techdevguide.withgoogle.com/paths/data-structures-and-algorithms/?no-filter=true",
-   "possibleDuplicateOf": [
-    "data-structures-and-algorithms"
-   ]
+   "url": "https://techdevguide.withgoogle.com/paths/data-structures-and-algorithms/?no-filter=true"
   },
   {
    "id": "data-structures-and-algorithms-7f4f6a",
@@ -124867,10 +124735,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://nptel.ac.in/courses/106102064",
-   "possibleDuplicateOf": [
-    "data-structures-and-algorithms"
-   ]
+   "url": "https://nptel.ac.in/courses/106102064"
   },
   {
    "id": "data-structures-and-algorithms-dsa-in-java-full-course",
@@ -125346,10 +125211,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-046j-design-and-analysis-of-algorithms-spring-2015",
-   "possibleDuplicateOf": [
-    "mit-s-design-and-analysis-of-algorithms-spring-2012"
-   ]
+   "url": "https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-046j-design-and-analysis-of-algorithms-spring-2015"
   },
   {
    "id": "mit-s-introduction-to-algorithms-fall-2011",
@@ -125791,10 +125653,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/playlist?list=PL5cGuSxneHHd7X4ZbHs8DPbRnoiYixpBA",
-   "possibleDuplicateOf": [
-    "introduction-to-soft-computing"
-   ]
+   "url": "https://www.youtube.com/playlist?list=PL5cGuSxneHHd7X4ZbHs8DPbRnoiYixpBA"
   },
   {
    "id": "learn-and-grow",
@@ -127954,10 +127813,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://alison.com/course/assembly-language-programming",
-   "possibleDuplicateOf": [
-    "assembly-language-programming"
-   ]
+   "url": "https://alison.com/course/assembly-language-programming"
   },
   {
    "id": "binary-exploitation-memory-corruption-by-liveoverflow",
@@ -128507,10 +128363,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/playlist?list=PL7B7FA4E693D8E790",
-   "possibleDuplicateOf": [
-    "the-shell-scripting-tutorial"
-   ]
+   "url": "https://www.youtube.com/playlist?list=PL7B7FA4E693D8E790"
   },
   {
    "id": "shell-scripting-tutorial-shell-scripting-crash-course-linux",
@@ -129211,10 +129064,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/playlist?list=PLsyeobzWxl7oBxHp43xQTFrw9f1CDPR6C",
-   "possibleDuplicateOf": [
-    "c-programming-tutorial-for-beginners"
-   ]
+   "url": "https://www.youtube.com/playlist?list=PLsyeobzWxl7oBxHp43xQTFrw9f1CDPR6C"
   },
   {
    "id": "c-programming-tutorials-for-beginners-complete-series",
@@ -129316,10 +129166,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/playlist?list=PLdo5W4Nhv31a8UcMN9-35ghv8qyFWD9_S",
-   "possibleDuplicateOf": [
-    "programming-in-c"
-   ]
+   "url": "https://www.youtube.com/playlist?list=PLdo5W4Nhv31a8UcMN9-35ghv8qyFWD9_S"
   },
   {
    "id": "the-arduino-platform-and-c-programming",
@@ -129942,10 +129789,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/playlist?list=PLBlnK6fEyqRh6isJ01MBnbNpV3ZsktSyS",
-   "possibleDuplicateOf": [
-    "c-programming-71416b"
-   ]
+   "url": "https://www.youtube.com/playlist?list=PLBlnK6fEyqRh6isJ01MBnbNpV3ZsktSyS"
   },
   {
    "id": "c-programming-5a5fea",
@@ -129970,10 +129814,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/playlist?list=PLfu_Bpi_zcDOtpXhhxL-P1wu0VkwNRXwC",
-   "possibleDuplicateOf": [
-    "c-programming-71416b"
-   ]
+   "url": "https://www.youtube.com/playlist?list=PLfu_Bpi_zcDOtpXhhxL-P1wu0VkwNRXwC"
   },
   {
    "id": "c-programming-course-beginner-to-advanced",
@@ -130123,10 +129964,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/watch?v=vLnPwxZdW4Y",
-   "possibleDuplicateOf": [
-    "c-tutorial-for-beginners-396fea"
-   ]
+   "url": "https://www.youtube.com/watch?v=vLnPwxZdW4Y"
   },
   {
    "id": "c-tutorial-for-beginners-learn-c-in-1-hour",
@@ -130151,10 +129989,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/watch?v=ZzaPdXTrSb8",
-   "possibleDuplicateOf": [
-    "c-tutorial-for-beginners-396fea"
-   ]
+   "url": "https://www.youtube.com/watch?v=ZzaPdXTrSb8"
   },
   {
    "id": "c-tutorial-for-complete-beginners",
@@ -131860,10 +131695,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/playlist?list=PLBlnK6fEyqRgJU3EsOYDTW7m6SUmW6kII",
-   "possibleDuplicateOf": [
-    "cryptography-and-network-security"
-   ]
+   "url": "https://www.youtube.com/playlist?list=PLBlnK6fEyqRgJU3EsOYDTW7m6SUmW6kII"
   },
   {
    "id": "cryptography-lecture-series",
@@ -132238,10 +132070,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/watch?v=c-ydMfJNfyY",
-   "possibleDuplicateOf": [
-    "dart-programming-tutorial-full-course"
-   ]
+   "url": "https://www.youtube.com/watch?v=c-ydMfJNfyY"
   },
   {
    "id": "dart-programming-tutorial-learn-the-dart-for-flutter",
@@ -132972,10 +132801,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://alison.com/course/introduction-to-data-science-revised",
-   "possibleDuplicateOf": [
-    "introduction-to-data-science"
-   ]
+   "url": "https://alison.com/course/introduction-to-data-science-revised"
   },
   {
    "id": "introduction-to-data-science-f5720d",
@@ -133000,10 +132826,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.simplilearn.com/data-science-free-course-for-beginners-skillup",
-   "possibleDuplicateOf": [
-    "introduction-to-data-science"
-   ]
+   "url": "https://www.simplilearn.com/data-science-free-course-for-beginners-skillup"
   },
   {
    "id": "introduction-to-data-science-with-python",
@@ -133181,10 +133004,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/watch?v=LHBE6Q9XlzI",
-   "possibleDuplicateOf": [
-    "python-for-data-science-hands-on-projects"
-   ]
+   "url": "https://www.youtube.com/watch?v=LHBE6Q9XlzI"
   },
   {
    "id": "the-analytics-edge",
@@ -133360,10 +133180,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/playlist?list=PLZ2ps__7DhBYc4jkUk_yQAjYEVFzVzhdU",
-   "possibleDuplicateOf": [
-    "database-management-systems"
-   ]
+   "url": "https://www.youtube.com/playlist?list=PLZ2ps__7DhBYc4jkUk_yQAjYEVFzVzhdU"
   },
   {
    "id": "database-management-systems-24f3d7",
@@ -133388,10 +133205,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/playlist?list=PLBlnK6fEyqRi_CUQ-FXxgzKQ1dwr_ZJWZ",
-   "possibleDuplicateOf": [
-    "database-management-systems"
-   ]
+   "url": "https://www.youtube.com/playlist?list=PLBlnK6fEyqRi_CUQ-FXxgzKQ1dwr_ZJWZ"
   },
   {
    "id": "database-systems",
@@ -135875,10 +135689,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/playlist?list=PL6gx4Cwl9DGBkvpSIgwchk0glHLz7CQ-7",
-   "possibleDuplicateOf": [
-    "docker-tutorial-for-beginners-by-techworld-with-nana"
-   ]
+   "url": "https://www.youtube.com/playlist?list=PL6gx4Cwl9DGBkvpSIgwchk0glHLz7CQ-7"
   },
   {
    "id": "docker-tutorial-for-beginners-03efb5",
@@ -135903,10 +135714,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
-   "possibleDuplicateOf": [
-    "docker-tutorial-for-beginners-by-techworld-with-nana"
-   ]
+   "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo"
   },
   {
    "id": "docker-tutorial-for-beginners-what-is-docker-introduction-to",
@@ -135931,10 +135739,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/watch?v=17Bl31rlnRM",
-   "possibleDuplicateOf": [
-    "docker-tutorial-for-beginners-by-techworld-with-nana"
-   ]
+   "url": "https://www.youtube.com/watch?v=17Bl31rlnRM"
   },
   {
    "id": "docker-tutorial-videos-devops-tool",
@@ -136435,10 +136240,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/playlist?list=PL4cUxeGkcC9jLYyp2Aoh6hcWuxFDX6PBJ",
-   "possibleDuplicateOf": [
-    "flutter-tutorial-for-beginners"
-   ]
+   "url": "https://www.youtube.com/playlist?list=PL4cUxeGkcC9jLYyp2Aoh6hcWuxFDX6PBJ"
   },
   {
    "id": "flutter-tutorial-for-beginners-ee765c",
@@ -136463,10 +136265,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.solutelabs.com/blog/flutter-tutorial-for-beginners-step-by-step-guide",
-   "possibleDuplicateOf": [
-    "flutter-tutorial-for-beginners"
-   ]
+   "url": "https://www.solutelabs.com/blog/flutter-tutorial-for-beginners-step-by-step-guide"
   },
   {
    "id": "free-flutter-animations-course",
@@ -136766,10 +136565,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/playlist?list=PLhQjrBD2T383Vx9-4vJYFsJbvZ_D17Qzh",
-   "possibleDuplicateOf": [
-    "cs50-s-introduction-to-game-development"
-   ]
+   "url": "https://www.youtube.com/playlist?list=PLhQjrBD2T383Vx9-4vJYFsJbvZ_D17Qzh"
   },
   {
    "id": "game-design-and-development-1-2d-shooter-unity",
@@ -137705,10 +137501,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/watch?v=8JJ101D3knE",
-   "possibleDuplicateOf": [
-    "git-tutorial-for-beginners"
-   ]
+   "url": "https://www.youtube.com/watch?v=8JJ101D3knE"
   },
   {
    "id": "github-skills",
@@ -137758,10 +137551,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.coursera.org/learn/introduction-git-github",
-   "possibleDuplicateOf": [
-    "introduction-to-git-and-github"
-   ]
+   "url": "https://www.coursera.org/learn/introduction-git-github"
   },
   {
    "id": "introduction-to-version-control-with-git",
@@ -137886,10 +137676,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://github.com/jeffotoni/goworkshopdevops",
-   "possibleDuplicateOf": [
-    "devops-bootcamp"
-   ]
+   "url": "https://github.com/jeffotoni/goworkshopdevops"
   },
   {
    "id": "go-golang-crash-course",
@@ -139156,10 +138943,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://scrimba.com/learn/htmlcss",
-   "possibleDuplicateOf": [
-    "html-css-crash-course"
-   ]
+   "url": "https://scrimba.com/learn/htmlcss"
   },
   {
    "id": "html-and-css-crash-for-beginner",
@@ -139889,10 +139673,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/playlist?list=PL6n9fhu94yhXd4xnk-j5FGhHjUv1LsF0V",
-   "possibleDuplicateOf": [
-    "bootstrap-tutorial-for-beginners"
-   ]
+   "url": "https://www.youtube.com/playlist?list=PL6n9fhu94yhXd4xnk-j5FGhHjUv1LsF0V"
   },
   {
    "id": "complete-bootstrap-4-course-build-3-projects",
@@ -141016,10 +140797,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.udemy.com/course/java-programming-basics/",
-   "possibleDuplicateOf": [
-    "java-programming-basics"
-   ]
+   "url": "https://www.udemy.com/course/java-programming-basics/"
   },
   {
    "id": "java-programming-solving-problems-with-software",
@@ -141122,10 +140900,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/watch?v=eIrMbAQSU34",
-   "possibleDuplicateOf": [
-    "java-tutorial-for-beginners"
-   ]
+   "url": "https://www.youtube.com/watch?v=eIrMbAQSU34"
   },
   {
    "id": "java-tutorial-for-beginners-79547c",
@@ -141151,9 +140926,6 @@
     "commit": "3cf259b"
    },
    "url": "https://www.scaler.com/topics/java/",
-   "possibleDuplicateOf": [
-    "java-tutorial-for-beginners"
-   ],
    "alsoFrom": [
     {
      "name": "EbookFoundation/free-programming-books",
@@ -141187,10 +140959,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/playlist?list=PLsyeobzWxl7oZ-fxDYkOToURHhMuWD1BK",
-   "possibleDuplicateOf": [
-    "java-tutorial-for-beginners"
-   ]
+   "url": "https://www.youtube.com/playlist?list=PLsyeobzWxl7oZ-fxDYkOToURHhMuWD1BK"
   },
   {
    "id": "java-tutorial-for-complete-beginners",
@@ -141315,10 +141084,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.udemy.com/course/learn-java-programming-a/",
-   "possibleDuplicateOf": [
-    "learn-java-programming"
-   ]
+   "url": "https://www.udemy.com/course/learn-java-programming-a/"
   },
   {
    "id": "most-asked-core-java-frequently-asked-questions",
@@ -141982,9 +141748,6 @@
     "commit": "3cf259b"
    },
    "url": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/",
-   "possibleDuplicateOf": [
-    "javascript-algorithms-and-data-structures"
-   ],
    "alsoFrom": [
     {
      "name": "EbookFoundation/free-programming-books",
@@ -142253,10 +142016,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/playlist?list=PLK8cqdr55Tsva3vMrKZ9u2eAuGo0wIJ46",
-   "possibleDuplicateOf": [
-    "javascript-tutorial-for-beginners"
-   ]
+   "url": "https://www.youtube.com/playlist?list=PLK8cqdr55Tsva3vMrKZ9u2eAuGo0wIJ46"
   },
   {
    "id": "javascript-tutorial-for-beginners-97df8a",
@@ -142281,10 +142041,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/playlist?list=PL4cUxeGkcC9i9Ae2D9Ee1RvylH38dKuET",
-   "possibleDuplicateOf": [
-    "javascript-tutorial-for-beginners"
-   ]
+   "url": "https://www.youtube.com/playlist?list=PL4cUxeGkcC9i9Ae2D9Ee1RvylH38dKuET"
   },
   {
    "id": "javascript-tutorial-for-beginners-418c58",
@@ -142309,10 +142066,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/watch?v=W6NZfCO5SIk",
-   "possibleDuplicateOf": [
-    "javascript-tutorial-for-beginners"
-   ]
+   "url": "https://www.youtube.com/watch?v=W6NZfCO5SIk"
   },
   {
    "id": "javascript-tutorials",
@@ -142421,10 +142175,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/playlist?list=PLgBH1CvjOA636I8hnHSyuOnX341XQrBth",
-   "possibleDuplicateOf": [
-    "learn-javascript"
-   ]
+   "url": "https://www.youtube.com/playlist?list=PLgBH1CvjOA636I8hnHSyuOnX341XQrBth"
   },
   {
    "id": "learn-javascript-full-course-for-beginners",
@@ -142449,10 +142200,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/watch?v=PkZNo7MFNFg",
-   "possibleDuplicateOf": [
-    "learn-javascript"
-   ]
+   "url": "https://www.youtube.com/watch?v=PkZNo7MFNFg"
   },
   {
    "id": "learn-javascript-programiz",
@@ -142477,10 +142225,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.programiz.com/javascript",
-   "possibleDuplicateOf": [
-    "learn-javascript"
-   ]
+   "url": "https://www.programiz.com/javascript"
   },
   {
    "id": "learn-javascript-for-free",
@@ -143076,10 +142821,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/watch?v=AAu8bjj6-UI",
-   "possibleDuplicateOf": [
-    "angular-tutorial-for-beginners"
-   ]
+   "url": "https://www.youtube.com/watch?v=AAu8bjj6-UI"
   },
   {
    "id": "learn-angular-5-from-scratch",
@@ -144034,10 +143776,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/playlist?list=PL4cUxeGkcC9g9gP2onazU5-2M-AzA8eBw",
-   "possibleDuplicateOf": [
-    "next-js-tutorial-for-beginners"
-   ]
+   "url": "https://www.youtube.com/playlist?list=PL4cUxeGkcC9g9gP2onazU5-2M-AzA8eBw"
   },
   {
    "id": "next-js-tutorials-for-beginners",
@@ -144465,10 +144204,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/watch?v=TlB_eWDSMt4",
-   "possibleDuplicateOf": [
-    "node-js-tutorial-for-beginners"
-   ]
+   "url": "https://www.youtube.com/watch?v=TlB_eWDSMt4"
   },
   {
    "id": "complete-react-course-for-beginner",
@@ -145286,10 +145022,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/playlist?list=PLC3y8-rFHvwgg3vaYJgHGnModB54rxOk3",
-   "possibleDuplicateOf": [
-    "reactjs-tutorial-for-beginners"
-   ]
+   "url": "https://www.youtube.com/playlist?list=PLC3y8-rFHvwgg3vaYJgHGnModB54rxOk3"
   },
   {
    "id": "reactjs-tutorials",
@@ -145821,10 +145554,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/watch?v=vhGiGqZ78Rs",
-   "possibleDuplicateOf": [
-    "svelte-tutorial"
-   ]
+   "url": "https://www.youtube.com/watch?v=vhGiGqZ78Rs"
   },
   {
    "id": "svelte-tutorial-for-beginners",
@@ -145876,10 +145606,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/playlist?list=PL4cUxeGkcC9hlbrVO_2QFVqVPhlZmz7tO",
-   "possibleDuplicateOf": [
-    "svelte-tutorial-for-beginners"
-   ]
+   "url": "https://www.youtube.com/playlist?list=PL4cUxeGkcC9hlbrVO_2QFVqVPhlZmz7tO"
   },
   {
    "id": "sveltekit-for-beginners",
@@ -147071,10 +146798,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://developer.android.com/courses/kotlin-bootcamp/overview",
-   "possibleDuplicateOf": [
-    "kotlin-bootcamp-for-programmers"
-   ]
+   "url": "https://developer.android.com/courses/kotlin-bootcamp/overview"
   },
   {
    "id": "kotlin-course-tutorial-for-beginners",
@@ -147508,10 +147232,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/playlist?list=PL9ooVrP1hQOF907pPru97cKY9nKwOrDTP",
-   "possibleDuplicateOf": [
-    "kubernetes-tutorial-for-beginners"
-   ]
+   "url": "https://www.youtube.com/playlist?list=PL9ooVrP1hQOF907pPru97cKY9nKwOrDTP"
   },
   {
    "id": "fundamentals-of-red-hat-enterprise-linux",
@@ -147662,10 +147383,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.udemy.com/course/command-line/",
-   "possibleDuplicateOf": [
-    "the-linux-command-line"
-   ]
+   "url": "https://www.udemy.com/course/command-line/"
   },
   {
    "id": "linux-command-line-tutorial-for-beginners",
@@ -148383,10 +148101,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://openlearninglibrary.mit.edu/courses/course-v1:MITx+6.036+1T2019/about",
-   "possibleDuplicateOf": [
-    "introduction-to-machine-learning"
-   ]
+   "url": "https://openlearninglibrary.mit.edu/courses/course-v1:MITx+6.036+1T2019/about"
   },
   {
    "id": "linear-algebra-for-machine-learning",
@@ -148692,10 +148407,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://cognitiveclass.ai/courses/machine-learning-with-python",
-   "possibleDuplicateOf": [
-    "machine-learning-with-python"
-   ]
+   "url": "https://cognitiveclass.ai/courses/machine-learning-with-python"
   },
   {
    "id": "machine-learning-with-python-from-linear-models-to-deep-lear",
@@ -148802,10 +148514,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/playlist?list=PLiiljHvN6z1_o1ztXTKWPrShrMrBLo5P3",
-   "possibleDuplicateOf": [
-    "mathematics-for-machine-learning"
-   ]
+   "url": "https://www.youtube.com/playlist?list=PLiiljHvN6z1_o1ztXTKWPrShrMrBLo5P3"
   },
   {
    "id": "mathematics-for-machine-learning-multivariate-calclus",
@@ -148830,10 +148539,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/playlist?list=PLiiljHvN6z193BBzS0Ln8NnqQmzimTW23",
-   "possibleDuplicateOf": [
-    "mathematics-for-machine-learning"
-   ]
+   "url": "https://www.youtube.com/playlist?list=PLiiljHvN6z193BBzS0Ln8NnqQmzimTW23"
   },
   {
    "id": "python-machine-learning-and-ai-mega-course-learn-4-different",
@@ -151123,10 +150829,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/playlist?list=PLeo1K3hjS3uu_n_a__MI_KktGTLYopZ12",
-   "possibleDuplicateOf": [
-    "data-structures-and-algorithms-in-python"
-   ]
+   "url": "https://www.youtube.com/playlist?list=PLeo1K3hjS3uu_n_a__MI_KktGTLYopZ12"
   },
   {
    "id": "data-structures-and-algorithms-in-python-01e13f",
@@ -151151,10 +150854,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/playlist?list=PLrk5tgtnMN6TYBW0-U4YhIRyYEVpqVEnJ",
-   "possibleDuplicateOf": [
-    "data-structures-and-algorithms-in-python"
-   ]
+   "url": "https://www.youtube.com/playlist?list=PLrk5tgtnMN6TYBW0-U4YhIRyYEVpqVEnJ"
   },
   {
    "id": "django-wednesdays",
@@ -151522,10 +151222,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.programiz.com/python-programming",
-   "possibleDuplicateOf": [
-    "learn-python-programming-second-edition"
-   ]
+   "url": "https://www.programiz.com/python-programming"
   },
   {
    "id": "learn-python-programming-python-course",
@@ -151550,10 +151247,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/watch?v=f79MRyMsjrQ",
-   "possibleDuplicateOf": [
-    "learn-python-programming-second-edition"
-   ]
+   "url": "https://www.youtube.com/watch?v=f79MRyMsjrQ"
   },
   {
    "id": "learn-python-tutorial",
@@ -152774,10 +152468,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/watch?v=rHux0gMZ3Eg",
-   "possibleDuplicateOf": [
-    "django-tutorial-for-beginners"
-   ]
+   "url": "https://www.youtube.com/watch?v=rHux0gMZ3Eg"
   },
   {
    "id": "django-tutorials",
@@ -153217,10 +152908,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.datacamp.com/courses/free-introduction-to-r",
-   "possibleDuplicateOf": [
-    "an-introduction-to-r"
-   ]
+   "url": "https://www.datacamp.com/courses/free-introduction-to-r"
   },
   {
    "id": "r-basics-r-programming-language-introduction",
@@ -154529,10 +154217,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/playlist?list=PLzMcBGfZo4-nyLTlSRBvo0zjSnCnqjHYQ",
-   "possibleDuplicateOf": [
-    "rust-programming-tutorial"
-   ]
+   "url": "https://www.youtube.com/playlist?list=PLzMcBGfZo4-nyLTlSRBvo0zjSnCnqjHYQ"
   },
   {
    "id": "rust-projects",
@@ -155733,10 +155418,7 @@
     "path": "courses/free-courses-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.youtube.com/watch?v=ipwxYa-F1uY",
-   "possibleDuplicateOf": [
-    "solidity-tutorial"
-   ]
+   "url": "https://www.youtube.com/watch?v=ipwxYa-F1uY"
   },
   {
    "id": "100-days-of-swift",
@@ -158204,10 +157886,7 @@
     "commit": "3cf259b"
    },
    "url": "https://campusvirtual.ull.es/ocw/course/view.php?id=130",
-   "language": "es",
-   "possibleDuplicateOf": [
-    "introduccion-a-la-programacion-android"
-   ]
+   "language": "es"
   },
   {
    "id": "material-design-con-android-studio",
@@ -159067,10 +158746,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.pildorasinformaticas.es/course/curso-de-git-github",
-   "language": "es",
-   "possibleDuplicateOf": [
-    "git-github"
-   ]
+   "language": "es"
   },
   {
    "id": "git-github-18de02",
@@ -159096,10 +158772,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLPl81lqbj-4I8i-x2b5_MG58tZfgKmJls",
-   "language": "es",
-   "possibleDuplicateOf": [
-    "git-github"
-   ]
+   "language": "es"
   },
   {
    "id": "git-y-control-de-versiones",
@@ -159509,10 +159182,7 @@
     "commit": "3cf259b"
    },
    "url": "https://andros.dev/cursos/34b809b2/django-rest-framework/1/introduccion/",
-   "language": "es",
-   "possibleDuplicateOf": [
-    "django-rest-framework"
-   ]
+   "language": "es"
   },
   {
    "id": "laravel",
@@ -162886,10 +162556,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.udemy.com/course/vscode-mejora-tu-velocidad-para-codificar/",
-   "language": "es",
-   "possibleDuplicateOf": [
-    "visual-studio-code-the-essentials"
-   ]
+   "language": "es"
   },
   {
    "id": "resource-d9e9fe",
@@ -164263,10 +163930,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.elementsofai.com/fi/",
-   "language": "fi",
-   "possibleDuplicateOf": [
-    "elements-of-ai"
-   ]
+   "language": "fi"
   },
   {
    "id": "koodiaapinen",
@@ -166075,10 +165739,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLyMom0n-MBrpakdIZvnhd6PFUCKNAyKo1",
-   "language": "hi",
-   "possibleDuplicateOf": [
-    "data-structures-and-algorithms-in-python"
-   ]
+   "language": "hi"
   },
   {
    "id": "ds-algorithms-course-using-javascript",
@@ -166265,10 +165926,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PL1QH9gyQXfgs7foRxIbIH8wmJyDh5QzAm",
-   "language": "hi",
-   "possibleDuplicateOf": [
-    "design-and-analysis-of-algorithms"
-   ]
+   "language": "hi"
   },
   {
    "id": "dynamic-programming-playlist-coding-interview-questions-tuto",
@@ -167054,10 +166712,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PL_obO5Qb5QTEM_GVn5E45F3Z8-SIRBDL-",
-   "language": "hi",
-   "possibleDuplicateOf": [
-    "application-of-soft-computing"
-   ]
+   "language": "hi"
   },
   {
    "id": "soft-computing-university-exams-specific",
@@ -167929,10 +167584,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLxLRoXCDIalcosmDOQizh31EIHEK1njfO",
-   "language": "hi",
-   "possibleDuplicateOf": [
-    "bash-scripting-tutorial"
-   ]
+   "language": "hi"
   },
   {
    "id": "shell-scripting-and-bash-programming-for-beginners-in-hindi",
@@ -168062,10 +167714,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PL0tP8lerTbX3MeIyMxGW2sLhWnPdn_xhd",
-   "language": "hi",
-   "possibleDuplicateOf": [
-    "shell-scripting-tutorial-for-beginners"
-   ]
+   "language": "hi"
   },
   {
    "id": "unix-shell-scripting-full-course",
@@ -168169,10 +167818,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLRlT7xBRpp9MiMN25XJjUVz01rGFQohq2",
-   "language": "hi",
-   "possibleDuplicateOf": [
-    "blockchain-full-course-in-hindi"
-   ]
+   "language": "hi"
   },
   {
    "id": "complete-blockchain-development-course-for-beginners-in-hind",
@@ -168822,10 +168468,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLDA2q3s0-n15yszaZ2yRKEoxY-WWkuAt4",
-   "language": "hi",
-   "possibleDuplicateOf": [
-    "c-programming-in-hindi"
-   ]
+   "language": "hi"
   },
   {
    "id": "c-programming-in-hindi-27f238",
@@ -168851,10 +168494,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLbGui_ZYuhijXuOfBSdQgK296Y7wUDWLn",
-   "language": "hi",
-   "possibleDuplicateOf": [
-    "c-programming-in-hindi"
-   ]
+   "language": "hi"
   },
   {
    "id": "c-programming-tutorial-in-hindi",
@@ -169062,10 +168702,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLQEaRBV9gAFujcBWJhBT2XXsuMlIfETBy",
-   "language": "hi",
-   "possibleDuplicateOf": [
-    "object-oriented-programming-in-c-4th-ed"
-   ]
+   "language": "hi"
   },
   {
    "id": "the-complete-c-course-hindi",
@@ -169602,10 +169239,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLxCzCOWd7aiEKtKSIHYusizkESC42diyc",
-   "language": "hi",
-   "possibleDuplicateOf": [
-    "compiler-design-complete-playlist"
-   ]
+   "language": "hi"
   },
   {
    "id": "compiler-design-tutorial-in-hindi",
@@ -169790,10 +169424,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLxCzCOWd7aiHMonh3G6QNKq53C6oNXGrX",
-   "language": "hi",
-   "possibleDuplicateOf": [
-    "computer-organization-architecture"
-   ]
+   "language": "hi"
   },
   {
    "id": "computer-organization-and-architecture-coa-cs-it-gate-2025-c",
@@ -171772,10 +171403,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLfqMhTWNBTe3H6c9OGXb5_6wcc1Mca52n",
-   "language": "hi",
-   "possibleDuplicateOf": [
-    "web-development-course"
-   ]
+   "language": "hi"
   },
   {
    "id": "web-development-tutorials-for-beginners-in-hindi-html-css-ja",
@@ -171964,10 +171592,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/watch?v=vpAJ0s5S2t0",
-   "language": "hi",
-   "possibleDuplicateOf": [
-    "bootstrap-tutorial-in-hindi"
-   ]
+   "language": "hi"
   },
   {
    "id": "bootstrap-tutorial-in-hindi-best-course",
@@ -174450,10 +174075,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLvN7nvnjkvpQribRyQ4r0FYZxKsPLGciy",
-   "language": "hi",
-   "possibleDuplicateOf": [
-    "react-native-tutorial-in-hindi"
-   ]
+   "language": "hi"
   },
   {
    "id": "react-native-tutorial-in-hindi-2022",
@@ -174480,10 +174102,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLwGdqUZWnOp354xMD8u0hxX-1qmCvfLiY",
-   "language": "hi",
-   "possibleDuplicateOf": [
-    "react-native-tutorial-in-hindi"
-   ]
+   "language": "hi"
   },
   {
    "id": "react-native-tutorials-mobile-app-development-in-hindi",
@@ -174933,10 +174552,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/watch?v=_tCY-c-sPZc",
-   "language": "hi",
-   "possibleDuplicateOf": [
-    "linux-tutorial-for-beginners-in-hindi"
-   ]
+   "language": "hi"
   },
   {
    "id": "linux-tutorials-for-beginners-in-hindi",
@@ -175693,10 +175309,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLQDioScEMUhkcqbgJ4ap2k4zg3sT_-Bbc",
-   "language": "hi",
-   "possibleDuplicateOf": [
-    "mongodb-tutorial-in-hindi"
-   ]
+   "language": "hi"
   },
   {
    "id": "natural-language-processing",
@@ -176297,10 +175910,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PL4_As-_ROQH2OIE5uILfodqSNQzUfAqFs",
-   "language": "hi",
-   "possibleDuplicateOf": [
-    "codeigniter-4-tutorial-in-hindi"
-   ]
+   "language": "hi"
   },
   {
    "id": "codeigniter-4-tutorials-for-beginners",
@@ -176690,10 +176300,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLwgFb6VsUj_lQTpQKDtLXKXElQychT_2j",
-   "language": "hi",
-   "possibleDuplicateOf": [
-    "complete-python-tutorial-in-hindi"
-   ]
+   "language": "hi"
   },
   {
    "id": "core-python-hindi",
@@ -177031,10 +176638,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/watch?v=FStwWUkW5RQ&list=PLnSDvcENZlwAcFgFLD5bzt5Zh428yzQXT",
-   "language": "hi",
-   "possibleDuplicateOf": [
-    "python-tutorial-for-beginners-in-hindi"
-   ]
+   "language": "hi"
   },
   {
    "id": "python-tutorial-in-hindi",
@@ -177490,10 +177094,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLYwpaL_SFmcCRFzBkZ-b92Hdg-qCUfx48",
-   "language": "hi",
-   "possibleDuplicateOf": [
-    "r-tutorial-for-beginners"
-   ]
+   "language": "hi"
   },
   {
    "id": "complete-ruby-programming-course-hindi",
@@ -177809,10 +177410,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLinedj3B30sA_M0oxCRgFzPzEMX3CSfT5",
-   "language": "hi",
-   "possibleDuplicateOf": [
-    "the-rust-programming-language"
-   ]
+   "language": "hi"
   },
   {
    "id": "complete-ethical-hacking-tutorial-for-beginners-to-pro-2022",
@@ -177864,10 +177462,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PL9FuOtXibFjV77w2eyil4Xzp8eooqsPp8",
-   "language": "hi",
-   "possibleDuplicateOf": [
-    "cryptography-and-network-security"
-   ]
+   "language": "hi"
   },
   {
    "id": "cryptography-and-network-security-lecture-in-hindi-urdu-for",
@@ -178309,10 +177904,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLi81x6d2Os_8Sa8HifiFruWK6wmgG3Wrg",
-   "language": "hi",
-   "possibleDuplicateOf": [
-    "system-analysis-and-design"
-   ]
+   "language": "hi"
   },
   {
    "id": "system-design-playlist-in-hindi",
@@ -178598,10 +178190,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLjpp5kBQLNTTEggPfaWMAL_yv7FYiBClc",
-   "language": "hi",
-   "possibleDuplicateOf": [
-    "wordpress-tutorials-in-hindi"
-   ]
+   "language": "hi"
   },
   {
    "id": "belajar-android-studio",
@@ -180057,10 +179646,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLFIM0718LjIVknj6sgsSceMqlq242-jNf",
-   "language": "id",
-   "possibleDuplicateOf": [
-    "git-github"
-   ]
+   "language": "id"
   },
   {
    "id": "git-tutorial-bahasa-indonesia",
@@ -180086,10 +179672,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PL-CtdCApEFH_lYGV8hxqjtKmFA_xeLupq",
-   "language": "id",
-   "possibleDuplicateOf": [
-    "git-tutorial"
-   ]
+   "language": "id"
   },
   {
    "id": "jago-git-dalam-2-jam",
@@ -180323,10 +179906,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PL-CtdCApEFH-0i9dzMzLw6FKVrFWv3QvQ",
-   "language": "id",
-   "possibleDuplicateOf": [
-    "golang-tutorial"
-   ]
+   "language": "id"
   },
   {
    "id": "mahir-golang-dari-dasar",
@@ -180828,10 +180408,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PL0-7Xi0GB3teW5TsBQmD2MzLU5ryjXkVE",
-   "language": "id",
-   "possibleDuplicateOf": [
-    "html5-canvas"
-   ]
+   "language": "id"
   },
   {
    "id": "html5-pemula-dasar",
@@ -181105,10 +180682,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PL-CtdCApEFH-p_Q2GyK4K3ORoAT0Yt7CX",
-   "language": "id",
-   "possibleDuplicateOf": [
-    "java-tutorial"
-   ]
+   "language": "id"
   },
   {
    "id": "memulai-pemrograman-dengan-java",
@@ -183087,10 +182661,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PL2O3HdJI4voGs6CiEUPXwt1fhLLqu30E_",
-   "language": "id",
-   "possibleDuplicateOf": [
-    "belajar-mysql"
-   ]
+   "language": "id"
   },
   {
    "id": "belajar-mysql-mariadb",
@@ -185085,10 +184656,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLrEMgOSrS_3cFJpM2gdw8EGFyRBZOyAKY",
-   "language": "it",
-   "possibleDuplicateOf": [
-    "corso-di-programmazione-in-c"
-   ]
+   "language": "it"
   },
   {
    "id": "linguaggio-c-corso-completo",
@@ -192009,10 +191577,7 @@
     "commit": "3cf259b"
    },
    "url": "https://youtube.com/playlist?list=PLBKJGko2JEdG8FUKu2hUF6K7irvbT8hIM",
-   "language": "ml",
-   "possibleDuplicateOf": [
-    "react-js-malayalam-tutorial-by-yes-tech-media"
-   ]
+   "language": "ml"
   },
   {
    "id": "kotlin-android-app-development",
@@ -192246,10 +191811,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLI74-7rtCb9BRUw6JzCm_wwLdQJc3jSwO",
-   "language": "ml",
-   "possibleDuplicateOf": [
-    "computer-networks-a-systems-approach"
-   ]
+   "language": "ml"
   },
   {
    "id": "learn-php-programming-in-malayalam",
@@ -193115,10 +192677,7 @@
     "commit": "3cf259b"
    },
    "url": "https://youtube.com/playlist?list=PLNUHhIfQzCNcVcVbMDI8jmjxbZ9u3QSUY",
-   "language": "mr",
-   "possibleDuplicateOf": [
-    "database-management-system"
-   ]
+   "language": "mr"
   },
   {
    "id": "sql-tutorial-for-beginners-in-marathi-sql-structured-query-l",
@@ -194674,10 +194233,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLp9WLfHXxbccTjbdEqf79zE5eJ9n6aaPW",
-   "language": "pl",
-   "possibleDuplicateOf": [
-    "kurs-java-od-podstaw-2023"
-   ]
+   "language": "pl"
   },
   {
    "id": "kurs-javafx-od-podstaw",
@@ -197765,10 +197321,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLCUSYmPGwekcXnzf6_UtgRM0OsOEGoiG_",
-   "language": "pt-BR",
-   "possibleDuplicateOf": [
-    "estrutura-de-dados-com-java"
-   ]
+   "language": "pt-BR"
   },
   {
    "id": "fundamentos-do-java-para-iniciantes",
@@ -198963,10 +198516,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLPs3nlHFeKTr-aDDvUxU971rPSVTyQ6Bn",
-   "language": "pt-BR",
-   "possibleDuplicateOf": [
-    "curso-de-kotlin-basico"
-   ]
+   "language": "pt-BR"
   },
   {
    "id": "curso-de-kotlin-2021",
@@ -200657,10 +200207,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLsGmTzb4NxK3r0_sMLyHKaYX97tPN2QPm",
-   "language": "pt-BR",
-   "possibleDuplicateOf": [
-    "programacao-para-iniciantes"
-   ]
+   "language": "pt-BR"
   },
   {
    "id": "scrum-para-iniciantes",
@@ -206244,10 +205791,7 @@
     "commit": "3cf259b"
    },
    "url": "https://youtube.com/playlist?list=PLqeCu_1ZdDl63h6YR3QsxcGOB7yDS7i3b",
-   "language": "si",
-   "possibleDuplicateOf": [
-    "object-oriented-programming"
-   ]
+   "language": "si"
   },
   {
    "id": "sinhala-java-netbeans-lessons",
@@ -207508,10 +207052,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLmAmHQ-_5ySx_dXmOwSuGGGyE8XsbYT0n",
-   "language": "ta",
-   "possibleDuplicateOf": [
-    "cryptography-and-network-security"
-   ]
+   "language": "ta"
   },
   {
    "id": "cryptography-network-security-8373c7",
@@ -207537,10 +207078,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PL1eBtGPYeYXXVme45jaTpG3RiRYyPbGoT",
-   "language": "ta",
-   "possibleDuplicateOf": [
-    "cryptography-and-network-security"
-   ]
+   "language": "ta"
   },
   {
    "id": "cryptography-and-cyber-security-in-tamil-cb3491-lectures-in",
@@ -207881,10 +207419,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLUGtexIdLo5iGD_0Ds5-a-itWxMCF8r0E",
-   "language": "ta",
-   "possibleDuplicateOf": [
-    "flutter-tamil-tutorial"
-   ]
+   "language": "ta"
   },
   {
    "id": "css-in-tamil",
@@ -208018,10 +207553,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLIFRUdRwOM08fR11AtNx674tXpUmgy7lD",
-   "language": "ta",
-   "possibleDuplicateOf": [
-    "java-programming-in-tamil"
-   ]
+   "language": "ta"
   },
   {
    "id": "learn-java-in-tamil",
@@ -208362,10 +207894,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PL3uLubnzL2TnWzEtapD1w5ypl8tMR9N08",
-   "language": "ta",
-   "possibleDuplicateOf": [
-    "machine-learning-in-tamil"
-   ]
+   "language": "ta"
   },
   {
    "id": "machine-learning-in-tamil-b85076",
@@ -208391,10 +207920,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLJtSFa-YIedYu2QfQaHJJBLT096RxtMHD",
-   "language": "ta",
-   "possibleDuplicateOf": [
-    "machine-learning-in-tamil"
-   ]
+   "language": "ta"
   },
   {
    "id": "machine-learning-in-tamil-994791",
@@ -208420,10 +207946,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLOmHrZkA584-YEDX_2CMGnY2Xvj6B4Lf-",
-   "language": "ta",
-   "possibleDuplicateOf": [
-    "machine-learning-in-tamil"
-   ]
+   "language": "ta"
   },
   {
    "id": "machine-learning-in-tamil-ce73f0",
@@ -208449,10 +207972,7 @@
     "commit": "3cf259b"
    },
    "url": "https://youtube.com/playlist?list=PL5itdT07Pm8wxRaPWljPntnBmnOs4ExDM",
-   "language": "ta",
-   "possibleDuplicateOf": [
-    "machine-learning-in-tamil"
-   ]
+   "language": "ta"
   },
   {
    "id": "machine-learning-tamil-lecture-series-part-1-data-preprocess",
@@ -211901,10 +211421,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLyyEwPZh6aHpCAaG6dot5xXrlEK73oF4J",
-   "language": "th",
-   "possibleDuplicateOf": [
-    "natural-language-processing"
-   ]
+   "language": "th"
   },
   {
    "id": "nlp-2021",
@@ -214663,10 +214180,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLejKBGxF74J7pEMNf4hAJkssDSef73H7c",
-   "language": "ur",
-   "possibleDuplicateOf": [
-    "python-tutorial-for-beginners"
-   ]
+   "language": "ur"
   },
   {
    "id": "hoc-ajax-co-ban-va-nang-cao",
@@ -214900,10 +214414,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLn9lhDYvf_3FDMIcSTSuXZIAB1NJuPuaS",
-   "language": "vi",
-   "possibleDuplicateOf": [
-    "lap-trinh-android-co-ban"
-   ]
+   "language": "vi"
   },
   {
    "id": "lap-trinh-android-rest-api",
@@ -216152,10 +215663,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLux-_phi0Rz2TB5D16sJzy3MgOht3IlND",
-   "language": "vi",
-   "possibleDuplicateOf": [
-    "ngon-ngu-lap-trinh-c"
-   ]
+   "language": "vi"
   },
   {
    "id": "ngon-ngu-lap-trinh-c-gv-nguyen-van-phuc",
@@ -216788,10 +216296,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLzQuu4-Qxlh6xm5_uswCkfkudKs00dsNK",
-   "language": "vi",
-   "possibleDuplicateOf": [
-    "khoa-hoc-lap-trinh-c-tu-co-ban-en-nang-cao"
-   ]
+   "language": "vi"
   },
   {
    "id": "lap-trinh-c-co-ban-2023-tu-hoc-lap-trinh-c-sieu-de-hieu-cho",
@@ -216895,10 +216400,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLjnaYcKy3HzOq4SkNVvXQ1FaXk9QlEkaq",
-   "language": "vi",
-   "possibleDuplicateOf": [
-    "lap-trinh-c-tu-co-ban-toi-nang-cao"
-   ]
+   "language": "vi"
   },
   {
    "id": "lap-trinh-can-ban-c-c",
@@ -217080,10 +216582,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLanHRxSQZoQEs0ApO55id4KGyXUjPReQA",
-   "language": "vi",
-   "possibleDuplicateOf": [
-    "lap-trinh-dart"
-   ]
+   "language": "vi"
   },
   {
    "id": "lap-trinh-ngon-ngu-dart-flutter-co-ban",
@@ -217326,10 +216825,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLFcgubjtcw5U-Y6z1gpR02ebF-jyLoyga",
-   "language": "vi",
-   "possibleDuplicateOf": [
-    "flutter-tutorial-for-beginners"
-   ]
+   "language": "vi"
   },
   {
    "id": "flutter-tu-co-ban-en-nang-cao-2024-2025",
@@ -219225,10 +218721,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLjjB_k3ljmLRu_Xvtq7pxOEhgikS6xonm",
-   "language": "vi",
-   "possibleDuplicateOf": [
-    "hoc-jquery-tu-co-ban-en-nang-cao"
-   ]
+   "language": "vi"
   },
   {
    "id": "jquery-co-ban",
@@ -221654,10 +221147,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLFoXG6w6FhAp8WtQ7GicFWfILjdegaNET",
-   "language": "vi",
-   "possibleDuplicateOf": [
-    "hoc-ruby-on-rails-can-ban"
-   ]
+   "language": "vi"
   },
   {
    "id": "tu-ruby-toi-rails-2022",
@@ -222311,9 +221801,6 @@
    },
    "url": "https://www.codehub.com.vn/Hoc-SQL",
    "language": "vi",
-   "possibleDuplicateOf": [
-    "hoc-sql-co-ban"
-   ],
    "archiveUrl": "https://web.archive.org/web/20231031081300/https://www.codehub.com.vn/Hoc-SQL"
   },
   {
@@ -223577,10 +223064,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PL33lvabfss1xyYt5jGWqGlITZQCrNwHd6",
-   "language": "vi",
-   "possibleDuplicateOf": [
-    "hoc-lap-trinh-game-unity3d-co-vua-3d"
-   ]
+   "language": "vi"
   },
   {
    "id": "hoc-lap-trinh-game-unity3d-flappy-bird",
@@ -223606,10 +223090,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PL33lvabfss1x9P0eiUcr8f-3g2mG-PNTz",
-   "language": "vi",
-   "possibleDuplicateOf": [
-    "hoc-lap-trinh-game-unity3d-co-vua-3d"
-   ]
+   "language": "vi"
   },
   {
    "id": "hoc-lap-trinh-game-unity3d-zombie-hunter",
@@ -223635,10 +223116,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PL33lvabfss1zGxMf1P-ReSoOoFN7L_jo0",
-   "language": "vi",
-   "possibleDuplicateOf": [
-    "hoc-lap-trinh-game-unity3d-co-vua-3d"
-   ]
+   "language": "vi"
   },
   {
    "id": "khoa-hoc-lap-trinh-game-unity",
@@ -231648,10 +231126,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.youtube.com/playlist?list=PLZVwXPbHD1KMsiA7ahRSbIwS3QMsQ0SbL",
-   "language": "es",
-   "possibleDuplicateOf": [
-    "domain-driven-design"
-   ]
+   "language": "es"
   },
   {
    "id": "la-buhardilla-geek",
@@ -236637,10 +236112,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.geeksforgeeks.org/angular-cheat-sheet-a-basic-guide-to-angular/",
-   "possibleDuplicateOf": [
-    "angular-cheat-sheet"
-   ]
+   "url": "https://www.geeksforgeeks.org/angular-cheat-sheet-a-basic-guide-to-angular/"
   },
   {
    "id": "a-reference-card-for-gnu-apl",
@@ -237810,10 +237282,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://medium.com/edureka/ansible-cheat-sheet-guide-5fe615ad65c0",
-   "possibleDuplicateOf": [
-    "ansible-cheat-sheet"
-   ]
+   "url": "https://medium.com/edureka/ansible-cheat-sheet-guide-5fe615ad65c0"
   },
   {
    "id": "automate-your-tasks-with-this-ansible-cheat-sheet",
@@ -238055,10 +237524,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://low-orbit.net/docker-cheat-sheet",
-   "possibleDuplicateOf": [
-    "docker-cheat-sheet"
-   ]
+   "url": "https://low-orbit.net/docker-cheat-sheet"
   },
   {
    "id": "docker-cheat-sheet-b67a99",
@@ -238085,10 +237551,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://web.archive.org/web/20220925022529/https://www.docker.com/wp-content/uploads/2022/03/docker-cheat-sheet.pdf",
-   "possibleDuplicateOf": [
-    "docker-cheat-sheet"
-   ]
+   "url": "https://web.archive.org/web/20220925022529/https://www.docker.com/wp-content/uploads/2022/03/docker-cheat-sheet.pdf"
   },
   {
    "id": "docker-cheat-sheet-8f10b4",
@@ -238116,10 +237579,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://intellipaat.com/blog/tutorial/devops-tutorial/docker-cheat-sheet/",
-   "possibleDuplicateOf": [
-    "docker-cheat-sheet"
-   ]
+   "url": "https://intellipaat.com/blog/tutorial/devops-tutorial/docker-cheat-sheet/"
   },
   {
    "id": "docker-cheat-sheet-49e086",
@@ -238146,10 +237606,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://web.archive.org/web/20210516172426/https://swissarmydevops.com/wp-content/uploads/2021/02/Docker_Cheat_Sheet-2.pdf",
-   "possibleDuplicateOf": [
-    "docker-cheat-sheet"
-   ]
+   "url": "https://web.archive.org/web/20210516172426/https://swissarmydevops.com/wp-content/uploads/2021/02/Docker_Cheat_Sheet-2.pdf"
   },
   {
    "id": "docker-cheat-sheet-dfb48a",
@@ -238176,10 +237633,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://github.com/wsargent/docker-cheat-sheet",
-   "possibleDuplicateOf": [
-    "docker-cheat-sheet"
-   ]
+   "url": "https://github.com/wsargent/docker-cheat-sheet"
   },
   {
    "id": "docker-cheat-sheet-47e9da",
@@ -238206,10 +237660,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.cheatgrid.com/containers-orchestration/0119-docker-cheat-sheet",
-   "possibleDuplicateOf": [
-    "docker-cheat-sheet"
-   ]
+   "url": "https://www.cheatgrid.com/containers-orchestration/0119-docker-cheat-sheet"
   },
   {
    "id": "docker-cheat-sheet-kapeli",
@@ -238236,10 +237687,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://kapeli.com/cheat_sheets/Docker.docset/Contents/Resources/Documents/index",
-   "possibleDuplicateOf": [
-    "docker-cheat-sheet"
-   ]
+   "url": "https://kapeli.com/cheat_sheets/Docker.docset/Contents/Resources/Documents/index"
   },
   {
    "id": "docker-cheat-sheet-complete-guide-2024",
@@ -238266,10 +237714,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.geeksforgeeks.org/docker-cheat-sheet",
-   "possibleDuplicateOf": [
-    "docker-cheat-sheet"
-   ]
+   "url": "https://www.geeksforgeeks.org/docker-cheat-sheet"
   },
   {
    "id": "docker-cheat-sheet-v1",
@@ -238296,10 +237741,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://dockerlux.github.io/pdf/cheat-sheet.pdf",
-   "possibleDuplicateOf": [
-    "docker-cheat-sheet"
-   ]
+   "url": "https://dockerlux.github.io/pdf/cheat-sheet.pdf"
   },
   {
    "id": "docker-cheat-sheet-v2",
@@ -238326,10 +237768,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://dockerlux.github.io/pdf/cheat-sheet-v2.pdf",
-   "possibleDuplicateOf": [
-    "docker-cheat-sheet"
-   ]
+   "url": "https://dockerlux.github.io/pdf/cheat-sheet-v2.pdf"
   },
   {
    "id": "docker-cheatsheet",
@@ -238847,10 +238286,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://spacelift.io/blog/kubernetes-cheat-sheet",
-   "possibleDuplicateOf": [
-    "kubernetes-cheat-sheet"
-   ]
+   "url": "https://spacelift.io/blog/kubernetes-cheat-sheet"
   },
   {
    "id": "kubernetes-cheat-sheet-with-kubectl",
@@ -239052,10 +238488,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://web.archive.org/web/20260629021617/https://about.gitlab.com/images/press/git-cheat-sheet.pdf",
-   "possibleDuplicateOf": [
-    "git-cheat-sheet"
-   ]
+   "url": "https://web.archive.org/web/20260629021617/https://about.gitlab.com/images/press/git-cheat-sheet.pdf"
   },
   {
    "id": "git-cheat-sheet-daef23",
@@ -239082,10 +238515,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "http://git.jk.gs",
-   "possibleDuplicateOf": [
-    "git-cheat-sheet"
-   ]
+   "url": "http://git.jk.gs"
   },
   {
    "id": "git-cheat-sheet-extended",
@@ -239142,10 +238572,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet",
-   "possibleDuplicateOf": [
-    "git-cheat-sheet"
-   ]
+   "url": "https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet"
   },
   {
    "id": "git-cheat-sheet-82a2b3",
@@ -239172,10 +238599,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://web.archive.org/web/20230816231123/https://programmingwithmosh.com/wp-content/uploads/2020/09/Git-Cheat-Sheet.pdf",
-   "possibleDuplicateOf": [
-    "git-cheat-sheet"
-   ]
+   "url": "https://web.archive.org/web/20230816231123/https://programmingwithmosh.com/wp-content/uploads/2020/09/Git-Cheat-Sheet.pdf"
   },
   {
    "id": "git-cheat-sheet-c5ae41",
@@ -239200,10 +238624,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.geeksforgeeks.org/git/git-cheat-sheet",
-   "possibleDuplicateOf": [
-    "git-cheat-sheet"
-   ]
+   "url": "https://www.geeksforgeeks.org/git/git-cheat-sheet"
   },
   {
    "id": "git-cheat-sheet-654c2c",
@@ -239231,10 +238652,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://learn.webterm.app/en/cheatsheet/git",
-   "possibleDuplicateOf": [
-    "git-cheat-sheet"
-   ]
+   "url": "https://learn.webterm.app/en/cheatsheet/git"
   },
   {
    "id": "git-cheat-sheet-id",
@@ -239554,10 +238972,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://cheatsheetseries.owasp.org/cheatsheets/GraphQL_Cheat_Sheet.html",
-   "possibleDuplicateOf": [
-    "graphql-cheat-sheet"
-   ]
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/GraphQL_Cheat_Sheet.html"
   },
   {
    "id": "graphql-cheat-sheet-94964f",
@@ -239585,10 +239000,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://simplecheatsheet.com/tag/graphql-cheat-sheet",
-   "possibleDuplicateOf": [
-    "graphql-cheat-sheet"
-   ]
+   "url": "https://simplecheatsheet.com/tag/graphql-cheat-sheet"
   },
   {
    "id": "graphql-cheatsheet",
@@ -240490,10 +239902,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://vim.rtorr.com",
-   "possibleDuplicateOf": [
-    "vim-cheat-sheet"
-   ]
+   "url": "https://vim.rtorr.com"
   },
   {
    "id": "vim-cheat-sheet-9c169d",
@@ -240521,10 +239930,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://learn.webterm.app/en/cheatsheet/vim",
-   "possibleDuplicateOf": [
-    "vim-cheat-sheet"
-   ]
+   "url": "https://learn.webterm.app/en/cheatsheet/vim"
   },
   {
    "id": "vim-cheatsheet",
@@ -240633,10 +240039,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://code.visualstudio.com/shortcuts/keyboard-shortcuts-linux.pdf",
-   "possibleDuplicateOf": [
-    "visual-studio-code-the-essentials"
-   ]
+   "url": "https://code.visualstudio.com/shortcuts/keyboard-shortcuts-linux.pdf"
   },
   {
    "id": "visual-studio-code-keyboard-shortcuts-for-macos",
@@ -240663,10 +240066,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://code.visualstudio.com/shortcuts/keyboard-shortcuts-macos.pdf",
-   "possibleDuplicateOf": [
-    "visual-studio-code-the-essentials"
-   ]
+   "url": "https://code.visualstudio.com/shortcuts/keyboard-shortcuts-macos.pdf"
   },
   {
    "id": "visual-studio-code-keyboard-shortcuts-for-windows",
@@ -240693,10 +240093,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf",
-   "possibleDuplicateOf": [
-    "visual-studio-code-the-essentials"
-   ]
+   "url": "https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf"
   },
   {
    "id": "vscheatsheet",
@@ -240858,10 +240255,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.edureka.co/blog/cheatsheets/java-cheat-sheet",
-   "possibleDuplicateOf": [
-    "java-cheat-sheet"
-   ]
+   "url": "https://www.edureka.co/blog/cheatsheets/java-cheat-sheet"
   },
   {
    "id": "java-cheatsheet",
@@ -241291,10 +240685,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.geeksforgeeks.org/jquery-cheat-sheet-a-basic-guide-to-jquery",
-   "possibleDuplicateOf": [
-    "jquery-cheat-sheet"
-   ]
+   "url": "https://www.geeksforgeeks.org/jquery-cheat-sheet-a-basic-guide-to-jquery"
   },
   {
    "id": "jquery-cheatsheet",
@@ -242431,9 +241822,6 @@
    "url": "https://websitesetup.org/php-cheat-sheet/",
    "altUrls": [
     "https://websitesetup.org/wp-content/uploads/2020/09/PHP-Cheat-Sheet.pdf"
-   ],
-   "possibleDuplicateOf": [
-    "php-cheat-sheet"
    ]
   },
   {
@@ -242459,10 +241847,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://overapi.com/php",
-   "possibleDuplicateOf": [
-    "php-cheat-sheet"
-   ]
+   "url": "https://overapi.com/php"
   },
   {
    "id": "php-cheat-sheet-2021-edition",
@@ -242489,10 +241874,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.quickstart.com/blog/php-cheat-sheet/",
-   "possibleDuplicateOf": [
-    "php-cheat-sheet"
-   ]
+   "url": "https://www.quickstart.com/blog/php-cheat-sheet/"
   },
   {
    "id": "powershell-7-0-quick-references",
@@ -242825,10 +242207,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://websitesetup.org/python-cheat-sheet/",
-   "possibleDuplicateOf": [
-    "python-cheat-sheet"
-   ]
+   "url": "https://websitesetup.org/python-cheat-sheet/"
   },
   {
    "id": "python-cheat-sheet-fac089",
@@ -242855,10 +242234,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.pythoncheatsheet.org",
-   "possibleDuplicateOf": [
-    "python-cheat-sheet"
-   ]
+   "url": "https://www.pythoncheatsheet.org"
   },
   {
    "id": "python-cheat-sheet-5a5f2a",
@@ -242885,10 +242261,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://overapi.com/python",
-   "possibleDuplicateOf": [
-    "python-cheat-sheet"
-   ]
+   "url": "https://overapi.com/python"
   },
   {
    "id": "python-cheat-sheet-fa5cdf",
@@ -242916,10 +242289,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://zerotomastery.io/cheatsheets/python-cheat-sheet/",
-   "possibleDuplicateOf": [
-    "python-cheat-sheet"
-   ]
+   "url": "https://zerotomastery.io/cheatsheets/python-cheat-sheet/"
   },
   {
    "id": "python-cheat-sheet-3da3af",
@@ -242946,10 +242316,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.cheatgrid.com/programming-languages/0004-python-cheat-sheet",
-   "possibleDuplicateOf": [
-    "python-cheat-sheet"
-   ]
+   "url": "https://www.cheatgrid.com/programming-languages/0004-python-cheat-sheet"
   },
   {
    "id": "python-cheat-sheet-2025",
@@ -242976,10 +242343,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.geeksforgeeks.org/python-cheat-sheet",
-   "possibleDuplicateOf": [
-    "python-cheat-sheet"
-   ]
+   "url": "https://www.geeksforgeeks.org/python-cheat-sheet"
   },
   {
    "id": "python-crash-course-cheatsheet",
@@ -243033,10 +242397,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://ehmatthes.github.io/pcc_2e/cheat_sheets/cheat_sheets/",
-   "possibleDuplicateOf": [
-    "python-crash-course-cheatsheet"
-   ]
+   "url": "https://ehmatthes.github.io/pcc_2e/cheat_sheets/cheat_sheets/"
   },
   {
    "id": "python-crash-course-cheatsheet-3rd-edition",
@@ -243063,10 +242424,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://ehmatthes.github.io/pcc_3e/cheat_sheets/",
-   "possibleDuplicateOf": [
-    "python-crash-course-cheatsheet"
-   ]
+   "url": "https://ehmatthes.github.io/pcc_3e/cheat_sheets/"
   },
   {
    "id": "python-data-wrangling-with-pandas",
@@ -243121,10 +242479,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.datacamp.com/cheat-sheet/python-for-data-science-a-cheat-sheet-for-beginners",
-   "possibleDuplicateOf": [
-    "python-for-data-science-hands-on-projects"
-   ]
+   "url": "https://www.datacamp.com/cheat-sheet/python-for-data-science-a-cheat-sheet-for-beginners"
   },
   {
    "id": "python-for-data-science-matplotlib-cheat-sheet",
@@ -243151,10 +242506,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://media.datacamp.com/legacy/image/upload/v1676360378/Marketing/Blog/Matplotlib_Cheat_Sheet.pdf",
-   "possibleDuplicateOf": [
-    "python-for-data-science-hands-on-projects"
-   ]
+   "url": "https://media.datacamp.com/legacy/image/upload/v1676360378/Marketing/Blog/Matplotlib_Cheat_Sheet.pdf"
   },
   {
    "id": "python-regex-cheatsheet",
@@ -243458,10 +242810,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://cheatsheetshero.com/user/all/391-fastapi-cheat-sheet.pdf",
-   "possibleDuplicateOf": [
-    "fastapi-cheat-sheet"
-   ]
+   "url": "https://cheatsheetshero.com/user/all/391-fastapi-cheat-sheet.pdf"
   },
   {
    "id": "flask-cheat-sheet",
@@ -243659,10 +243008,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://media.datacamp.com/legacy/image/upload/v1676302204/Marketing/Blog/Pandas_Cheat_Sheet.pdf",
-   "possibleDuplicateOf": [
-    "python-for-data-science-hands-on-projects"
-   ]
+   "url": "https://media.datacamp.com/legacy/image/upload/v1676302204/Marketing/Blog/Pandas_Cheat_Sheet.pdf"
   },
   {
    "id": "pyspark-cheat-sheet",
@@ -243718,10 +243064,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.datacamp.com/cheat-sheet/pyspark-cheat-sheet-spark-in-python",
-   "possibleDuplicateOf": [
-    "pyspark-cheat-sheet"
-   ]
+   "url": "https://www.datacamp.com/cheat-sheet/pyspark-cheat-sheet-spark-in-python"
   },
   {
    "id": "deep-learning-with-pytorch-cheat-sheet",
@@ -244443,10 +243786,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://learn.webterm.app/en/cheatsheet/linux",
-   "possibleDuplicateOf": [
-    "linux-commands-cheat-sheet"
-   ]
+   "url": "https://learn.webterm.app/en/cheatsheet/linux"
   },
   {
    "id": "solidity-cheat-sheet",
@@ -244500,10 +243840,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://zerotomastery.io/cheatsheets/solidity-cheat-sheet/",
-   "possibleDuplicateOf": [
-    "solidity-cheat-sheet"
-   ]
+   "url": "https://zerotomastery.io/cheatsheets/solidity-cheat-sheet/"
   },
   {
    "id": "solidity-cheatsheet-and-best-practices",
@@ -244713,10 +244050,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://zerotomastery.io/cheatsheets/sql-cheat-sheet/",
-   "possibleDuplicateOf": [
-    "sql-cheat-sheet"
-   ]
+   "url": "https://zerotomastery.io/cheatsheets/sql-cheat-sheet/"
   },
   {
    "id": "sql-cheat-sheet-155987",
@@ -244743,10 +244077,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.cheatgrid.com/databases/0293-sql-cheat-sheet",
-   "possibleDuplicateOf": [
-    "sql-cheat-sheet"
-   ]
+   "url": "https://www.cheatgrid.com/databases/0293-sql-cheat-sheet"
   },
   {
    "id": "sql-cheat-sheet-by-tomi-mester",
@@ -244773,10 +244104,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://data36.com/wp-content/uploads/2018/12/sql-cheat-sheet-for-data-scientists-by-tomi-mester.pdf",
-   "possibleDuplicateOf": [
-    "sql-cheat-sheet"
-   ]
+   "url": "https://data36.com/wp-content/uploads/2018/12/sql-cheat-sheet-for-data-scientists-by-tomi-mester.pdf"
   },
   {
    "id": "sql-cheatsheet",
@@ -244963,10 +244291,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://zerotomastery.io/cheatsheets/terraform-cheat-sheet/",
-   "possibleDuplicateOf": [
-    "terraform-cheat-sheet"
-   ]
+   "url": "https://zerotomastery.io/cheatsheets/terraform-cheat-sheet/"
   },
   {
    "id": "terraform-cheatsheet",
@@ -245047,10 +244372,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://zerotomastery.io/cheatsheets/typescript-cheat-sheet/",
-   "possibleDuplicateOf": [
-    "typescript-cheat-sheet"
-   ]
+   "url": "https://zerotomastery.io/cheatsheets/typescript-cheat-sheet/"
   },
   {
    "id": "typescript-cheat-sheet-5b57a7",
@@ -245077,10 +244399,7 @@
     "path": "more/free-programming-cheatsheets.md",
     "commit": "3cf259b"
    },
-   "url": "https://www.cheatgrid.com/programming-languages/0076-typescript-cheat-sheet",
-   "possibleDuplicateOf": [
-    "typescript-cheat-sheet"
-   ]
+   "url": "https://www.cheatgrid.com/programming-languages/0076-typescript-cheat-sheet"
   },
   {
    "id": "typescript-cheatsheet",
@@ -247261,10 +246580,7 @@
     "path": "more/free-programming-interactive-tutorials-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://web.dev/learn/css/",
-   "possibleDuplicateOf": [
-    "learn-css"
-   ]
+   "url": "https://web.dev/learn/css/"
   },
   {
    "id": "learn-html-css-interactively",
@@ -248069,10 +247385,7 @@
     "path": "more/free-programming-interactive-tutorials-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://code-basics.com/languages/javascript",
-   "possibleDuplicateOf": [
-    "learn-javascript"
-   ]
+   "url": "https://code-basics.com/languages/javascript"
   },
   {
    "id": "learn-knockout-js",
@@ -249587,10 +248900,7 @@
     "path": "more/free-programming-interactive-tutorials-en.md",
     "commit": "3cf259b"
    },
-   "url": "https://runestone.academy/ns/books/published/thinkcspy/index.html",
-   "possibleDuplicateOf": [
-    "how-to-think-like-a-computer-scientist"
-   ]
+   "url": "https://runestone.academy/ns/books/published/thinkcspy/index.html"
   },
   {
    "id": "learn-python-ad3647",
@@ -249671,9 +248981,6 @@
     "commit": "3cf259b"
    },
    "url": "https://www.freecodecamp.org/learn/machine-learning-with-python",
-   "possibleDuplicateOf": [
-    "machine-learning-with-python"
-   ],
    "alsoFrom": [
     {
      "name": "freeCodeCamp/freeCodeCamp",
@@ -251261,10 +250568,7 @@
     "commit": "3cf259b"
    },
    "url": "https://cryptozombies.io/ru",
-   "language": "ru",
-   "possibleDuplicateOf": [
-    "cryptozombies-io"
-   ]
+   "language": "ru"
   },
   {
    "id": "resource-d52fcd",
@@ -266098,10 +265402,7 @@
     "commit": "3cf259b"
    },
    "url": "http://www.uhu.es/publicaciones/?q=libros&code=1252",
-   "language": "es",
-   "possibleDuplicateOf": [
-    "deep-learning"
-   ]
+   "language": "es"
   },
   {
    "id": "libro-online-de-iaar",
@@ -271874,10 +271175,7 @@
     "commit": "3cf259b"
    },
    "url": "https://fi.wikibooks.org/wiki/OpenGL",
-   "language": "fi",
-   "possibleDuplicateOf": [
-    "opengl"
-   ]
+   "language": "fi"
   },
   {
    "id": "resource-c0072b",
@@ -275359,10 +274657,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.learnhindituts.com/php",
-   "language": "hi",
-   "possibleDuplicateOf": [
-    "php-tutorials-in-hindi"
-   ]
+   "language": "hi"
   },
   {
    "id": "python-tutorial-in-hindi-full-python-course-hindi",
@@ -276695,10 +275990,7 @@
     "commit": "3cf259b"
    },
    "url": "https://git-scm.com/book/id/",
-   "language": "id",
-   "possibleDuplicateOf": [
-    "pro-git"
-   ]
+   "language": "id"
   },
   {
    "id": "tutorial-belajar-git-dan-github-untuk-pemula",
@@ -277974,10 +277266,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.malasngoding.com/belajar-php-dasar-pengenalan-dan-kegunaan-php/",
-   "language": "id",
-   "possibleDuplicateOf": [
-    "belajar-php-dasar"
-   ]
+   "language": "id"
   },
   {
    "id": "membuat-bot-telegram-dengan-php",
@@ -279558,10 +278847,7 @@
     "commit": "3cf259b"
    },
    "url": "https://web.archive.org/web/20180920221053/http://www.itis.pr.it/~dsacco/itis/Olimpiadi-informatica/Libri-di-testo/LinguaggioC-R&K.pdf",
-   "language": "it",
-   "possibleDuplicateOf": [
-    "linguaggio-c-corso-completo"
-   ]
+   "language": "it"
   },
   {
    "id": "tricky-c",
@@ -279700,10 +278986,7 @@
     "commit": "3cf259b"
    },
    "url": "http://dbdmg.polito.it/wordpress/teaching/basi-di-dati/",
-   "language": "it",
-   "possibleDuplicateOf": [
-    "basi-di-dati"
-   ]
+   "language": "it"
   },
   {
    "id": "la-progettazione-dei-database-relazionali",
@@ -283384,10 +282667,7 @@
     "commit": "3cf259b"
    },
    "url": "https://linuxjf.osdn.jp/JFdocs/Bash-Prog-Intro-HOWTO.html",
-   "language": "ja",
-   "possibleDuplicateOf": [
-    "bash-programming-2000"
-   ]
+   "language": "ja"
   },
   {
    "id": "bash-c6ed38",
@@ -293355,10 +292635,7 @@
     "commit": "3cf259b"
    },
    "url": "http://pl.phptherightway.com",
-   "language": "pl",
-   "possibleDuplicateOf": [
-    "php-the-right-way"
-   ]
+   "language": "pl"
   },
   {
    "id": "przewodnik-po-yii-2-0",
@@ -293941,10 +293218,7 @@
     "commit": "3cf259b"
    },
    "url": "https://github.com/bylearn/VS-Code-Produtividade-Infinita",
-   "language": "pt-BR",
-   "possibleDuplicateOf": [
-    "visual-studio-code-the-essentials"
-   ]
+   "language": "pt-BR"
   },
   {
    "id": "algoritmos-e-estruturas-de-dados-1",
@@ -294231,10 +293505,7 @@
     "commit": "3cf259b"
    },
    "url": "https://mentebinaria.gitbook.io/assembly-x86/",
-   "language": "pt-BR",
-   "possibleDuplicateOf": [
-    "assembly-x86"
-   ]
+   "language": "pt-BR"
   },
   {
    "id": "linguagem-assembly-introducao-ao-padrao-intel-8086",
@@ -294318,10 +293589,7 @@
     "commit": "3cf259b"
    },
    "url": "https://educapes.capes.gov.br/bitstream/capes/564494/2/FASCICULO_Introducao_Banco_Dados_30_08.pdf",
-   "language": "pt-BR",
-   "possibleDuplicateOf": [
-    "introducao-a-banco-de-dados"
-   ]
+   "language": "pt-BR"
   },
   {
    "id": "programacao-de-computadores-para-iniciantes-com-small-basic",
@@ -296059,10 +295327,7 @@
     "commit": "3cf259b"
    },
    "url": "https://www.dca.fee.unicamp.br/cursos/PooJava/Aulas/poojava.pdf",
-   "language": "pt-BR",
-   "possibleDuplicateOf": [
-    "programacao-orientada-a-objetos"
-   ]
+   "language": "pt-BR"
   },
   {
    "id": "eloquente-javascript",
@@ -298697,10 +297962,7 @@
    "altUrls": [
     "http://do1.dr-chuck.com/pythonlearn/PT_br/pythonlearn.epub"
    ],
-   "language": "pt-PT",
-   "possibleDuplicateOf": [
-    "python-para-todos"
-   ]
+   "language": "pt-PT"
   },
   {
    "id": "ajax-750529",
@@ -300240,10 +299502,7 @@
     "commit": "3cf259b"
    },
    "url": "https://github.com/andrew--r/the-little-book-on-coffeescript",
-   "language": "ru",
-   "possibleDuplicateOf": [
-    "the-little-book-on-coffeescript"
-   ]
+   "language": "ru"
   },
   {
    "id": "elasticsearch-f736cc",
@@ -302274,10 +301533,7 @@
     "commit": "3cf259b"
    },
    "url": "https://metanit.com/java/kotlin",
-   "language": "ru",
-   "possibleDuplicateOf": [
-    "kotlin-8688f3"
-   ]
+   "language": "ru"
   },
   {
    "id": "resource-fc9a65",
@@ -308761,10 +308017,7 @@
     "commit": "3cf259b"
    },
    "url": "https://github.com/flyhigher139/Git-Cheat-Sheet",
-   "language": "zh",
-   "possibleDuplicateOf": [
-    "git-cheat-sheet"
-   ]
+   "language": "zh"
   },
   {
    "id": "git-flow",
@@ -326517,10 +325770,7 @@
     "path": "readme.md",
     "commit": "bc98e51"
    },
-   "url": "https://github.com/terryum/awesome-deep-learning-papers#readme",
-   "possibleDuplicateOf": [
-    "papers-awesome-list"
-   ]
+   "url": "https://github.com/terryum/awesome-deep-learning-papers#readme"
   },
   {
    "id": "deep-vision-awesome-list",
