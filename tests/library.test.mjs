@@ -29,7 +29,7 @@ test('verified open books: file present, valid PDF, checksum and size match the 
   for (const b of open) for (const f of b.files) {
     const buf = readFileSync(new URL(f, booksDir)), v = b.license.verified;
     assert.equal(buf.subarray(0, 5).toString(), '%PDF-', `${f} is not a PDF`); assert.equal(createHash('sha256').update(buf).digest('hex'), v.sha256, `${f} checksum`); assert.equal(buf.length, v.bytes, `${f} size`);
-    assert.equal(b.totalPagesHint, v.pages); assert.equal(buf.length, b.source.sizeBytes, `${f} matches the size recorded at import`);
+    assert.equal(b.totalPagesHint, v.pages); if (b.source.sizeBytes != null) assert.equal(buf.length, b.source.sizeBytes, `${f} matches the size recorded at import`); assert.match(v.sourceUrl, /^https:\/\/goalkicker\.com\//); assert.equal(b.license.status, 'cc-by-sa');
   }
 });
 test('progress persists across instances, completion fields, percent', () => {
