@@ -1,5 +1,5 @@
 // Learning Dashboard: zero-dependency server. Reads tracks from LEARNING_DIR (default ~/learning); each track is a folder with MISSION.md,
-// optional lessons/*.html and learning-records/*.md. Progress lives in the browser (localStorage), nothing is written to disk. Lesson code references open in the read-only /code/<root>/<path> viewer (roots from env).
+// optional lessons/*.html and learning-records/*.md. Lesson progress is stored by the server in learning/progress/lessons.json (browser localStorage is only a cache). Lesson code references open in the read-only /code/<root>/<path> viewer (roots from env).
 import { createServer } from 'node:http';
 import { readdirSync, readFileSync, existsSync, statSync, realpathSync } from 'node:fs';
 import { join, extname, resolve, sep } from 'node:path';
@@ -7,10 +7,11 @@ import { homedir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { createCareer } from './career.mjs';
 import { createLibrary } from './library.mjs';
+import { createProgress } from './progress.mjs';
 import { createManager } from './manager.mjs';
 
 const ROOT = resolve(fileURLToPath(import.meta.url), '..', '..');
-const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.md': 'text/markdown; charset=utf-8', '.json': 'application/json' };
+const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.md': 'text/markdown; charset=utf-8', '.json': 'application/json', '.mjs': 'text/javascript' };
 const LESSON_THEME = { dark: '<style>:root{color-scheme:dark;--ink:#fff;--bg:#1a1a19;--line:#302f2d;--accent:#3987e5}</style>', light: '<style>:root{color-scheme:light;--ink:#0b0b0b;--bg:#fcfcfb;--line:#e1e0d9;--accent:#1f65b8}</style>' };
 const SAFE = /^[\w.-]+$/;
 
@@ -35,7 +36,7 @@ export function loadTracks(base) {
 const BLOCKED = /(^|\/)(\.git|node_modules|\.env(?!\.(?:example|sample)(?:\/|$))[^/]*|[^/]*\.(pem|key|p12)|[^/]*(secret|credential)[^/]*)(\/|$)/i;
 const codePage = (name, text) => `<!doctype html><meta charset="utf-8"><title>${name}</title><style>body{margin:0;font:13px/1.5 ui-monospace,Menlo,monospace;background:#fcfcfb;color:#0b0b0b}@media(prefers-color-scheme:dark){body{background:#1a1a19;color:#fff}}h1{font:600 14px system-ui;margin:0;padding:10px 16px;border-bottom:1px solid #8884;position:sticky;top:0;background:inherit}pre{margin:0;padding:8px 0}pre span{display:block;padding:0 16px 0 64px;position:relative;white-space:pre-wrap}pre span::before{content:attr(data-n);position:absolute;left:0;width:48px;text-align:right;opacity:.5}pre span:target{background:#3987e54d}</style><h1>${name}</h1><pre>${text.split('\n').map((l, i) => `<span id="L${i + 1}" data-n="${i + 1}">${l.replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c])) || ' '}</span>`).join('')}</pre>`;
 
-export function createApp(base, { codeRoots = {}, career = null, library = null, trustedOrigins = [], manager = null } = {}) {
+export function createApp(base, { codeRoots = {}, career = null, library = null, progress = null, trustedOrigins = [], manager = null } = {}) {
   return createServer((req, res) => {
     const send = (code, body, type = 'application/json', extra = {}) => { res.writeHead(code, { 'content-type': type, 'x-content-type-options': 'nosniff', ...extra }); res.end(body); };
     const url = new URL(req.url, 'http://x');
@@ -53,17 +54,19 @@ export function createApp(base, { codeRoots = {}, career = null, library = null,
       career.handle(req, res, url, send, body).catch((e) => send(500, JSON.stringify({ error: e.message })));
       return;
     }
-    if (library && url.pathname.startsWith('/api/library')) { // reading library: catalog + durable progress; writes only from this app's own pages
+    const local = (library && url.pathname.startsWith('/api/library') && library) || (progress && url.pathname.startsWith('/api/progress/') && progress); // durable stores; writes only from this app's own pages
+    if (local) {
       const origin = req.headers.origin;
-      if (req.method !== 'GET' && origin && origin !== `http://${req.headers.host}`) return send(403, '{"error":"forbidden origin"}');
-      const body = () => new Promise((ok, no) => { let b = ''; req.on('data', (c) => { b += c; if (b.length > 2e6) { no(new Error('body too large')); req.destroy(); } }); req.on('end', () => { try { ok(JSON.parse(b || '{}')); } catch { no(new Error('invalid JSON')); } }); });
-      library.handle(req, res, url, send, body).catch((e) => send(400, JSON.stringify({ error: e.message })));
+      if (req.method !== 'GET' && (origin ? origin !== `http://${req.headers.host}` : req.headers['sec-fetch-site'] === 'cross-site')) return send(403, '{"error":"forbidden origin"}');
+      const body = () => new Promise((ok, no) => { let b = ''; req.on('data', (c) => { b += c; if (b.length > 2e6) { no(Object.assign(new Error('body too large'), { code: 413 })); req.destroy(); } }); req.on('end', () => { try { ok(JSON.parse(b || '{}')); } catch { no(Object.assign(new Error('invalid JSON'), { code: 400 })); } }); });
+      body.raw = (max) => new Promise((ok, no) => { const parts = []; let n = 0; req.on('data', (c) => { n += c.length; if (n > max) { no(Object.assign(new Error('file is too large (200 MB max)'), { code: 413 })); req.destroy(); } else parts.push(c); }); req.on('end', () => ok(Buffer.concat(parts))); req.on('error', no); });
+      local.handle(req, res, url, send, body).catch((e) => send(e.code || 400, JSON.stringify({ error: e.message })));
       return;
     }
     if (req.method !== 'GET') return send(405, '{"error":"method not allowed"}');
     if (url.pathname === '/api/tracks') return send(200, JSON.stringify(loadTracks(base)));
     const lf = library && url.pathname.match(/^\/library\/file\/([\w-]+)$/); // private local copy, opened read-only in the browser's viewer
-    if (lf) { const f = library.file(lf[1]); if (!f) return send(404, '{"error":"not available locally"}'); return send(200, readFileSync(f.path), f.type, { 'content-disposition': 'inline' }); }
+    if (lf) { const f = library.file(lf[1]); if (!f) return send(404, '{"error":"not available locally"}'); return send(200, readFileSync(f.path), f.type, { 'content-disposition': 'inline', 'cache-control': 'no-store' }); }
     const c = url.pathname.match(/^\/code\/([\w-]+)\/(.+)$/);
     if (c) {
       let rel, root = codeRoots[c[1]], p;
@@ -86,6 +89,6 @@ export function createApp(base, { codeRoots = {}, career = null, library = null,
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const jobsUrl = process.env.JOBS_URL || 'http://127.0.0.1:8787', port = Number(process.env.PORT || 4178), base = process.env.LEARNING_DIR || join(homedir(), 'learning');
-  createApp(base, { manager: createManager({ id: 'learning', port }), library: createLibrary({ dir: process.env.LEARNING_LIBRARY_DIR || join(ROOT, 'learning') }), career: createCareer({ stateDir: process.env.LEARNING_STATE_DIR || join(homedir(), '.learning-dashboard'), skillMapPath: join(ROOT, 'config', 'skill-map.json'), jobsUrl, getTracks: () => loadTracks(base) }), trustedOrigins: [jobsUrl], codeRoots: { 'qa-dashboard': process.env.QA_DASHBOARD_DIR || join(homedir(), 'Documents/repos/qa-dashboard') } }).listen(port, '127.0.0.1', () => console.log(`Learning Dashboard on http://127.0.0.1:${port} (content: ${base})`));
+  const jobsUrl = process.env.JOBS_URL || 'http://127.0.0.1:8787', port = Number(process.env.PORT || 4178), base = process.env.LEARNING_DIR || join(homedir(), 'learning'), libDir = process.env.LEARNING_LIBRARY_DIR || join(ROOT, 'learning');
+  createApp(base, { manager: createManager({ id: 'learning', port }), library: createLibrary({ dir: libDir }), progress: createProgress({ dir: libDir }), career: createCareer({ stateDir: process.env.LEARNING_STATE_DIR || join(homedir(), '.learning-dashboard'), skillMapPath: join(ROOT, 'config', 'skill-map.json'), jobsUrl, getTracks: () => loadTracks(base) }), trustedOrigins: [jobsUrl], codeRoots: { 'qa-dashboard': process.env.QA_DASHBOARD_DIR || join(homedir(), 'Documents/repos/qa-dashboard') } }).listen(port, '127.0.0.1', () => console.log(`Learning Dashboard on http://127.0.0.1:${port} (content: ${base})`));
 }

@@ -95,6 +95,8 @@ test('dashboard: totals, search, filters, external link, and progress survives r
     await page.getByLabel('Search library').fill(ext.title.slice(0, 25)); assert.match(await page.locator('p.sub', { hasText: 'resources' }).first().innerText(), /of \d+ resources/);
     await page.getByRole('link', { name: ext.title, exact: true }).first().click();
     await page.getByRole('heading', { name: ext.title }).waitFor();
+    assert.equal(await page.locator('main a[href^="http"]:visible').count(), 0);                                     // no external links or URLs in the default view
+    await page.getByText('About this resource').click();                                                           // source links live in the About panel, not the main view
     assert.equal(await page.getByRole('link', { name: 'Open link' }).getAttribute('href'), ext.url);                 // external resource opens its link
     await page.getByLabel('Reading status').selectOption('reading'); await page.getByLabel('Current page').fill('7'); await page.getByLabel('Personal notes').fill('kept');
     await page.getByRole('button', { name: 'Save progress' }).click(); await page.getByText('Saved').waitFor();
@@ -113,6 +115,6 @@ test('#overview shows library totals of unique resources', { skip: existsSync(PW
   try {
     const page = await browser.newPage(); await page.goto(`http://127.0.0.1:${srv.address().port}/#overview`);
     const box = page.locator('#overview-library'); await box.waitFor();
-    assert.equal(await box.locator('.card .n').first().innerText(), String(books.length)); assert.match(await box.innerText(), /In progress[\s\S]*Completed/);
+    assert.equal(await box.locator('.card .n').first().innerText(), String(books.length)); assert.match(await box.innerText(), /Currently reading[\s\S]*Books completed/);
   } finally { await browser.close(); srv.closeAllConnections(); srv.close(); }
 });

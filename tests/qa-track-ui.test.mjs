@@ -7,6 +7,7 @@ import { mkdtempSync, mkdirSync, readFileSync, existsSync } from 'node:fs';
 import { tmpdir, homedir } from 'node:os';
 import { join } from 'node:path';
 import { createApp, loadTracks } from '../src/server.mjs';
+import { createProgress } from '../src/progress.mjs';
 import { buildQaTrack } from '../scripts/build-qa-track.mjs';
 
 const SRC = process.env.QA_PORTAL_SRC || join(homedir(), 'Documents/repos/chartswapDocs/agents/qa-dashboard-learning-resources.html');
@@ -19,7 +20,7 @@ test('QA track matches its source portal and its journey works', { skip: skip &&
   const html = readFileSync(SRC, 'utf8'), PD = JSON.parse(html.match(/<script id="pdata" type="application\/json">([\s\S]*?)<\/script>/)[1]);
   const content = mkdtempSync(join(tmpdir(), 'qa-c-')); mkdirSync(join(content, 'qa-dashboard', 'lessons'), { recursive: true });
   buildQaTrack(SRC, join(content, 'qa-dashboard'));
-  const srv = createApp(content, { codeRoots: { 'qa-dashboard': QA } }).listen(0), base = `http://127.0.0.1:${srv.address().port}`;
+  const srv = createApp(content, { codeRoots: { 'qa-dashboard': QA }, progress: createProgress({ dir: mkdtempSync(join(tmpdir(), 'qa-p-')) }) }).listen(0), base = `http://127.0.0.1:${srv.address().port}`;
   const browser = await chromium.launch();
   after(async () => { await browser.close(); srv.closeAllConnections(); srv.close(); });
   const [track] = loadTracks(content);

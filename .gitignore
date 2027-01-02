@@ -7,3 +7,7 @@ learning/library/books/*
 
 # Importer fetch cache (resumable, regenerable)
 learning/library/.import-cache/
+
+# Progress safety copies made by the server (the progress JSON files themselves are committed manually by the user)
+learning/progress/*.bak
+learning/progress/*.pre-migration-*.json

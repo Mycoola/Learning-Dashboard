@@ -13,6 +13,13 @@ Nav: **Learning Library** (`#library`, `#library/<bookId>`). Code: `src/library.
 - Duplicates: the PDF and EPUB of Bonaccorso's ML Algorithms 2nd ed. are one entry with two files. Building Microservices 1st/2nd ed. are distinct editions.
 - `Hands-on-data-science.pdf` title/author were inferred from the filename; edit the catalog if wrong.
 
+## Reading, import and lesson progress
+- **Reader**: `#read/<bookId>` (`public/reader.js`). PDFs render with pdf.js (vendored unmodified in `public/vendor/pdfjs/`, Apache-2.0, not an npm dependency); `.md`/`.txt` render as paged text. Page, zoom, fit, full screen, PDF search, bookmarks (named, editable), page notes and book notes. Progress saves to `learning/progress/library.json` through the revision-checked API; the indicator says "Saved" only after the server confirms, and a second tab that is out of date gets an error instead of overwriting.
+- **Import your own copy** (book details page, shown when the file is missing): PDF, Markdown or text, 200 MB max, validated by content (PDF signature / valid UTF-8). Stored in `learning/library/books/` under the catalog file name or `<id>.<ext>`; an existing copy is never overwritten. Nothing is downloaded by the dashboard.
+- **Lesson progress** is stored in `learning/progress/lessons.json` (completed lessons with timestamps, interactive-lesson state, history). Writes are single-key operations, so several tabs cannot clobber each other. The browser keeps only a cache.
+- **One-time migration**: if the browser holds lesson progress the repository does not, the Overview shows "Save browser progress to the repository". It is merge-only and idempotent, makes a `lessons.pre-migration-<time>.json` recovery copy, verifies the result, and never deletes browser data.
+- **Git**: `library.json` and `lessons.json` are personal state you commit when you want a checkpoint (on a second machine, merge by hand or use Export/Import progress; both files are plain JSON). `*.bak`, `lessons.pre-migration-*.json`, temp files and `books/*` are gitignored; back up `learning/progress/` and `learning/library/books/` yourself.
+
 ## Storage and recovery
 Writes are atomic (temp file + rename), keep one `.bak`, and need the revision the client last saw (a stale tab gets 409 instead of overwriting). A corrupt progress file is never overwritten (requests fail until fixed).
 - Browser cleared / different browser: nothing to restore; data is in the repo file.
