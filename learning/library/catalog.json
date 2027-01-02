@@ -232,11 +232,19 @@
    "files": [
     "AlgorithmsNotesForProfessionals.pdf"
    ],
-   "totalPagesHint": null,
+   "totalPagesHint": 257,
    "license": {
-    "status": "cc-by-sa-claimed",
-    "redistributable": false,
-    "note": "Book carries its own CC BY-SA notice; verify before redistributing."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/AlgorithmsBook/",
+     "evidence": "The publisher page and the book itself (page 6) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "3be3411580aa81bbc341d632de81081db50f3ed040481d194223e54e6d50f260",
+     "bytes": 2753940,
+     "pages": 257
+    }
    },
    "source": {
     "name": "iamindian/References_Books",
@@ -652,11 +660,19 @@
    "files": [
     "CSharpNotesForProfessionals.pdf"
    ],
-   "totalPagesHint": null,
+   "totalPagesHint": 808,
    "license": {
-    "status": "cc-by-sa-claimed",
-    "redistributable": false,
-    "note": "Book carries its own CC BY-SA notice; verify before redistributing."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/CSharpBook/",
+     "evidence": "The publisher page and the book itself (page 24) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "2b793af721886499deae29827b5b6423e263d80c1be1c786dc595af183d90b09",
+     "bytes": 6120243,
+     "pages": 808
+    }
    },
    "source": {
     "name": "iamindian/References_Books",
@@ -1005,11 +1021,19 @@
    "files": [
     "EntityFrameworkNotesForProfessionals.pdf"
    ],
-   "totalPagesHint": null,
+   "totalPagesHint": 94,
    "license": {
-    "status": "cc-by-sa-claimed",
-    "redistributable": false,
-    "note": "Book carries its own CC BY-SA notice; verify before redistributing."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/EntityFrameworkBook/",
+     "evidence": "The publisher page and the book itself (page 5) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "80f8fbd5f57d4680375c6917ad7903a83108abdb8ddca0bf7601bec08000b32f",
+     "bytes": 1549006,
+     "pages": 94
+    }
    },
    "source": {
     "name": "iamindian/References_Books",
@@ -1329,11 +1353,19 @@
    "files": [
     "MicrosoftSQLServerNotesForProfessionals.pdf"
    ],
-   "totalPagesHint": null,
+   "totalPagesHint": 286,
    "license": {
-    "status": "cc-by-sa-claimed",
-    "redistributable": false,
-    "note": "Book carries its own CC BY-SA notice; verify before redistributing."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/MicrosoftSQLServerBook/",
+     "evidence": "The publisher page and the book itself (page 14) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "a9530c9cd8a48181aa941b3b104f65515e8ac825b6d6a4e04d6d173e71cd7637",
+     "bytes": 2770847,
+     "pages": 286
+    }
    },
    "source": {
     "name": "iamindian/References_Books",
@@ -1509,11 +1541,19 @@
    "files": [
     "PostgreSQLNotesForProfessionals.pdf"
    ],
-   "totalPagesHint": null,
+   "totalPagesHint": 74,
    "license": {
-    "status": "cc-by-sa-claimed",
-    "redistributable": false,
-    "note": "Book carries its own CC BY-SA notice; verify before redistributing."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/PostgreSQLBook/",
+     "evidence": "The publisher page and the book itself (page 5) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "26017fcee330a8a9d4371555a5f160afcfd8bdabc136c01be75745bbd4a886d2",
+     "bytes": 960146,
+     "pages": 74
+    }
    },
    "source": {
     "name": "iamindian/References_Books",
@@ -1593,11 +1633,19 @@
    "files": [
     "PythonNotesForProfessionals.pdf"
    ],
-   "totalPagesHint": null,
+   "totalPagesHint": 856,
    "license": {
-    "status": "cc-by-sa-claimed",
-    "redistributable": false,
-    "note": "Book carries its own CC BY-SA notice; verify before redistributing."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/PythonBook/",
+     "evidence": "The publisher page and the book itself (page 26) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "f5e2868ad977858fa0fa3eb123282f15a06f6eb4dd2b7c3a883e1dd1e138f61f",
+     "bytes": 6361425,
+     "pages": 856
+    }
    },
    "source": {
     "name": "iamindian/References_Books",

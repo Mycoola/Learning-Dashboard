@@ -9,7 +9,8 @@ Nav: **Learning Library** (`#library`, `#library/<bookId>`). Code: `src/library.
 - Env: `LEARNING_LIBRARY_DIR` overrides `learning/`.
 
 ## Import decisions
-- Licensing: all entries `redistributable: false`. Four "Notes for Professionals" titles are flagged `cc-by-sa-claimed` (verify in the book). No PDFs were copied.
+- Licensing: all entries are `redistributable: false` except the six goalkicker.com "Notes for Professionals" books (Python, Algorithms, C#, Entity Framework, Microsoft SQL Server, PostgreSQL). Their files are committed in `learning/library/books/` because the publisher page and the book itself state "Text content is released under Creative Commons BY-SA" (images may belong to others); the evidence, official source URL, sha256, size and page count are in each entry's `license.verified`. Commercial titles (O'Reilly, Manning, Pearson...) are never downloaded or committed: add your own copy with *Import my copy*.
+- To make another book redistributable: verify the license at the official source, store the file, record `license.redistributable: true` + `license.verified` (`sourceUrl`, `evidence`, `sha256`, `bytes`, `pages`), add a `!` line to `.gitignore`. `npm run check:library` and `npm test` reject `redistributable: true` without it.
 - Duplicates: the PDF and EPUB of Bonaccorso's ML Algorithms 2nd ed. are one entry with two files. Building Microservices 1st/2nd ed. are distinct editions.
 - `Hands-on-data-science.pdf` title/author were inferred from the filename; edit the catalog if wrong.
 
@@ -39,7 +40,7 @@ Add an entry to `catalog.json` (unique `id`, `files`), run `npm test`, then opti
 - Link check: `node scripts/check-links.mjs` (resumable, `learning/library/link-status.json`). `dead` links show as "Unavailable"; `blocked`/`error` (bot-blocking, timeouts) stay "External link".
 
 ## Availability and licensing states
-Local (private file present) · External link · Unavailable (link dead) · Catalog entry only. "License review" = link-only or unverified-copyright entries. Nothing is `redistributable`; no book files or third-party share links (e.g. Baidu pan) are stored. `forthespada/CS-Books` is imported by title only for that reason.
+Local (private file present) · External link · Unavailable (link dead) · Catalog entry only. "License review" = link-only or unverified-copyright entries. Only the six verified CC BY-SA books above are `redistributable`; no other book files or third-party share links (e.g. Baidu pan) are stored. `forthespada/CS-Books` is imported by title only for that reason.
 
 ## Review queue, provisional entries
 `node scripts/resolve-review.mjs --apply` judges each `review-queue.json` item (`src/review-judge.mjs`: title/main title, author surnames, edition, ISBN) and records `evidence`, `recommendation`, `confidence`. Only high-confidence cases get a `decision` (same author + title + edition = `merge`; generic title with one different named author each = `separate`). Everything else stays pending: the importer keeps the candidate as its own entry flagged `possibleDuplicateOf` (shown on its detail page) and `docs/REVIEW-REPORT.md` lists it with a recommendation. Decide an item by setting `decision` (`merge`/`separate`) and re-running `node scripts/import-github.mjs --apply`: `separate` clears the flag, `merge` folds the entry into the canonical record as attribution, but is refused while the flagged entry has reading progress. `--accept-separate` bulk-accepts the "probably different books" recommendations.

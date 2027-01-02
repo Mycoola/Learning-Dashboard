@@ -4,21 +4,33 @@ import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, existsSync, cpSync
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { execSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { createLibrary } from '../src/library.mjs';
+import { licenseOk } from '../src/catalog-import.mjs';
 import { createApp } from '../src/server.mjs';
 
 const real = JSON.parse(readFileSync(new URL('../learning/library/catalog.json', import.meta.url), 'utf8')).books;
 const mk = () => { const dir = mkdtempSync(join(tmpdir(), 'lib-')); mkdirSync(join(dir, 'library', 'books'), { recursive: true }); cpSync(new URL('../learning/library/catalog.json', import.meta.url), join(dir, 'library', 'catalog.json')); return dir; };
 const id = real[0].id, rec = (o = {}) => ({ status: 'reading', currentPage: 10, totalPages: 200, notes: 'n', bookmarks: [{ page: 5, label: 'x' }], ...o });
 
-test('catalog: unique ids and files, required metadata, none marked redistributable', () => {
+test('catalog: unique ids and files, required metadata, redistributable only with a verified license', () => {
   assert.equal(new Set(real.map((b) => b.id)).size, real.length);
   const files = real.flatMap((b) => b.files); assert.equal(new Set(files).size, files.length);
-  for (const b of real) { assert.ok(b.title && b.category && b.source.url && b.license.status); assert.equal(b.license.redistributable, false); }
+  for (const b of real) { assert.ok(b.title && b.category && b.source.url && b.license.status); assert.ok(licenseOk(b), `${b.id}: redistributable without a verified license`); }
 });
-test('no book files are tracked by git', () => {
-  const tracked = execSync('git ls-files -co --exclude-standard learning/library/books', { encoding: 'utf8' }).trim().split('\n').filter(Boolean);
-  assert.deepEqual(tracked, ['learning/library/books/.gitkeep']);
+// Only books whose license was verified are committed: each must be a catalog entry with a checksum-matching, openable PDF, and nothing else may be tracked.
+const open = real.filter((b) => b.license.redistributable === true), booksDir = new URL('../learning/library/books/', import.meta.url);
+test('no book files are tracked by git except verified redistributable ones', () => {
+  const tracked = execSync('git ls-files -co --exclude-standard learning/library/books', { encoding: 'utf8' }).trim().split('\n').filter(Boolean).filter((f) => !f.endsWith('.gitkeep'));
+  assert.deepEqual(tracked.sort(), open.flatMap((b) => b.files.map((f) => `learning/library/books/${f}`)).sort());
+});
+test('verified open books: file present, valid PDF, checksum and size match the recorded verification', () => {
+  assert.ok(open.length >= 1);
+  for (const b of open) for (const f of b.files) {
+    const buf = readFileSync(new URL(f, booksDir)), v = b.license.verified;
+    assert.equal(buf.subarray(0, 5).toString(), '%PDF-', `${f} is not a PDF`); assert.equal(createHash('sha256').update(buf).digest('hex'), v.sha256, `${f} checksum`); assert.equal(buf.length, v.bytes, `${f} size`);
+    assert.equal(b.totalPagesHint, v.pages); assert.equal(buf.length, b.source.sizeBytes, `${f} matches the size recorded at import`);
+  }
 });
 test('progress persists across instances, completion fields, percent', () => {
   const dir = mk(), a = createLibrary({ dir }); a.put(id, rec(), 0);

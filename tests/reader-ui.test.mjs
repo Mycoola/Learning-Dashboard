@@ -56,7 +56,7 @@ test('reader: import, open, navigate, zoom, search, bookmarks, notes, resume, re
     // import a real PDF, then it can be read
     await page.goto(`${app.url()}/#library/py-notes`); await page.getByRole('heading', { name: 'Python Notes' }).waitFor();
     await page.getByLabel('Choose your copy of this book').setInputFiles({ name: 'my.pdf', mimeType: 'application/pdf', buffer: makePdf(5) });
-    await page.getByRole('link', { name: 'Start reading' }).click(); await page.getByLabel('Page number').waitFor();
+    await page.getByRole('link', { name: 'Read Book' }).click(); await page.getByLabel('Page number').waitFor();
     await page.getByText('of 5').waitFor(); assert.equal(await page.getByLabel('Page number').inputValue(), '1');
     await page.waitForFunction(() => document.querySelector('canvas').width > 300);
     await page.getByText('Saved', { exact: true }).waitFor();                                                      // opening starts the book

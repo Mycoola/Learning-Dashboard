@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, existsSync, cpSync } from 'node:fs';
 import { tmpdir, homedir } from 'node:os';
 import { join } from 'node:path';
-import { titleKey, editionOf, canonUrl, parseMarkdown, candidatesFromTree, makeCategorizer, mergeCandidates } from '../src/catalog-import.mjs';
+import { licenseOk, titleKey, editionOf, canonUrl, parseMarkdown, candidatesFromTree, makeCategorizer, mergeCandidates } from '../src/catalog-import.mjs';
 import { createLibrary } from '../src/library.mjs';
 import { createApp } from '../src/server.mjs';
 
@@ -61,10 +61,10 @@ test('parsers: markdown links, table rows, plain lists, tree files; badges, anch
 });
 
 // ---- committed catalog invariants ----
-test('catalog: ids unique, categories canonical, one record per canonical URL, nothing redistributable, all attributed', () => {
+test('catalog: ids unique, categories canonical, one record per canonical URL, redistributable only with verified license, all attributed', () => {
   assert.equal(new Set(books.map((b) => b.id)).size, books.length);
   const names = new Set(categorizer.names); assert.equal(names.size, cats.length);
-  for (const b of books) { assert.ok(names.has(b.category), `non-canonical category ${b.category}`); assert.ok(b.source && b.source.name && b.source.url && b.license.status); assert.equal(b.license.redistributable, false); assert.match(b.id, /^[\w-]+$/); }
+  for (const b of books) { assert.ok(names.has(b.category), `non-canonical category ${b.category}`); assert.ok(b.source && b.source.name && b.source.url && b.license.status); assert.ok(licenseOk(b), `${b.id}: redistributable without verified license`); assert.match(b.id, /^[\w-]+$/); }
   const seen = new Map(); for (const b of books) for (const u of [b.url, ...(b.altUrls || [])].filter(Boolean)) { const k = canonUrl(u); assert.ok(!seen.has(k) || seen.get(k) === b.id, `URL ${u} on ${b.id} and ${seen.get(k)}`); seen.set(k, b.id); }
   const sigs = new Map(); for (const b of books.filter((x) => !x.versionOf)) { const k = `${titleKey(b.title)}|${editionOf(b.title)}|${(b.author || '').toLowerCase()}`; assert.ok(!sigs.has(k) || !b.author, `duplicate title+author+edition: ${b.id} / ${sigs.get(k)}`); sigs.set(k, b.id); }
 });

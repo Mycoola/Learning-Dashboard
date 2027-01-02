@@ -71,7 +71,7 @@ test('detail page: archive link, language, possible duplicate, other editions, e
     await page.goto(`${url}/#library/dup-b`); await page.getByText(/Possible duplicate under review of/).waitFor(); await page.getByRole('link', { name: 'Kafka Guide' }).first().click(); await page.getByRole('heading', { name: 'Kafka Guide' }).waitFor(); assert.match(page.url(), /#library\/dup-a$/);
     await page.goto(`${url}/#library/ed2`); await page.getByText('Other editions:').waitFor(); await page.getByRole('link', { name: 'Versioned Book (1st ed.)' }).click(); await page.getByRole('heading', { name: 'Versioned Book (1st ed.)' }).waitFor();
     await page.goto(`${url}/#library/linked`); await page.getByRole('heading', { name: 'Linked Resource' }).waitFor(); await page.getByText('About this resource').click(); assert.equal(await page.getByRole('link', { name: 'Open link' }).getAttribute('href'), 'https://ok.example/linked'); assert.match(await page.locator('#about-resource dd', { hasText: 'o/list' }).first().innerText(), /o\/list/); assert.match(await page.locator('#about-resource dd', { hasText: 'p/other' }).innerText(), /p\/other/);
-    await page.goto(`${url}/#library/local-book`); await page.getByRole('link', { name: 'Start reading' }).waitFor();
+    await page.goto(`${url}/#library/local-book`); await page.getByRole('link', { name: 'Read Book' }).waitFor();
     await page.goto(`${url}/#library/does-not-exist`); await page.getByRole('heading', { name: 'Not found' }).waitFor();
   });
 });
