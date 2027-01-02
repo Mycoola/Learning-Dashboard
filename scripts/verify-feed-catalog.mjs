@@ -14,7 +14,7 @@ for (const c of cat.collections) {
   c.feeds = c.feeds.filter((f) => {
     const r = res.get(f.url); if (!r.ok) { bad++; console.log(`FAIL  ${f.url}  ${r.reason}`); return false; }
     const x = r.feed; Object.assign(f, { title: x.title, siteUrl: x.siteUrl, description: x.description, lang: x.lang || 'en', latest: x.latest });
-    if (x.latest && Date.now() - Date.parse(x.latest) > 2 * YEAR) console.log(`STALE ${f.url}  last item ${x.latest.slice(0, 10)}`);
+    if (x.latest && Date.now() - Date.parse(x.latest) > 2 * YEAR) { console.log(`STALE ${f.url}  last item ${x.latest.slice(0, 10)} (dropped)`); return false; }
     return true;
   });
 }
