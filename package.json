@@ -10,6 +10,7 @@
   "check:library": "node scripts/check-library.mjs",
   "check:import": "node scripts/import-github.mjs --check",
   "check:commit": "node scripts/check-commit-msg.mjs",
+  "verify:live": "node scripts/verify-live.mjs",
   "review:plan": "node scripts/resolve-review.mjs",
   "import:plan": "node scripts/import-github.mjs"
  },
