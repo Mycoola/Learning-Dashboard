@@ -9,9 +9,9 @@
   <div id="content">
     <header id="top"><button id="side-toggle" aria-controls="side" aria-expanded="false" aria-label="Toggle navigation">&#9776;</button>
       <nav aria-label="Breadcrumb" id="crumbs"></nav><span class="spacer"></span>
-      <input id="q" type="search" placeholder="Filter lessons…" aria-label="Filter lessons" autocomplete="off"></header>
+      <input id="q" type="search" placeholder="Filter lessons…" aria-label="Filter lessons" autocomplete="off"><span id="restart-host"></span></header>
     <main id="main" tabindex="-1"></main>
   </div>
 </div>
 <div id="toast" class="fam-toast" role="status" aria-live="polite" hidden></div>
-<script src="/career.js"></script><script src="/library.js"></script><script src="/app.js"></script></body></html>
+<script src="/career.js"></script><script src="/library.js"></script><script src="/app.js"></script><script src="/restart.js"></script><script>DashboardRestart.mount(document.getElementById("restart-host"))</script></body></html>
