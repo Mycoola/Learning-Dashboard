@@ -63,7 +63,7 @@ export function parseFeed(text, feedUrl = '') {
   if (!ch) throw new Error('not a feed: no channel');
   let site = '';
   if (kind === 'atom') { const ls = els(ch).filter((k) => k.name === 'link'), l = ls.find((x) => !x.attrs.rel || x.attrs.rel === 'alternate'); site = absUrl(l && l.attrs.href, feedUrl); } else site = absUrl(val(ch, 'link'), feedUrl);
-  const feed = { title: plain(val(ch, 'title')), siteUrl: site, items: [] };
+  const feed = { title: plain(val(ch, 'title')), siteUrl: site, description: plain(val(ch, 'description', 'subtitle', 'tagline')).slice(0, 300), lang: (plain(val(ch, 'language', 'dc:language')) || (kind === 'atom' && root.attrs['xml:lang']) || '').slice(0, 12), items: [] };
   for (const it of items.slice(0, 500)) {
     let link = '', body = '', summary = '', author = '';
     if (kind === 'atom') {

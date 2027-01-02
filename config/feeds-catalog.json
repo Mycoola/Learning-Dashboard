@@ -1,0 +1,857 @@
+{
+ "note": "Curated starter directory. Run `node scripts/verify-feed-catalog.mjs --write` to re-verify every URL (fetch + parse) and drop dead ones.",
+ "verified": "2027-01-02",
+ "collections": [
+  {
+   "id": "salesforce-development",
+   "title": "Salesforce Development",
+   "description": "Official and community sources for building on the Salesforce platform.",
+   "topics": [
+    "Salesforce",
+    "Development"
+   ],
+   "feeds": [
+    {
+     "url": "https://developer.salesforce.com/blogs/feed",
+     "title": "Salesforce Developers Blog",
+     "siteUrl": "https://developer.salesforce.com/blogs",
+     "description": "Elevating developer skills and connecting with the Salesforce Developers community",
+     "lang": "en-US",
+     "latest": "2026-12-29T03:05:17.000Z"
+    },
+    {
+     "url": "https://www.salesforceben.com/feed/",
+     "title": "Salesforce Ben",
+     "siteUrl": "https://www.salesforceben.com/",
+     "description": "Salesforce News, Features & Certifications",
+     "lang": "en-GB",
+     "latest": "2026-12-23T09:04:22.000Z"
+    },
+    {
+     "url": "https://engineering.salesforce.com/feed/",
+     "title": "Salesforce Engineering Blog",
+     "siteUrl": "https://engineering.salesforce.com/",
+     "description": "See what's happening beyond the cloud.",
+     "lang": "en-US",
+     "latest": "2026-12-30T18:57:06.000Z"
+    },
+    {
+     "url": "https://unofficialsf.com/feed/",
+     "title": "UnofficialSF",
+     "siteUrl": "https://unofficialsf.com/",
+     "description": "Useful Resources about Salesforce Flow, Next Best Action, and More",
+     "lang": "en-US",
+     "latest": "2026-10-09T10:52:52.000Z"
+    },
+    {
+     "url": "https://www.salesforce.com/blog/feed/",
+     "title": "Salesforce",
+     "siteUrl": "https://www.salesforce.com/blog/",
+     "description": "Learn how to get ahead of trends and supercharge professional relationships",
+     "lang": "en-US",
+     "latest": "2026-12-30T15:05:30.000Z"
+    },
+    {
+     "url": "https://salesforcedevops.net/index.php/feed/",
+     "title": "SalesforceDevops.net",
+     "siteUrl": "https://salesforcedevops.net/",
+     "description": "Elevating Salesforce Devops with Insights and Innovation",
+     "lang": "en-US",
+     "latest": "2026-12-27T23:05:51.000Z"
+    }
+   ]
+  },
+  {
+   "id": "apex-lightning",
+   "title": "Apex and Lightning",
+   "description": "Apex, Lightning Web Components and platform engineering.",
+   "topics": [
+    "Salesforce",
+    "Apex",
+    "Lightning"
+   ],
+   "feeds": [
+    {
+     "url": "https://developer.salesforce.com/blogs/feed",
+     "title": "Salesforce Developers Blog",
+     "siteUrl": "https://developer.salesforce.com/blogs",
+     "description": "Elevating developer skills and connecting with the Salesforce Developers community",
+     "lang": "en-US",
+     "latest": "2026-12-29T03:05:17.000Z"
+    },
+    {
+     "url": "https://www.jitendrazaa.com/blog/feed/",
+     "title": "Jitendra Zaa",
+     "siteUrl": "https://www.jitendrazaa.com/blog",
+     "description": "AI, Salesforce, ServiceNow & Enterprise Tech Guides",
+     "lang": "en",
+     "latest": "2026-10-12T22:18:00.000Z"
+    },
+    {
+     "url": "https://andyinthecloud.com/feed/",
+     "title": "Andy in the Cloud",
+     "siteUrl": "https://andyinthecloud.com/",
+     "description": "From BBC Basic to Force.com and beyond...",
+     "lang": "en-US",
+     "latest": "2026-09-30T23:18:42.000Z"
+    },
+    {
+     "url": "https://salesforcecodex.com/feed/",
+     "title": "SalesforceCodex",
+     "siteUrl": "https://salesforcecodex.com/",
+     "description": "Learn Lightning, Einstein, Apex, API, Agentic AI, Community Portal",
+     "lang": "en-US",
+     "latest": "2026-12-25T12:17:54.000Z"
+    },
+    {
+     "url": "https://github.com/forcedotcom/salesforcedx-vscode/releases.atom",
+     "title": "Release notes from salesforcedx-vscode",
+     "siteUrl": "https://github.com/forcedotcom/salesforcedx-vscode/releases",
+     "description": "",
+     "lang": "en-US",
+     "latest": "2027-01-01T04:13:05.000Z"
+    }
+   ]
+  },
+  {
+   "id": "agentic-ai",
+   "title": "Agentic AI",
+   "description": "Agents, tool use and LLM engineering.",
+   "topics": [
+    "AI",
+    "Agents",
+    "LLM"
+   ],
+   "feeds": [
+    {
+     "url": "https://simonwillison.net/atom/everything/",
+     "title": "Simon Willison's Weblog",
+     "siteUrl": "http://simonwillison.net/",
+     "description": "",
+     "lang": "en-us",
+     "latest": "2027-01-01T23:58:18.000Z"
+    },
+    {
+     "url": "https://www.langchain.com/blog/rss.xml",
+     "title": "LangChain Blog",
+     "siteUrl": "https://www.langchain.com/",
+     "description": "Thought leadership, news, tutorials, and case studies on agent engineering.",
+     "lang": "en",
+     "latest": "2026-12-31T00:55:54.000Z"
+    },
+    {
+     "url": "https://huggingface.co/blog/feed.xml",
+     "title": "Hugging Face - Blog",
+     "siteUrl": "https://huggingface.co/blog",
+     "description": "The Hugging Face blog",
+     "lang": "en-US",
+     "latest": "2026-12-31T00:00:00.000Z"
+    },
+    {
+     "url": "https://lilianweng.github.io/index.xml",
+     "title": "Lil'Log",
+     "siteUrl": "https://lilianweng.github.io/",
+     "description": "Recent content on Lil'Log",
+     "lang": "en-us",
+     "latest": "2026-07-04T00:00:00.000Z"
+    },
+    {
+     "url": "https://www.latent.space/feed",
+     "title": "Latent Space",
+     "siteUrl": "https://latent.space/",
+     "description": "Everything from Latent Space: articles, AI News briefings and podcast episodes.",
+     "lang": "en",
+     "latest": "2027-01-01T02:03:22.000Z"
+    },
+    {
+     "url": "https://openai.com/news/rss.xml",
+     "title": "OpenAI News",
+     "siteUrl": "https://openai.com/news",
+     "description": "The OpenAI blog",
+     "lang": "en-US",
+     "latest": "2026-12-23T00:00:00.000Z"
+    },
+    {
+     "url": "https://deepmind.google/blog/rss.xml",
+     "title": "Google DeepMind News",
+     "siteUrl": "https://deepmind.google/blog/",
+     "description": "Read the latest articles and stories from DeepMind and find out more about our latest breakthroughs in cutting-edge AI research.",
+     "lang": "en",
+     "latest": "2026-12-27T14:50:31.000Z"
+    },
+    {
+     "url": "https://importai.substack.com/feed",
+     "title": "Import AI",
+     "siteUrl": "https://importai.substack.com/",
+     "description": "Import AI is a weekly newsletter about artificial intelligence based on detailed analysis of cutting-edge research.",
+     "lang": "en",
+     "latest": "2026-12-07T14:02:45.000Z"
+    }
+   ]
+  },
+  {
+   "id": "claude-code",
+   "title": "Claude Code",
+   "description": "Claude Code releases and Claude-focused writing.",
+   "topics": [
+    "AI",
+    "Claude",
+    "Agents"
+   ],
+   "feeds": [
+    {
+     "url": "https://github.com/anthropics/claude-code/releases.atom",
+     "title": "Release notes from claude-code",
+     "siteUrl": "https://github.com/anthropics/claude-code/releases",
+     "description": "",
+     "lang": "en-US",
+     "latest": "2026-12-24T03:55:01.000Z"
+    },
+    {
+     "url": "https://simonwillison.net/tags/claude-code.atom",
+     "title": "Simon Willison's Weblog: claude-code",
+     "siteUrl": "http://simonwillison.net/",
+     "description": "",
+     "lang": "en-us",
+     "latest": "2026-12-07T21:46:56.000Z"
+    },
+    {
+     "url": "https://simonwillison.net/tags/anthropic.atom",
+     "title": "Simon Willison's Weblog: anthropic",
+     "siteUrl": "http://simonwillison.net/",
+     "description": "",
+     "lang": "en-us",
+     "latest": "2027-01-01T23:58:18.000Z"
+    },
+    {
+     "url": "https://github.com/anthropics/anthropic-sdk-python/releases.atom",
+     "title": "Release notes from anthropic-sdk-python",
+     "siteUrl": "https://github.com/anthropics/anthropic-sdk-python/releases",
+     "description": "",
+     "lang": "en-US",
+     "latest": "2026-12-22T18:33:11.000Z"
+    },
+    {
+     "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases.atom",
+     "title": "Release notes from anthropic-sdk-typescript",
+     "siteUrl": "https://github.com/anthropics/anthropic-sdk-typescript/releases",
+     "description": "",
+     "lang": "en-US",
+     "latest": "2026-12-22T18:33:13.000Z"
+    },
+    {
+     "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/releases.atom",
+     "title": "Release notes from modelcontextprotocol",
+     "siteUrl": "https://github.com/modelcontextprotocol/modelcontextprotocol/releases",
+     "description": "",
+     "lang": "en-US",
+     "latest": "2026-07-28T16:48:26.000Z"
+    }
+   ]
+  },
+  {
+   "id": "python",
+   "title": "Python",
+   "description": "Language news, tutorials and community.",
+   "topics": [
+    "Python",
+    "Programming"
+   ],
+   "feeds": [
+    {
+     "url": "https://realpython.com/atom.xml",
+     "title": "Real Python",
+     "siteUrl": "https://realpython.com/",
+     "description": "",
+     "lang": "en",
+     "latest": "2027-01-01T14:00:00.000Z"
+    },
+    {
+     "url": "https://planetpython.org/rss20.xml",
+     "title": "Planet Python",
+     "siteUrl": "http://planetpython.org/",
+     "description": "Planet Python - http://planetpython.org/",
+     "lang": "en",
+     "latest": "2027-01-01T21:47:16.000Z"
+    },
+    {
+     "url": "https://blog.python.org/rss.xml",
+     "title": "Python Insider",
+     "siteUrl": "https://blog.python.org/",
+     "description": "The official blog of the Python core development team.",
+     "lang": "en",
+     "latest": "2026-12-27T00:00:00.000Z"
+    },
+    {
+     "url": "https://pycoders.com/feed",
+     "title": "PyCoder’s Weekly",
+     "siteUrl": "https://pycoders.com/",
+     "description": "",
+     "lang": "en",
+     "latest": "2026-12-29T19:30:00.000Z"
+    },
+    {
+     "url": "https://talkpython.fm/episodes/rss",
+     "title": "Talk Python To Me",
+     "siteUrl": "https://talkpython.fm/",
+     "description": "Talk Python to Me is a weekly podcast for Python developers, data scientists, and AI builders, hosted by developer and entrepreneur Michael Kennedy. We dive deep into the packages, tools, and people shaping Python, from web development and data science to AI and LLMs. If you're new to Python, you'll",
+     "lang": "en-us",
+     "latest": "2026-12-30T21:46:50.000Z"
+    },
+    {
+     "url": "https://github.com/python/cpython/tags.atom",
+     "title": "Tags from cpython",
+     "siteUrl": "https://github.com/python/cpython/releases",
+     "description": "",
+     "lang": "en-US",
+     "latest": "2026-12-15T16:16:01.000Z"
+    },
+    {
+     "url": "https://simonwillison.net/tags/python.atom",
+     "title": "Simon Willison's Weblog: python",
+     "siteUrl": "http://simonwillison.net/",
+     "description": "",
+     "lang": "en-us",
+     "latest": "2026-12-31T23:47:39.000Z"
+    },
+    {
+     "url": "https://www.python.org/downloads/feed.rss",
+     "title": "Python Releases",
+     "siteUrl": "https://www.python.org/downloads/",
+     "description": "Latest Python releases from Python.org",
+     "lang": "en-us",
+     "latest": "2026-12-15T17:56:27.000Z"
+    },
+    {
+     "url": "https://peps.python.org/peps.rss",
+     "title": "Newest Python PEPs",
+     "siteUrl": "https://peps.python.org/",
+     "description": "Newest Python Enhancement Proposals (PEPs): Information on new language features and some meta-information like release procedure and schedules.",
+     "lang": "en",
+     "latest": "2026-12-31T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "machine-learning",
+   "title": "Machine Learning",
+   "description": "Research blogs and practical ML.",
+   "topics": [
+    "Machine Learning",
+    "AI",
+    "Research"
+   ],
+   "feeds": [
+    {
+     "url": "https://research.google/blog/rss/",
+     "title": "The latest research from Google",
+     "siteUrl": "https://research.google/blog/",
+     "description": "",
+     "lang": "en-us",
+     "latest": "2026-12-23T15:21:00.000Z"
+    },
+    {
+     "url": "https://bair.berkeley.edu/blog/feed.xml",
+     "title": "The Berkeley Artificial Intelligence Research Blog",
+     "siteUrl": "https://bair.berkeley.edu/blog/",
+     "description": "The BAIR Blog",
+     "lang": "en-us",
+     "latest": "2026-12-21T21:30:00.000Z"
+    },
+    {
+     "url": "https://towardsdatascience.com/feed",
+     "title": "Towards Data Science",
+     "siteUrl": "https://towardsdatascience.com/",
+     "description": "Publish AI, ML & data-science insights to a global community of data professionals.",
+     "lang": "en-US",
+     "latest": "2027-01-01T12:00:00.000Z"
+    },
+    {
+     "url": "https://machinelearningmastery.com/feed/",
+     "title": "MachineLearningMastery.com",
+     "siteUrl": "https://machinelearningmastery.com/",
+     "description": "Making developers awesome at machine learning",
+     "lang": "en",
+     "latest": "2026-12-31T13:00:00.000Z"
+    },
+    {
+     "url": "https://rss.arxiv.org/rss/cs.LG",
+     "title": "cs.LG updates on arXiv.org",
+     "siteUrl": "http://rss.arxiv.org/rss/cs.LG",
+     "description": "cs.LG updates on the arXiv.org e-print archive.",
+     "lang": "en-us",
+     "latest": "2027-01-01T05:00:00.000Z"
+    },
+    {
+     "url": "https://magazine.sebastianraschka.com/feed",
+     "title": "Ahead of AI",
+     "siteUrl": "https://magazine.sebastianraschka.com/",
+     "description": "I write Ahead of AI to help you keep up with machine learning research. I focus on large language models, picking out the developments I think are worth your time and explaining them in enough depth for you to use the ideas in your own work.",
+     "lang": "en",
+     "latest": "2026-12-31T12:06:14.000Z"
+    },
+    {
+     "url": "https://huggingface.co/blog/feed.xml",
+     "title": "Hugging Face - Blog",
+     "siteUrl": "https://huggingface.co/blog",
+     "description": "The Hugging Face blog",
+     "lang": "en-US",
+     "latest": "2026-12-31T00:00:00.000Z"
+    },
+    {
+     "url": "https://lilianweng.github.io/index.xml",
+     "title": "Lil'Log",
+     "siteUrl": "https://lilianweng.github.io/",
+     "description": "Recent content on Lil'Log",
+     "lang": "en-us",
+     "latest": "2026-07-04T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "data-science",
+   "title": "Data Science",
+   "description": "Analytics, statistics and data tooling.",
+   "topics": [
+    "Data Science",
+    "Analytics"
+   ],
+   "feeds": [
+    {
+     "url": "https://www.kdnuggets.com/feed",
+     "title": "KDnuggets",
+     "siteUrl": "https://www.kdnuggets.com/",
+     "description": "Data Science, Machine Learning, AI & Analytics",
+     "lang": "en",
+     "latest": "2026-12-31T13:00:00.000Z"
+    },
+    {
+     "url": "https://towardsdatascience.com/feed",
+     "title": "Towards Data Science",
+     "siteUrl": "https://towardsdatascience.com/",
+     "description": "Publish AI, ML & data-science insights to a global community of data professionals.",
+     "lang": "en-US",
+     "latest": "2027-01-01T12:00:00.000Z"
+    },
+    {
+     "url": "https://www.analyticsvidhya.com/feed/",
+     "title": "Analytics Vidhya",
+     "siteUrl": "https://www.analyticsvidhya.com/",
+     "description": "Learn everything about Analytics",
+     "lang": "en-US",
+     "latest": "2027-01-01T13:55:30.000Z"
+    },
+    {
+     "url": "https://flowingdata.com/feed",
+     "title": "FlowingData",
+     "siteUrl": "https://flowingdata.com/",
+     "description": "Strength in Numbers",
+     "lang": "en-US",
+     "latest": "2026-12-31T12:20:30.000Z"
+    },
+    {
+     "url": "https://github.com/pandas-dev/pandas/releases.atom",
+     "title": "Release notes from pandas",
+     "siteUrl": "https://github.com/pandas-dev/pandas/releases",
+     "description": "",
+     "lang": "en-US",
+     "latest": "2026-11-30T18:03:38.000Z"
+    },
+    {
+     "url": "https://rss.arxiv.org/rss/stat.ML",
+     "title": "stat.ML updates on arXiv.org",
+     "siteUrl": "http://rss.arxiv.org/rss/stat.ML",
+     "description": "stat.ML updates on the arXiv.org e-print archive.",
+     "lang": "en-us",
+     "latest": "2027-01-01T05:00:00.000Z"
+    },
+    {
+     "url": "https://simonwillison.net/tags/datasette.atom",
+     "title": "Simon Willison's Weblog: datasette",
+     "siteUrl": "http://simonwillison.net/",
+     "description": "",
+     "lang": "en-us",
+     "latest": "2026-12-29T20:24:35.000Z"
+    }
+   ]
+  },
+  {
+   "id": "git-github",
+   "title": "Git and GitHub",
+   "description": "Version control, GitHub platform news and workflows.",
+   "topics": [
+    "Git",
+    "GitHub",
+    "DevOps"
+   ],
+   "feeds": [
+    {
+     "url": "https://github.blog/feed/",
+     "title": "The GitHub Blog",
+     "siteUrl": "https://blog.github.com/",
+     "description": "Updates, ideas, and inspiration from GitHub to help developers build and design software.",
+     "lang": "en-US",
+     "latest": "2026-12-30T16:00:00.000Z"
+    },
+    {
+     "url": "https://github.blog/changelog/feed/",
+     "title": "GitHub Changelog",
+     "siteUrl": "https://blog.github.com/changelog/",
+     "description": "Updates, ideas, and inspiration from GitHub to help developers build and design software.",
+     "lang": "en-US",
+     "latest": "2026-12-26T20:43:11.000Z"
+    },
+    {
+     "url": "https://github.com/git/git/tags.atom",
+     "title": "Tags from git",
+     "siteUrl": "https://github.com/git/git/releases",
+     "description": "",
+     "lang": "en-US",
+     "latest": "2026-12-21T14:03:33.000Z"
+    },
+    {
+     "url": "https://about.gitlab.com/atom.xml",
+     "title": "GitLab",
+     "siteUrl": "https://about.gitlab.com/blog",
+     "description": "GitLab Blog RSS feed",
+     "lang": "en",
+     "latest": "2026-12-22T00:00:00.000Z"
+    },
+    {
+     "url": "https://git.github.io/feed.xml",
+     "title": "Git Rev News",
+     "siteUrl": "https://git.github.io/rev_news/",
+     "description": "Git Rev News",
+     "lang": "en-US",
+     "latest": "2026-11-30T11:06:51.000Z"
+    },
+    {
+     "url": "https://github.com/cli/cli/releases.atom",
+     "title": "Release notes from cli",
+     "siteUrl": "https://github.com/cli/cli/releases",
+     "description": "",
+     "lang": "en-US",
+     "latest": "2026-12-16T22:02:55.000Z"
+    }
+   ]
+  },
+  {
+   "id": "devops",
+   "title": "DevOps",
+   "description": "CI/CD, containers, infrastructure and reliability.",
+   "topics": [
+    "DevOps",
+    "Infrastructure"
+   ],
+   "feeds": [
+    {
+     "url": "https://devops.com/feed/",
+     "title": "devops.com",
+     "siteUrl": "https://devops.com/",
+     "description": "Where the world meets DevOps",
+     "lang": "en-US",
+     "latest": "2027-01-01T18:00:00.000Z"
+    },
+    {
+     "url": "https://thenewstack.io/feed/",
+     "title": "The New Stack",
+     "siteUrl": "https://thenewstack.io/",
+     "description": "",
+     "lang": "en-US",
+     "latest": "2027-01-01T18:18:05.000Z"
+    },
+    {
+     "url": "https://kubernetes.io/feed.xml",
+     "title": "Kubernetes Blog",
+     "siteUrl": "https://kubernetes.io/",
+     "description": "The Kubernetes blog is used by the project to communicate new features, community reports, and any news that might be relevant to the Kubernetes community.",
+     "lang": "en",
+     "latest": "2026-12-31T18:30:00.000Z"
+    },
+    {
+     "url": "https://www.cncf.io/feed/",
+     "title": "Cloud Native Computing Foundation",
+     "siteUrl": "https://www.cncf.io/",
+     "description": "",
+     "lang": "en-US",
+     "latest": "2026-12-30T21:45:28.000Z"
+    },
+    {
+     "url": "https://www.docker.com/blog/feed/",
+     "title": "Docker",
+     "siteUrl": "https://www.docker.com/",
+     "description": "",
+     "lang": "en-US",
+     "latest": "2026-12-30T16:00:00.000Z"
+    },
+    {
+     "url": "https://www.hashicorp.com/blog/feed.xml",
+     "title": "HashiCorp Blog",
+     "siteUrl": "https://hashicorp.com/blog",
+     "description": "The latest news and announcements about HashiCorp, our products, and our ecosystem, as well as voices from across our community.",
+     "lang": "en",
+     "latest": "2026-12-11T14:00:00.000Z"
+    },
+    {
+     "url": "https://github.blog/changelog/feed/",
+     "title": "GitHub Changelog",
+     "siteUrl": "https://blog.github.com/changelog/",
+     "description": "Updates, ideas, and inspiration from GitHub to help developers build and design software.",
+     "lang": "en-US",
+     "latest": "2026-12-26T20:43:11.000Z"
+    },
+    {
+     "url": "https://www.lastweekinaws.com/feed/",
+     "title": "Last Week in AWS",
+     "siteUrl": "https://www.lastweekinaws.com/",
+     "description": "AWS News Sprinkled With Snark",
+     "lang": "en-US",
+     "latest": "2026-12-07T15:15:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "aws",
+   "title": "AWS",
+   "description": "Amazon Web Services announcements and architecture.",
+   "topics": [
+    "AWS",
+    "Cloud"
+   ],
+   "feeds": [
+    {
+     "url": "https://aws.amazon.com/blogs/aws/feed/",
+     "title": "AWS News Blog",
+     "siteUrl": "https://aws.amazon.com/blogs/aws/",
+     "description": "Announcements, Updates, and Launches",
+     "lang": "en-US",
+     "latest": "2026-12-14T16:30:02.000Z"
+    },
+    {
+     "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+     "title": "Recent Announcements",
+     "siteUrl": "https://aws.amazon.com/about-aws/whats-new/recent/",
+     "description": "The AWS Cloud platform expands daily. Learn about announcements, launches, news, innovation and more from Amazon Web Services.",
+     "lang": "en",
+     "latest": "2026-12-31T19:46:00.000Z"
+    },
+    {
+     "url": "https://aws.amazon.com/blogs/architecture/feed/",
+     "title": "AWS Architecture Blog",
+     "siteUrl": "https://aws.amazon.com/blogs/architecture/",
+     "description": "Just another Amazon Web Services site",
+     "lang": "en-US",
+     "latest": "2026-12-30T18:16:58.000Z"
+    },
+    {
+     "url": "https://aws.amazon.com/blogs/security/feed/",
+     "title": "AWS Security Blog",
+     "siteUrl": "https://aws.amazon.com/blogs/security/",
+     "description": "The latest AWS security, identity, and compliance launches, announcements, and how-to posts.",
+     "lang": "en-US",
+     "latest": "2026-12-22T21:01:44.000Z"
+    },
+    {
+     "url": "https://aws.amazon.com/blogs/devops/feed/",
+     "title": "AWS DevOps & Developer Productivity Blog",
+     "siteUrl": "https://aws.amazon.com/blogs/devops/",
+     "description": "",
+     "lang": "en-US",
+     "latest": "2026-12-18T20:47:30.000Z"
+    },
+    {
+     "url": "https://www.lastweekinaws.com/feed/",
+     "title": "Last Week in AWS",
+     "siteUrl": "https://www.lastweekinaws.com/",
+     "description": "AWS News Sprinkled With Snark",
+     "lang": "en-US",
+     "latest": "2026-12-07T15:15:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "software-architecture",
+   "title": "Software Architecture",
+   "description": "Design, scalability and engineering practice.",
+   "topics": [
+    "Architecture",
+    "Engineering"
+   ],
+   "feeds": [
+    {
+     "url": "https://martinfowler.com/feed.atom",
+     "title": "Martin Fowler",
+     "siteUrl": "https://martinfowler.com/",
+     "description": "Master feed of news and updates from martinfowler.com",
+     "lang": "en",
+     "latest": "2026-12-21T20:38:00.000Z"
+    },
+    {
+     "url": "https://feed.infoq.com/",
+     "title": "InfoQ",
+     "siteUrl": "https://www.infoq.com/",
+     "description": "InfoQ feed",
+     "lang": "en",
+     "latest": "2027-01-01T08:08:00.000Z"
+    },
+    {
+     "url": "https://netflixtechblog.com/feed",
+     "title": "Netflix TechBlog - Medium",
+     "siteUrl": "https://netflixtechblog.com/?source=rss----2615bd06b42e---4",
+     "description": "Learn about Netflix’s world class engineering efforts, company culture, product developments and more. - Medium",
+     "lang": "en",
+     "latest": "2026-12-28T16:47:45.000Z"
+    },
+    {
+     "url": "https://blog.pragmaticengineer.com/rss/",
+     "title": "The Pragmatic Engineer",
+     "siteUrl": "https://blog.pragmaticengineer.com/",
+     "description": "Observations across the software engineering industry.",
+     "lang": "en",
+     "latest": "2026-12-30T13:10:22.000Z"
+    },
+    {
+     "url": "https://lethain.com/feeds.xml",
+     "title": "Irrational Exuberance",
+     "siteUrl": "https://lethain.com/",
+     "description": "Recent content on Irrational Exuberance",
+     "lang": "en-us",
+     "latest": "2026-12-20T15:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "security",
+   "title": "Security",
+   "description": "Security news, research and practice.",
+   "topics": [
+    "Security"
+   ],
+   "feeds": [
+    {
+     "url": "https://krebsonsecurity.com/feed/",
+     "title": "Krebs on Security",
+     "siteUrl": "https://krebsonsecurity.com/",
+     "description": "In-depth security news and investigation",
+     "lang": "en-US",
+     "latest": "2026-12-29T23:17:21.000Z"
+    },
+    {
+     "url": "https://www.schneier.com/feed/atom/",
+     "title": "Schneier on Security",
+     "siteUrl": "https://www.schneier.com/",
+     "description": "",
+     "lang": "en-US",
+     "latest": "2027-01-01T22:02:33.000Z"
+    },
+    {
+     "url": "https://feeds.feedburner.com/TheHackersNews",
+     "title": "The Hacker News",
+     "siteUrl": "https://thehackernews.com/",
+     "description": "Most trusted, widely-read independent cybersecurity news source for everyone; supported by hackers and IT professionals — Send TIPs to admin@thehackernews.com",
+     "lang": "en-us",
+     "latest": "2027-01-02T01:52:58.000Z"
+    },
+    {
+     "url": "https://www.troyhunt.com/rss/",
+     "title": "Troy Hunt",
+     "siteUrl": "https://www.troyhunt.com/",
+     "description": "Hi, I'm Troy Hunt, I write this blog, run \"Have I Been Pwned\" and am a Microsoft Regional Director who travels the world speaking at events and training technology professionals",
+     "lang": "en",
+     "latest": "2026-12-31T15:44:51.000Z"
+    },
+    {
+     "url": "https://www.darkreading.com/rss.xml",
+     "title": "darkreading",
+     "siteUrl": "https://www.darkreading.com/",
+     "description": "Public RSS feed",
+     "lang": "en",
+     "latest": "2027-02-09T16:00:00.000Z"
+    },
+    {
+     "url": "https://www.bleepingcomputer.com/feed/",
+     "title": "BleepingComputer",
+     "siteUrl": "https://www.bleepingcomputer.com/",
+     "description": "BleepingComputer - All Stories",
+     "lang": "en",
+     "latest": "2027-01-01T13:31:39.000Z"
+    },
+    {
+     "url": "https://aws.amazon.com/blogs/security/feed/",
+     "title": "AWS Security Blog",
+     "siteUrl": "https://aws.amazon.com/blogs/security/",
+     "description": "The latest AWS security, identity, and compliance launches, announcements, and how-to posts.",
+     "lang": "en-US",
+     "latest": "2026-12-22T21:01:44.000Z"
+    }
+   ]
+  },
+  {
+   "id": "career-development",
+   "title": "Career Development",
+   "description": "Growing as an engineer and leader.",
+   "topics": [
+    "Career",
+    "Management"
+   ],
+   "feeds": [
+    {
+     "url": "https://blog.pragmaticengineer.com/rss/",
+     "title": "The Pragmatic Engineer",
+     "siteUrl": "https://blog.pragmaticengineer.com/",
+     "description": "Observations across the software engineering industry.",
+     "lang": "en",
+     "latest": "2026-12-30T13:10:22.000Z"
+    },
+    {
+     "url": "https://stackoverflow.blog/feed/",
+     "title": "Stack Overflow Blog",
+     "siteUrl": "https://stackoverflow.blog/",
+     "description": "Essays, opinions, and advice on the act of computer programming from Stack Overflow.",
+     "lang": "en-US",
+     "latest": "2027-01-01T15:00:00.000Z"
+    },
+    {
+     "url": "https://www.askamanager.org/feed",
+     "title": "Ask a Manager",
+     "siteUrl": "https://www.askamanager.org/",
+     "description": "",
+     "lang": "en-US",
+     "latest": "2027-01-02T00:07:38.000Z"
+    },
+    {
+     "url": "https://www.lennysnewsletter.com/feed",
+     "title": "Lenny's Newsletter",
+     "siteUrl": "https://www.lennysnewsletter.com/",
+     "description": "Deeply researched product, growth, and career advice for product leaders, founders, and ambitious builders.",
+     "lang": "en",
+     "latest": "2026-12-28T16:01:03.000Z"
+    },
+    {
+     "url": "https://charity.wtf/feed/",
+     "title": "charity.wtf",
+     "siteUrl": "https://charity.wtf/",
+     "description": "observability, tech advice, honeycomb.io, etc",
+     "lang": "en",
+     "latest": "2026-10-08T18:50:46.000Z"
+    },
+    {
+     "url": "https://lethain.com/feeds.xml",
+     "title": "Irrational Exuberance",
+     "siteUrl": "https://lethain.com/",
+     "description": "Recent content on Irrational Exuberance",
+     "lang": "en-us",
+     "latest": "2026-12-20T15:00:00.000Z"
+    },
+    {
+     "url": "https://jvns.ca/atom.xml",
+     "title": "Julia Evans",
+     "siteUrl": "https://jvns.ca/",
+     "description": "",
+     "lang": "en",
+     "latest": "2026-09-27T00:00:00.000Z"
+    }
+   ]
+  }
+ ]
+}
