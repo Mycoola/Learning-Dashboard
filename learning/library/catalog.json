@@ -7052,9 +7052,15 @@
    "type": "book",
    "totalPagesHint": null,
    "license": {
-    "status": "link-only",
+    "status": "cc-by-nc-sa-4.0",
     "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "note": "OpenStax: Creative Commons Attribution-NonCommercial-ShareAlike 4.0. Free to read and download for personal use; not committed here because the repository is public and NonCommercial terms are not met by public redistribution. Import your own downloaded copy to read it in the dashboard.",
+    "audited": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://openstax.org/details/books/introduction-computer-science",
+     "finding": "OpenStax CMS API (openstax.org/apps/cms/api/v2, slug introduction-computer-science) reports license_name \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/).",
+     "pdfUrl": "https://assets.openstax.org/oscms-prodcms/media/documents/Introduction_To_Computer_Science_-_WEB.pdf"
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -7931,9 +7937,15 @@
    "type": "book",
    "totalPagesHint": null,
    "license": {
-    "status": "link-only",
+    "status": "cc-by-nc-sa-4.0",
     "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "note": "OpenStax: Creative Commons Attribution-NonCommercial-ShareAlike 4.0. Free to read and download for personal use; not committed here because the repository is public and NonCommercial terms are not met by public redistribution. Import your own downloaded copy to read it in the dashboard.",
+    "audited": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://openstax.org/details/books/principles-data-science",
+     "finding": "OpenStax CMS API (openstax.org/apps/cms/api/v2, slug principles-data-science) reports license_name \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/).",
+     "pdfUrl": "https://assets.openstax.org/oscms-prodcms/media/documents/Principles-of-Data-Science-WEB.pdf"
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -15197,9 +15209,15 @@
    "type": "book",
    "totalPagesHint": null,
    "license": {
-    "status": "link-only",
+    "status": "cc-by-nc-sa-4.0",
     "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "note": "OpenStax: Creative Commons Attribution-NonCommercial-ShareAlike 4.0. Free to read and download for personal use; not committed here because the repository is public and NonCommercial terms are not met by public redistribution. Import your own downloaded copy to read it in the dashboard.",
+    "audited": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://openstax.org/details/books/calculus-volume-1",
+     "finding": "OpenStax CMS API (openstax.org/apps/cms/api/v2, slug calculus-volume-1) reports license_name \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/).",
+     "pdfUrl": "https://assets.openstax.org/oscms-prodcms/media/documents/calculus-volume-1_-_WEB.pdf"
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -15225,9 +15243,15 @@
    "type": "book",
    "totalPagesHint": null,
    "license": {
-    "status": "link-only",
+    "status": "cc-by-nc-sa-4.0",
     "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "note": "OpenStax: Creative Commons Attribution-NonCommercial-ShareAlike 4.0. Free to read and download for personal use; not committed here because the repository is public and NonCommercial terms are not met by public redistribution. Import your own downloaded copy to read it in the dashboard.",
+    "audited": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://openstax.org/details/books/calculus-volume-2",
+     "finding": "OpenStax CMS API (openstax.org/apps/cms/api/v2, slug calculus-volume-2) reports license_name \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/).",
+     "pdfUrl": "https://assets.openstax.org/oscms-prodcms/media/documents/calculus-volume-2_-_WEB.pdf"
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -15253,9 +15277,15 @@
    "type": "book",
    "totalPagesHint": null,
    "license": {
-    "status": "link-only",
+    "status": "cc-by-nc-sa-4.0",
     "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "note": "OpenStax: Creative Commons Attribution-NonCommercial-ShareAlike 4.0. Free to read and download for personal use; not committed here because the repository is public and NonCommercial terms are not met by public redistribution. Import your own downloaded copy to read it in the dashboard.",
+    "audited": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://openstax.org/details/books/calculus-volume-3",
+     "finding": "OpenStax CMS API (openstax.org/apps/cms/api/v2, slug calculus-volume-3) reports license_name \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/).",
+     "pdfUrl": "https://assets.openstax.org/oscms-prodcms/media/documents/calculus-volume-3_-_WEB.pdf"
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -111825,9 +111855,15 @@
    "type": "book",
    "totalPagesHint": null,
    "license": {
-    "status": "link-only",
+    "status": "cc-by-nc-sa-4.0",
     "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "note": "OpenStax: Creative Commons Attribution-NonCommercial-ShareAlike 4.0. Free to read and download for personal use; not committed here because the repository is public and NonCommercial terms are not met by public redistribution. Import your own downloaded copy to read it in the dashboard.",
+    "audited": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://openstax.org/details/books/introduction-python-programming",
+     "finding": "OpenStax CMS API (openstax.org/apps/cms/api/v2, slug introduction-python-programming) reports license_name \"Creative Commons Attribution-NonCommercial-ShareAlike License\" 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/).",
+     "pdfUrl": "https://assets.openstax.org/oscms-prodcms/media/documents/Introduction_to_Python_Programming-WEB.pdf"
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
