@@ -1,4 +1,4 @@
-// Learning Dashboard UI: hash-routed views (#overview, #track/<id>, #lesson/<id>/<file>, #record/<id>/<file>). Lesson progress is stored by the server (learning/progress/lessons.json); localStorage is a cache plus the source of the one-time migration.
+// Learning Dashboard UI: hash-routed views (#overview, #feeds/<view>/<arg>, #track/<id>, #lesson/<id>/<file>, #record/<id>/<file>). Lesson progress is stored by the server (learning/progress/lessons.json); localStorage is a cache plus the source of the one-time migration.
 (() => {
   const $ = (s) => document.querySelector(s), main = $('#main'), nav = $('#nav'), crumbs = $('#crumbs'), q = $('#q');
   const KEY = 'learning-progress'; let tracks = [], done = new Set(JSON.parse(localStorage.getItem(KEY) || '[]'));
@@ -64,7 +64,7 @@
   const pickImport = (t) => { const i = el('input', { type: 'file', accept: 'application/json,.json' }); i.onchange = async () => { if (i.files[0]) importTrack(t, await i.files[0].text()); }; i.click(); };
 
   function drawNav(cur) {
-    nav.replaceChildren(el('div', { class: 'grp' }, 'Learning'), link('#overview', 'Overview', '', cur === 'overview'), link('#library', 'Learning Library', '', cur === 'library'), link('#career', 'Career', '', cur === 'career'), el('div', { class: 'grp' }, 'Tracks'),
+    nav.replaceChildren(el('div', { class: 'grp' }, 'Learning'), link('#overview', 'Overview', '', cur === 'overview'), link('#library', 'Learning Library', '', cur === 'library'), link('#feeds', 'Feeds', '', cur === 'feeds'), link('#career', 'Career', '', cur === 'career'), el('div', { class: 'grp' }, 'Tracks'),
       ...(tracks.length ? tracks.map((t) => link(`#track/${t.id}`, t.title, `${pct(t)}%`, cur === `track/${t.id}`)) : [el('div', { class: 'grp' }, 'none found')]));
   }
   const link = (href, text, small, on) => { const a = el('a', { href }, el('span', {}, text), small ? el('small', {}, small) : null); if (on) a.setAttribute('aria-current', 'page'); return a; };
@@ -121,9 +121,10 @@
   const missing = () => { setCrumbs(['Overview', '#overview'], ['Not found']); main.replaceChildren(el('h2', {}, 'Not found'), empty('That page does not exist.')); };
 
   function route() {
-    main.classList.remove('reading'); document.body.classList.remove('nav-open'); $('#side-toggle').setAttribute('aria-expanded', 'false');
-    const [kind, id, file] = location.hash.slice(1).split('/'), t = tracks.find((x) => x.id === id); drawNav(kind === 'career' || kind === 'library' ? kind : kind === 'read' ? 'library' : kind === 'library-review' ? 'library' : kind === 'track' ? `track/${id}` : kind === 'lesson' || kind === 'record' ? `track/${id}` : 'overview');
-    if (kind === 'career') window.CareerView({ main, el, setCrumbs, toast, skillId: id }).then(() => { document.title = 'Career · Learning Dashboard'; });
+    main.classList.remove('reading', 'feeds'); document.body.classList.remove('nav-open'); $('#side-toggle').setAttribute('aria-expanded', 'false');
+    const [kind, id, file] = location.hash.slice(1).split('/'), t = tracks.find((x) => x.id === id); drawNav(kind === 'career' || kind === 'library' || kind === 'feeds' ? kind : kind === 'read' ? 'library' : kind === 'library-review' ? 'library' : kind === 'track' ? `track/${id}` : kind === 'lesson' || kind === 'record' ? `track/${id}` : 'overview');
+    if (kind === 'feeds') window.FeedsView({ main, el, setCrumbs, toast, view: id, arg: file }).then(() => { document.title = 'Feeds · Learning Dashboard'; });
+    else if (kind === 'career') window.CareerView({ main, el, setCrumbs, toast, skillId: id }).then(() => { document.title = 'Career · Learning Dashboard'; });
     else if (kind === 'read') window.ReaderView({ main, el, setCrumbs, toast, bookId: id });
     else if (kind === 'library-review') window.LibraryView({ main, el, setCrumbs, toast, review: true }).then(() => { document.title = 'Review queue · Learning Dashboard'; });
     else if (kind === 'library') window.LibraryView({ main, el, setCrumbs, toast, bookId: id }).then(() => { document.title = 'Learning Library · Learning Dashboard'; });

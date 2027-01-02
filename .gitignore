@@ -96,3 +96,7 @@ learning/library/.import-cache/
 # Progress safety copies made by the server (the progress JSON files themselves are committed manually by the user)
 learning/progress/*.bak
 learning/progress/*.pre-migration-*.json
+
+# Feeds: fetched articles, ETags and fetch status are rebuildable cache (subscriptions.json and state.json are user data)
+learning/feeds/cache/
+learning/feeds/**/*.tmp
