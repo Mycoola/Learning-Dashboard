@@ -1,0 +1,16 @@
+{
+ "app": "learning-library",
+ "rev": 7,
+ "books": {
+  "python-notes-for-professionals": {
+   "status": "reading",
+   "currentPage": 32,
+   "totalPages": 856,
+   "notes": "",
+   "bookmarks": [],
+   "pageNotes": [],
+   "lastOpenedAt": "2027-01-02T01:18:58.100Z",
+   "completedAt": null
+  }
+ }
+}
