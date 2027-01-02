@@ -7,6 +7,7 @@ import { homedir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { createCareer } from './career.mjs';
 import { createLibrary } from './library.mjs';
+import { createManager } from './manager.mjs';
 
 const ROOT = resolve(fileURLToPath(import.meta.url), '..', '..');
 const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.md': 'text/markdown; charset=utf-8', '.json': 'application/json' };
@@ -34,10 +35,17 @@ export function loadTracks(base) {
 const BLOCKED = /(^|\/)(\.git|node_modules|\.env(?!\.(?:example|sample)(?:\/|$))[^/]*|[^/]*\.(pem|key|p12)|[^/]*(secret|credential)[^/]*)(\/|$)/i;
 const codePage = (name, text) => `<!doctype html><meta charset="utf-8"><title>${name}</title><style>body{margin:0;font:13px/1.5 ui-monospace,Menlo,monospace;background:#fcfcfb;color:#0b0b0b}@media(prefers-color-scheme:dark){body{background:#1a1a19;color:#fff}}h1{font:600 14px system-ui;margin:0;padding:10px 16px;border-bottom:1px solid #8884;position:sticky;top:0;background:inherit}pre{margin:0;padding:8px 0}pre span{display:block;padding:0 16px 0 64px;position:relative;white-space:pre-wrap}pre span::before{content:attr(data-n);position:absolute;left:0;width:48px;text-align:right;opacity:.5}pre span:target{background:#3987e54d}</style><h1>${name}</h1><pre>${text.split('\n').map((l, i) => `<span id="L${i + 1}" data-n="${i + 1}">${l.replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c])) || ' '}</span>`).join('')}</pre>`;
 
-export function createApp(base, { codeRoots = {}, career = null, library = null, trustedOrigins = [] } = {}) {
+export function createApp(base, { codeRoots = {}, career = null, library = null, trustedOrigins = [], manager = null } = {}) {
   return createServer((req, res) => {
     const send = (code, body, type = 'application/json', extra = {}) => { res.writeHead(code, { 'content-type': type, 'x-content-type-options': 'nosniff', ...extra }); res.end(body); };
     const url = new URL(req.url, 'http://x');
+    if (manager && url.pathname === '/api/health' && req.method === 'GET') return send(200, JSON.stringify(manager.health()), 'application/json', { 'cache-control': 'no-store' });
+    if (manager && url.pathname === '/api/manager/restart') { // restarts THIS server via ~/.dashboard-manager (dashctl); loopback + same-origin + custom header only
+      if (req.method !== 'POST') return send(405, '{"error":"method not allowed"}');
+      const bad = manager.check({ host: req.headers.host, origin: req.headers.origin, header: req.headers['x-requested-with'], secFetchSite: req.headers['sec-fetch-site'], remote: req.socket.remoteAddress });
+      if (bad) return send(403, JSON.stringify({ error: bad }));
+      try { return send(202, JSON.stringify(manager.trigger())); } catch (e) { return send(e.status || 500, JSON.stringify({ error: e.message })); }
+    }
     if (career && url.pathname.startsWith('/api/career/')) { // career integration: JSON API; writes only from this app's own pages or the trusted Jobs origin (no cross-site posts)
       const origin = req.headers.origin, self = `http://${req.headers.host}`;
       if (req.method !== 'GET' && origin && origin !== self && !trustedOrigins.includes(origin)) return send(403, '{"error":"forbidden origin"}');
@@ -79,5 +87,5 @@ export function createApp(base, { codeRoots = {}, career = null, library = null,
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const jobsUrl = process.env.JOBS_URL || 'http://127.0.0.1:8787', port = Number(process.env.PORT || 4178), base = process.env.LEARNING_DIR || join(homedir(), 'learning');
-  createApp(base, { library: createLibrary({ dir: process.env.LEARNING_LIBRARY_DIR || join(ROOT, 'learning') }), career: createCareer({ stateDir: process.env.LEARNING_STATE_DIR || join(homedir(), '.learning-dashboard'), skillMapPath: join(ROOT, 'config', 'skill-map.json'), jobsUrl, getTracks: () => loadTracks(base) }), trustedOrigins: [jobsUrl], codeRoots: { 'qa-dashboard': process.env.QA_DASHBOARD_DIR || join(homedir(), 'Documents/repos/qa-dashboard') } }).listen(port, '127.0.0.1', () => console.log(`Learning Dashboard on http://127.0.0.1:${port} (content: ${base})`));
+  createApp(base, { manager: createManager({ id: 'learning', port }), library: createLibrary({ dir: process.env.LEARNING_LIBRARY_DIR || join(ROOT, 'learning') }), career: createCareer({ stateDir: process.env.LEARNING_STATE_DIR || join(homedir(), '.learning-dashboard'), skillMapPath: join(ROOT, 'config', 'skill-map.json'), jobsUrl, getTracks: () => loadTracks(base) }), trustedOrigins: [jobsUrl], codeRoots: { 'qa-dashboard': process.env.QA_DASHBOARD_DIR || join(homedir(), 'Documents/repos/qa-dashboard') } }).listen(port, '127.0.0.1', () => console.log(`Learning Dashboard on http://127.0.0.1:${port} (content: ${base})`));
 }
