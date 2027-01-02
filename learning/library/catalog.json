@@ -24670,13 +24670,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "GitNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 195,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/GitBook/",
+     "evidence": "The publisher page and the book itself (page 10) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "f3c0869a1eb85526ae475ba08d6638a647dd234f09ab1406faf6d94c31723686",
+     "bytes": 2607237,
+     "pages": 195
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -26006,13 +26016,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "AndroidNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 1329,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/AndroidBook/",
+     "evidence": "The publisher page and the book itself (page 29) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "ae3c1f23940e6fc428c3a5cc04234b499a0589a5b8797564e9c252cc334fe992",
+     "bytes": 12482489,
+     "pages": 1329
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -26980,13 +27000,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "DotNETFrameworkNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 192,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/DotNETFrameworkBook/",
+     "evidence": "The publisher page and the book itself (page 9) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "fc46c8f3c082e870b8586990388be0008dd389f7c60f8b7c38e387d348a4668b",
+     "bytes": 1817261,
+     "pages": 192
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -28110,13 +28140,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "BashNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 204,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/BashBook/",
+     "evidence": "The publisher page and the book itself (page 10) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "8b827ed7e44c6c1aee54695da7bbdebf0cca74def8e08257684a4860f825f6e9",
+     "bytes": 1759034,
+     "pages": 204
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -29431,13 +29471,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "CNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 342,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/CBook/",
+     "evidence": "The publisher page and the book itself (page 10) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "4d9133ac6d74b412f2484aca91c482ca66b8d46ed7f94a317740fa34cebd9b36",
+     "bytes": 2490744,
+     "pages": 342
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -30875,13 +30925,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "XamarinFormsNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 181,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/XamarinFormsBook/",
+     "evidence": "The publisher page and the book itself (page 6) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "a434bd80e16c434a4ba5a535cc6026bbd8bddcc86be5ba2050827b00b39da2c5",
+     "bytes": 2733265,
+     "pages": 181
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -31210,13 +31270,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "CPlusPlusNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 708,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/CPlusPlusBook/",
+     "evidence": "The publisher page and the book itself (page 19) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "7b53f43eae83ef1260f02f6a492fdda498e71e4dff81b7b9306652d5d4e65918",
+     "bytes": 5111998,
+     "pages": 708
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -37481,13 +37551,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "HaskellNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 230,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/HaskellBook/",
+     "evidence": "The publisher page and the book itself (page 11) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "098f44155128f0fd4c3f898b5ebe74738f389910715c8ce362fb421f8d637dbf",
+     "bytes": 1988912,
+     "pages": 230
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -38210,13 +38290,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "CSSNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 244,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/CSSBook/",
+     "evidence": "The publisher page and the book itself (page 9) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "0a6d98338be34feac590f9dcf7d3d6902e7b800542b98ed7c8e0c12b72ba992f",
+     "bytes": 3408344,
+     "pages": 244
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -38761,13 +38851,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "HTML5CanvasNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 180,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/HTML5CanvasBook/",
+     "evidence": "The publisher page and the book itself (page 5) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "79848f26b02f70540f92efc473288b78b9d9d18f9fdf82079a7046dfa7a49a0a",
+     "bytes": 1977733,
+     "pages": 180
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -38842,13 +38942,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "HTML5NotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 124,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/HTML5Book/",
+     "evidence": "The publisher page and the book itself (page 8) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "e95f7a2a2052b9bc6a3fd85fa018f0d22c76cd8f8a5021c8762c93e45e6b46f5",
+     "bytes": 1368925,
+     "pages": 124
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -39800,13 +39910,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "iOSNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 893,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/iOSBook/",
+     "evidence": "The publisher page and the book itself (page 20) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "64151f79d04cae4558e57e2567b8c27ae24443e5da681d23a02eaa7256fbd00d",
+     "bytes": 14873944,
+     "pages": 893
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -40653,13 +40773,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "HibernateNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 39,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/HibernateBook/",
+     "evidence": "The publisher page and the book itself (page 4) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "ad9dfa095d4f187f51c678bdb47e2be92e27a1aaa4099a84b72734a89cf760ca",
+     "bytes": 685563,
+     "pages": 39
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -40928,13 +41058,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "JavaNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 982,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/JavaBook/",
+     "evidence": "The publisher page and the book itself (page 25) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "8751bee1658e8b2a247311eb9179625a4216b62f76d4b21545fb68e495dba706",
+     "bytes": 7386481,
+     "pages": 982
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -41708,13 +41848,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "SpringFrameworkNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 68,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/SpringFrameworkBook/",
+     "evidence": "The publisher page and the book itself (page 4) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "aa4e1d01a1501b782a0f99ad0ce31b2a593478b5c9174c2a0de814435fbb4cda",
+     "bytes": 886038,
+     "pages": 68
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -42853,13 +43003,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "JavaScriptNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 490,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/JavaScriptBook/",
+     "evidence": "The publisher page and the book itself (page 17) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "2f16a53d0254b2fa13963c82e0043662e2a0eead8b1eefcd6fcf9d776ec6eabc",
+     "bytes": 4293732,
+     "pages": 490
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -44166,13 +44326,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "AngularJSNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 201,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/AngularJSBook/",
+     "evidence": "The publisher page and the book itself (page 8) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "313f5e57d61c4617891480205823d1875b82afc1559bd43ced996a6c89752f66",
+     "bytes": 2186398,
+     "pages": 201
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -45166,13 +45336,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "jQueryNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 67,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/jQueryBook/",
+     "evidence": "The publisher page and the book itself (page 4) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "b036e34e3d1ada75a8ff7680490bbc2ce105e3cea46e1dc034f26e857a3bafb5",
+     "bytes": 989685,
+     "pages": 67
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -45749,13 +45929,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "NodeJSNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 334,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/NodeJSBook/",
+     "evidence": "The publisher page and the book itself (page 12) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "37ac4edb9339a89d80ca6886304ebd71779a748a8ed584dde9f50d5acf646bc9",
+     "bytes": 2928861,
+     "pages": 334
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -46373,13 +46563,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "ReactJSNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 110,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/ReactJSBook/",
+     "evidence": "The publisher page and the book itself (page 5) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "51ef4370cf4a32c52e8fac84bfd29ece844cb50b8a7d5f8603e898e353cef4ec",
+     "bytes": 1055852,
+     "pages": 110
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -46713,13 +46913,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "ReactNativeNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 91,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/ReactNativeBook/",
+     "evidence": "The publisher page and the book itself (page 5) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "7d5232fdcbd8f4f596af83c93adc60588cbea4d42f33dbba2aa1d6057032d6ca",
+     "bytes": 1387321,
+     "pages": 91
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -47487,13 +47697,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "KotlinNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 94,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/KotlinBook/",
+     "evidence": "The publisher page and the book itself (page 7) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "2a3f1544997a106df6948b7485da0672a21f69ee0b27fb01b6404e71e34c504f",
+     "bytes": 1097854,
+     "pages": 94
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -47714,13 +47934,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "LaTeXNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 60,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/LaTeXBook/",
+     "evidence": "The publisher page and the book itself (page 4) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "ecd0324dfce33f7414600f6639eb3f3507ac5b4674060571bc8988fd768c5f2d",
+     "bytes": 1419555,
+     "pages": 60
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -48567,13 +48797,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "LinuxNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 65,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/LinuxBook/",
+     "evidence": "The publisher page and the book itself (page 5) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "0dd240cc90262f45b13cc157ead22269b3e5a900ea24265895fe08a6b491c77a",
+     "bytes": 878053,
+     "pages": 65
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -50490,13 +50730,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "MATLABNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 182,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/MATLABBook/",
+     "evidence": "The publisher page and the book itself (page 6) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "ec7bc2b98b37aeca76f1d320552f68e3357133f72020c020f82e7f8df91dc076",
+     "bytes": 2955576,
+     "pages": 182
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -50921,13 +51171,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "MongoDBNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 73,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/MongoDBBook/",
+     "evidence": "The publisher page and the book itself (page 5) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "9b2fb8efd5f6f7159fc87a542eb7fe2d23e99cbed299204e48958cc988cd3ad3",
+     "bytes": 953389,
+     "pages": 73
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -51101,13 +51361,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "MySQLNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 199,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/MySQLBook/",
+     "evidence": "The publisher page and the book itself (page 10) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "fa189f793b661521596adad31f0c7bc955dc1751ec500891c51529d3cb4d392f",
+     "bytes": 1966162,
+     "pages": 199
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -52082,13 +52352,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "ObjectiveCNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 129,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/ObjectiveCBook/",
+     "evidence": "The publisher page and the book itself (page 8) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "c0b60cb8231fb1fbf43173e02e5660acf1bc058a98c300508ca1938d86681971",
+     "bytes": 1403145,
+     "pages": 129
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -53298,13 +53578,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "PerlNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 109,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/PerlBook/",
+     "evidence": "The publisher page and the book itself (page 6) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "69610f4e64963842091c87af8d68947eb219bfb8846c33ccf1f642c9f6225f07",
+     "bytes": 1219955,
+     "pages": 109
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -53779,13 +54069,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "PHPNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 481,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/PHPBook/",
+     "evidence": "The publisher page and the book itself (page 14) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "bc90fc091de032ffdf9ce282f5779d36e395d9d5a5bc53deb9ceda29f08def3b",
+     "bytes": 3644961,
+     "pages": 481
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -55075,13 +55375,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "PowerShellNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 184,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/PowerShellBook/",
+     "evidence": "The publisher page and the book itself (page 9) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "823368784f50ea32ce8b47e8ab20489b0d71ec27c8eecee068246c46283e36ab",
+     "bytes": 1799905,
+     "pages": 184
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -61622,13 +61932,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "RNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 475,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/RBook/",
+     "evidence": "The publisher page and the book itself (page 12) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "7f611cad1d9de463d12cf982b14aea3d016a5299b02ec2c3188b943dd90f75e1",
+     "bytes": 6779374,
+     "pages": 475
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -63128,13 +63448,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "RubyNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 235,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/RubyBook/",
+     "evidence": "The publisher page and the book itself (page 10) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "677d1aadf07e1eb7377af38958720cca202325be2b9115583823e1fd8c01d9d8",
+     "bytes": 1965485,
+     "pages": 235
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -63822,13 +64152,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "RubyOnRailsNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 231,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/RubyOnRailsBook/",
+     "evidence": "The publisher page and the book itself (page 10) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "ddf61d61fe0ff302fe1408a64156b1c450e91b16a74ff0158c9c2d053d746788",
+     "bytes": 2161103,
+     "pages": 231
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -66895,13 +67235,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "OracleDatabaseNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 118,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/OracleDatabaseBook/",
+     "evidence": "The publisher page and the book itself (page 7) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "4e35bec5872af91e255fe12a7eb8db4ea539d9287e637d417d638bcf0d3ccde4",
+     "bytes": 1211210,
+     "pages": 118
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -67022,13 +67372,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "SQLNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 166,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/SQLBook/",
+     "evidence": "The publisher page and the book itself (page 8) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "fa21602b40fdf6ff2674bdf5f75e32d2af61d2910d9d8718ebe72aca25c009d1",
+     "bytes": 1586797,
+     "pages": 166
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -68281,13 +68641,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "SwiftNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 291,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/SwiftBook/",
+     "evidence": "The publisher page and the book itself (page 10) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "527ef15e161902433c11b9abba8cd6995429c8b4d65fed4317049e6df9e0b2b2",
+     "bytes": 2827617,
+     "pages": 291
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -68921,13 +69291,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "TypeScriptNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 97,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/TypeScriptBook2/",
+     "evidence": "The publisher page and the book itself (page 5) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "2bc447e8dcbae285ebc4b246fdce6ba300a897a07a3bc75d9e776965b7dc3b93",
+     "bytes": 1199247,
+     "pages": 97
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -69008,13 +69388,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "Angular2NotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 232,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/Angular2Book/",
+     "evidence": "The publisher page and the book itself (page 8) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "1621c38ad0c7e7471bb9bab95a25c358d2cd82b709d8210f8793405ec3710ec7",
+     "bytes": 1801305,
+     "pages": 232
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -69647,13 +70037,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "VisualBasic_NETNotesForProfessionals.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 149,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Text is released under Creative Commons BY-SA (notice inside the book); credits at the end of the book. Images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://goalkicker.com/VisualBasic_NETBook/",
+     "evidence": "The publisher page and the book itself (page 7) state: \"Text content is released under Creative Commons BY-SA\".",
+     "sha256": "e3f862de143201ad5fdf337c15653a41884e993cf8a7abfc87b2222b2f2ef092",
+     "bytes": 2313986,
+     "pages": 149
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
