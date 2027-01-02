@@ -1,12 +1,13 @@
 // Learning Library: catalog (learning/library/catalog.json, committed metadata) + durable reading progress (learning/progress/library.json, written here).
 // Book files live in learning/library/books/ (gitignored, private). Progress writes are atomic (tmp + rename), keep one .bak, and are revision-checked so a stale tab cannot clobber newer data.
-import { readFileSync, writeFileSync, renameSync, copyFileSync, existsSync, mkdirSync, realpathSync, statSync, readdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, renameSync, copyFileSync, existsSync, mkdirSync, realpathSync, statSync, readdirSync, linkSync, unlinkSync } from 'node:fs';
 import { join, dirname, sep } from 'node:path';
 import { canonUrl, needsLicenseReview, titleKey } from './catalog-import.mjs';
 import { localHashIndex } from './file-hash.mjs';
 
 export const STATUSES = ['not_started', 'reading', 'completed', 'on_hold'];
-const NOTE_MAX = 20000, MARKS_MAX = 200;
+const NOTE_MAX = 20000, MARKS_MAX = 200, PAGE_NOTES_MAX = 500, PAGE_NOTE_MAX = 5000;
+export const UPLOAD_MAX = 200 * 1024 * 1024, UPLOAD_EXTS = { pdf: 'application/pdf', md: 'text/plain; charset=utf-8', txt: 'text/plain; charset=utf-8' };
 const int = (v) => (v != null && v !== '' && Number.isFinite(Number(v)) && Number(v) >= 0 ? Math.floor(Number(v)) : null); // blank/null = unknown, not 0
 const text = (v, n) => (typeof v === 'string' ? v.slice(0, n) : '');
 
@@ -17,8 +18,10 @@ export function cleanRecord(r, prev = {}) {
   const total = int(r.totalPages), page = int(r.currentPage) ?? 0;
   if (total != null && page > total) throw new Error('current page exceeds total pages');
   const bookmarks = (Array.isArray(r.bookmarks) ? r.bookmarks : []).slice(0, MARKS_MAX).map((b) => ({ page: int(b.page) ?? 0, label: text(b.label, 200), at: text(b.at, 40) || new Date().toISOString() }));
+  if (total != null && bookmarks.some((b) => b.page > total)) throw new Error('bookmark page exceeds total pages');
+  const pageNotes = (Array.isArray(r.pageNotes) ? r.pageNotes : []).slice(0, PAGE_NOTES_MAX).map((n) => ({ page: int(n.page) ?? 0, text: text(n.text, PAGE_NOTE_MAX), at: text(n.at, 40) || new Date().toISOString() })).filter((n) => n.text.trim());
   const now = new Date().toISOString(), completedAt = r.status === 'completed' ? prev.completedAt || now : null;
-  return { status: r.status, currentPage: r.status === 'completed' && total != null ? total : page, totalPages: total, notes: text(r.notes, NOTE_MAX), bookmarks, lastOpenedAt: now, completedAt };
+  return { status: r.status, currentPage: r.status === 'completed' && total != null ? total : page, totalPages: total, notes: text(r.notes, NOTE_MAX), bookmarks, pageNotes, lastOpenedAt: now, completedAt };
 }
 export const percent = (r) => (r.status === 'completed' ? 100 : r.totalPages ? Math.min(100, Math.round((r.currentPage / r.totalPages) * 100)) : 0);
 
@@ -47,7 +50,7 @@ export function createLibrary({ dir }) {
     hashIdx = { sig, byHash: m }; return m;
   };
   const localFile = (b, idx = byHash()) => {
-    for (const f of b.files) { const p = inBooks(f); if (p) return p; }
+    for (const f of [...b.files, ...Object.keys(UPLOAD_EXTS).map((e) => `${b.id}.${e}`)]) { const p = inBooks(f); if (p) return p; } // catalog names, then files imported through the dashboard (<id>.<ext>)
     if (!idx.size) return null;
     for (const h of [...Object.values(b.blobShas || {}), b.sha256].filter(Boolean)) { const n = idx.get(h); const p = n && inBooks(n); if (p) return p; }
     return null;
@@ -117,7 +120,8 @@ export function createLibrary({ dir }) {
       if (!cur) { d.books[id] = c; added++; continue; }
       const seen = new Set(cur.bookmarks.map((b) => `${b.page}|${b.label}`)), more = c.bookmarks.filter((b) => !seen.has(`${b.page}|${b.label}`));
       const note = c.notes && !cur.notes.includes(c.notes) ? (cur.notes ? `${cur.notes}\n\n--- imported ---\n${c.notes}` : c.notes).slice(0, NOTE_MAX) : cur.notes;
-      if (more.length || note !== cur.notes) { d.books[id] = { ...cur, bookmarks: [...cur.bookmarks, ...more].slice(0, MARKS_MAX), notes: note }; merged++; }
+      const curPn = cur.pageNotes || [], seenPn = new Set(curPn.map((n) => `${n.page}|${n.text}`)), morePn = c.pageNotes.filter((n) => !seenPn.has(`${n.page}|${n.text}`));
+      if (more.length || morePn.length || note !== cur.notes) { d.books[id] = { ...cur, bookmarks: [...cur.bookmarks, ...more].slice(0, MARKS_MAX), pageNotes: [...curPn, ...morePn].slice(0, PAGE_NOTES_MAX), notes: note }; merged++; }
     }
     if (added || merged) { d.rev++; save(d); }
     return { added, merged, skipped, rev: d.rev };
@@ -131,13 +135,31 @@ export function createLibrary({ dir }) {
       if (req.method === 'GET' && url.pathname === '/api/library') return send(200, JSON.stringify(list(url.searchParams)));
       if (req.method === 'GET' && bk) return send(200, JSON.stringify(detail(bk[1])));
       if (req.method === 'GET' && url.pathname === '/api/library/review') return send(200, JSON.stringify(review()));
-      if (req.method === 'GET' && url.pathname === '/api/library/summary') return send(200, JSON.stringify(list(new URLSearchParams('limit=1')).stats));
+      if (req.method === 'GET' && url.pathname === '/api/library/summary') { const l = list(new URLSearchParams('limit=1')); return send(200, JSON.stringify({ ...l.stats, recent: l.recent }), 'application/json', { 'cache-control': 'no-store' }); }
+      const up = url.pathname.match(/^\/api\/library\/upload\/([\w-]+)$/);
+      if (req.method === 'POST' && up) return send(200, JSON.stringify(upload(up[1], url.searchParams.get('ext'), await body.raw(UPLOAD_MAX))));
       if (req.method === 'GET' && url.pathname === '/api/library/export') return send(200, JSON.stringify(exportAll(), null, 1), 'application/json', { 'content-disposition': 'attachment; filename="learning-library-progress.json"' });
       if (req.method === 'PUT' && m) { const b = await body(); return send(200, JSON.stringify({ rev: put(m[1], b.progress, b.rev).rev })); }
       if (req.method === 'POST' && url.pathname === '/api/library/import') return send(200, JSON.stringify(importMerge(await body())));
     } catch (e) { return send(e.code || 400, JSON.stringify({ error: e.message })); }
     send(404, '{"error":"not found"}');
   };
-  const file = (id) => { const b = catalog().find((x) => x.id === id), p = b && localFile(b); return p ? { path: p, type: p.endsWith('.pdf') ? 'application/pdf' : 'application/octet-stream' } : null; };
-  return { handle, file, view, list, detail, review, put, importMerge, exportAll, load };
+  const file = (id) => { const b = catalog().find((x) => x.id === id), p = b && localFile(b); return p ? { path: p, type: UPLOAD_EXTS[p.split('.').pop().toLowerCase()] || 'application/octet-stream' } : null; };
+  // Import the user's own copy of a book into books/. Validated by type (magic bytes / valid UTF-8), size and name; never overwrites an existing file.
+  const upload = (id, ext, buf) => {
+    const b = catalog().find((x) => x.id === id); if (!b) throw Object.assign(new Error('unknown book'), { code: 404 });
+    ext = String(ext || '').toLowerCase(); if (!UPLOAD_EXTS[ext]) throw new Error('unsupported file type (use PDF, Markdown or text)');
+    if (!buf || !buf.length) throw new Error('file is empty');
+    if (buf.length > UPLOAD_MAX) throw Object.assign(new Error('file is too large (200 MB max)'), { code: 413 });
+    if (ext === 'pdf') { if (!buf.subarray(0, 1024).includes('%PDF-')) throw new Error('not a valid PDF file'); }
+    else { if (buf.includes(0)) throw new Error('not a text file'); try { new TextDecoder('utf-8', { fatal: true }).decode(buf); } catch { throw new Error('file is not valid UTF-8 text'); } }
+    const name = b.files.find((f) => f.toLowerCase().endsWith(`.${ext}`) && /^[\w.-]+$/.test(f)) || `${id}.${ext}`;
+    if (!/^[\w.-]+$/.test(name) || name.startsWith('.')) throw new Error('unsafe file name');
+    mkdirSync(booksDir, { recursive: true });
+    if (localFile(b)) throw Object.assign(new Error('a local copy already exists; it is never overwritten'), { code: 409 });
+    const target = join(booksDir, name), tmp = join(booksDir, `.${name}.${process.pid}.tmp`);
+    writeFileSync(tmp, buf); try { linkSync(tmp, target); } catch (e) { unlinkSync(tmp); throw e.code === 'EEXIST' ? Object.assign(new Error('a local copy already exists; it is never overwritten'), { code: 409 }) : e; } unlinkSync(tmp); // link = atomic create-if-absent
+    return { ok: true, availability: 'local', bytes: buf.length };
+  };
+  return { handle, file, upload, view, list, detail, review, put, importMerge, exportAll, load };
 }

@@ -47,7 +47,7 @@ test('library list: stats, search, every filter, paging and the empty state', { 
     assert.match(await count(page), /^138 of 138 resources/); assert.equal(await page.locator('tbody tr').count(), 100);  // one page only
     await page.getByRole('button', { name: /Show more \(38 left\)/ }).click(); await page.waitForFunction(() => document.querySelectorAll('tbody tr').length === 138);
     await page.getByLabel('Search library').fill('kafka'); await page.waitForFunction(() => document.querySelectorAll('tbody tr').length === 2);
-    await page.getByLabel('Possible duplicates').check(); await page.waitForFunction(() => document.querySelectorAll('tbody tr').length === 1); assert.match(await page.locator('tbody tr').innerText(), /possible duplicate/);
+    await page.getByLabel('Possible duplicates').check(); await page.waitForFunction(() => document.querySelectorAll('tbody tr').length === 1); assert.match(await page.locator('tbody tr').innerText(), /possible duplicate/i);
     await page.getByLabel('Possible duplicates').uncheck(); await page.getByLabel('Search library').fill('');
     await page.getByLabel('All languages').selectOption('de'); await page.waitForFunction(() => document.querySelectorAll('tbody tr').length === 1); assert.match(await page.locator('tbody tr').innerText(), /Ein deutsches Buch/); assert.match(await page.locator('tbody tr').innerText(), /\(de\)/);
     await page.getByLabel('All languages').selectOption(''); await page.getByLabel('Any access').selectOption('unavailable'); await page.waitForFunction(() => document.querySelectorAll('tbody tr').length === 1); assert.match(await page.locator('tbody tr').innerText(), /Gone Resource/);
@@ -63,14 +63,15 @@ test('detail page: archive link, language, possible duplicate, other editions, e
   const { url } = setup();
   await withBrowser(async (browser) => {
     const page = await browser.newPage();
-    await page.goto(`${url}/#library/gone`); await page.getByRole('heading', { name: 'Gone Resource' }).waitFor();
+    await page.goto(`${url}/#library/gone`); await page.getByRole('heading', { name: 'Gone Resource' }).waitFor(); await page.getByText('About this resource').click();
     assert.equal(await page.getByRole('link', { name: 'Open archived copy' }).getAttribute('href'), 'https://web.archive.org/web/2020/https://dead.example/a');
-    assert.match(await page.getByText(/Unavailable \(link dead\)/).first().innerText(), /dead/); assert.match(await page.getByRole('link', { name: /Open link/ }).innerText(), /last check: dead/);
-    await page.goto(`${url}/#library/german`); await page.getByText(/language: de/).waitFor();
+    assert.match(await page.getByText(/Unavailable \(link dead\)/).first().innerText(), /dead/); assert.equal(await page.locator('main a[href^="http"]:visible').count(), 3); // only inside the opened About panel
+    assert.match(await page.locator('#about-resource dd', { hasText: 'last check' }).innerText(), /last check: Unavailable \(link dead\)/);
+    await page.goto(`${url}/#library/german`); await page.getByText('About this resource').click(); await page.getByText('book (de)').waitFor();
     await page.goto(`${url}/#library/dup-b`); await page.getByText(/Possible duplicate under review of/).waitFor(); await page.getByRole('link', { name: 'Kafka Guide' }).first().click(); await page.getByRole('heading', { name: 'Kafka Guide' }).waitFor(); assert.match(page.url(), /#library\/dup-a$/);
     await page.goto(`${url}/#library/ed2`); await page.getByText('Other editions:').waitFor(); await page.getByRole('link', { name: 'Versioned Book (1st ed.)' }).click(); await page.getByRole('heading', { name: 'Versioned Book (1st ed.)' }).waitFor();
-    await page.goto(`${url}/#library/linked`); await page.getByRole('heading', { name: 'Linked Resource' }).waitFor(); assert.equal(await page.getByRole('link', { name: 'Open link' }).getAttribute('href'), 'https://ok.example/linked'); assert.match(await page.locator('p.sub', { hasText: 'Source:' }).innerText(), /o\/list[\s\S]*p\/other/);
-    await page.goto(`${url}/#library/local-book`); await page.getByRole('button', { name: 'Open' }).waitFor();
+    await page.goto(`${url}/#library/linked`); await page.getByRole('heading', { name: 'Linked Resource' }).waitFor(); await page.getByText('About this resource').click(); assert.equal(await page.getByRole('link', { name: 'Open link' }).getAttribute('href'), 'https://ok.example/linked'); assert.match(await page.locator('#about-resource dd', { hasText: 'o/list' }).first().innerText(), /o\/list/); assert.match(await page.locator('#about-resource dd', { hasText: 'p/other' }).innerText(), /p\/other/);
+    await page.goto(`${url}/#library/local-book`); await page.getByRole('link', { name: 'Read Book' }).waitFor();
     await page.goto(`${url}/#library/does-not-exist`); await page.getByRole('heading', { name: 'Not found' }).waitFor();
   });
 });

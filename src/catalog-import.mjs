@@ -258,6 +258,8 @@ export function applyReviewDecisions(books, items, { hasProgress = () => false }
 // ---------- merge ----------
 const REVIEW_STATUS = new Set(['unverified-copyright', 'link-only', 'cc-by-sa-claimed']);
 export const needsLicenseReview = (b) => REVIEW_STATUS.has(b.license && b.license.status);
+// A book may be marked redistributable (and its file committed) only with a recorded verification: official source URL, evidence text, and the sha256 of the verified file.
+export const licenseOk = (b) => !!b.license && (b.license.redistributable === false || (b.license.redistributable === true && !!b.license.verified && /^https:\/\//.test(b.license.verified.sourceUrl || '') && /^[0-9a-f]{64}$/.test(b.license.verified.sha256 || '') && !!b.license.verified.evidence && !!b.license.note));
 const mkId = (ix, title, key) => { let id = slug(title); if (id.length < 4) id = 'resource'; if (id === 'resource' || ix.ids.has(id)) id = `${id.slice(0, 53)}-${createHash('sha1').update(key || title).digest('hex').slice(0, 6)}`; return id; };
 
 // Merge candidates into `books` (array, mutated). Returns a per-source summary. `review` is the persistent review queue

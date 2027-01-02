@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, existsSync, cpSync } from 'node:fs';
 import { tmpdir, homedir } from 'node:os';
 import { join } from 'node:path';
-import { titleKey, editionOf, canonUrl, parseMarkdown, candidatesFromTree, makeCategorizer, mergeCandidates } from '../src/catalog-import.mjs';
+import { licenseOk, titleKey, editionOf, canonUrl, parseMarkdown, candidatesFromTree, makeCategorizer, mergeCandidates } from '../src/catalog-import.mjs';
 import { createLibrary } from '../src/library.mjs';
 import { createApp } from '../src/server.mjs';
 
@@ -61,10 +61,10 @@ test('parsers: markdown links, table rows, plain lists, tree files; badges, anch
 });
 
 // ---- committed catalog invariants ----
-test('catalog: ids unique, categories canonical, one record per canonical URL, nothing redistributable, all attributed', () => {
+test('catalog: ids unique, categories canonical, one record per canonical URL, redistributable only with verified license, all attributed', () => {
   assert.equal(new Set(books.map((b) => b.id)).size, books.length);
   const names = new Set(categorizer.names); assert.equal(names.size, cats.length);
-  for (const b of books) { assert.ok(names.has(b.category), `non-canonical category ${b.category}`); assert.ok(b.source && b.source.name && b.source.url && b.license.status); assert.equal(b.license.redistributable, false); assert.match(b.id, /^[\w-]+$/); }
+  for (const b of books) { assert.ok(names.has(b.category), `non-canonical category ${b.category}`); assert.ok(b.source && b.source.name && b.source.url && b.license.status); assert.ok(licenseOk(b), `${b.id}: redistributable without verified license`); assert.match(b.id, /^[\w-]+$/); }
   const seen = new Map(); for (const b of books) for (const u of [b.url, ...(b.altUrls || [])].filter(Boolean)) { const k = canonUrl(u); assert.ok(!seen.has(k) || seen.get(k) === b.id, `URL ${u} on ${b.id} and ${seen.get(k)}`); seen.set(k, b.id); }
   const sigs = new Map(); for (const b of books.filter((x) => !x.versionOf)) { const k = `${titleKey(b.title)}|${editionOf(b.title)}|${(b.author || '').toLowerCase()}`; assert.ok(!sigs.has(k) || !b.author, `duplicate title+author+edition: ${b.id} / ${sigs.get(k)}`); sigs.set(k, b.id); }
 });
@@ -95,6 +95,8 @@ test('dashboard: totals, search, filters, external link, and progress survives r
     await page.getByLabel('Search library').fill(ext.title.slice(0, 25)); assert.match(await page.locator('p.sub', { hasText: 'resources' }).first().innerText(), /of \d+ resources/);
     await page.getByRole('link', { name: ext.title, exact: true }).first().click();
     await page.getByRole('heading', { name: ext.title }).waitFor();
+    assert.equal(await page.locator('main a[href^="http"]:visible').count(), 0);                                     // no external links or URLs in the default view
+    await page.getByText('About this resource').click();                                                           // source links live in the About panel, not the main view
     assert.equal(await page.getByRole('link', { name: 'Open link' }).getAttribute('href'), ext.url);                 // external resource opens its link
     await page.getByLabel('Reading status').selectOption('reading'); await page.getByLabel('Current page').fill('7'); await page.getByLabel('Personal notes').fill('kept');
     await page.getByRole('button', { name: 'Save progress' }).click(); await page.getByText('Saved').waitFor();
@@ -113,6 +115,6 @@ test('#overview shows library totals of unique resources', { skip: existsSync(PW
   try {
     const page = await browser.newPage(); await page.goto(`http://127.0.0.1:${srv.address().port}/#overview`);
     const box = page.locator('#overview-library'); await box.waitFor();
-    assert.equal(await box.locator('.card .n').first().innerText(), String(books.length)); assert.match(await box.innerText(), /In progress[\s\S]*Completed/);
+    assert.equal(await box.locator('.card .n').first().innerText(), String(books.length)); assert.match(await box.innerText(), /Currently reading[\s\S]*Books completed/);
   } finally { await browser.close(); srv.closeAllConnections(); srv.close(); }
 });

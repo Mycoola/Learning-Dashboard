@@ -63,7 +63,9 @@ test('provisional entries and review queue are consistent', () => {
   for (const i of q.filter((x) => x.decision)) assert.ok(['merge', 'separate'].includes(i.decision));
   for (const b of books.filter((x) => x.urlRepair)) assert.ok((b.altUrls || []).some((u) => canonUrl(u) === canonUrl(b.urlRepair.from)), `${b.id}: original URL not preserved`); // repairs keep the old URL
 });
-test('no binary book files are tracked', () => {
+test('no binary book files are tracked, except the files of catalog entries with a verified redistributable license', () => {
+  const cat = JSON.parse(readFileSync(new URL('../learning/library/catalog.json', import.meta.url), 'utf8')).books;
+  const allowed = new Set(cat.filter((x) => x.license.redistributable === true && x.license.verified).flatMap((x) => x.files.map((f) => `learning/library/books/${f}`)));
   const tracked = execSync('git ls-files -co --exclude-standard', { encoding: 'utf8' }).split('\n').filter((f) => /\.(pdf|epub|mobi|djvu|rar|zip)$/i.test(f) || f.includes('.import-cache') || f.endsWith('.hash-cache.json'));
-  assert.deepEqual(tracked, []);
+  assert.deepEqual(tracked.filter((f) => !allowed.has(f)), []);
 });

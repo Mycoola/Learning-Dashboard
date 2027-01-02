@@ -3,7 +3,18 @@ node_modules/
 # Private book files are never committed (see learning/library/README.md)
 learning/library/books/*
 !learning/library/books/.gitkeep
+# Verified redistributable books (license.redistributable with license.verified in the catalog; enforced by tests/library.test.mjs)
+!learning/library/books/PythonNotesForProfessionals.pdf
+!learning/library/books/AlgorithmsNotesForProfessionals.pdf
+!learning/library/books/CSharpNotesForProfessionals.pdf
+!learning/library/books/EntityFrameworkNotesForProfessionals.pdf
+!learning/library/books/MicrosoftSQLServerNotesForProfessionals.pdf
+!learning/library/books/PostgreSQLNotesForProfessionals.pdf
 *.tmp
 
 # Importer fetch cache (resumable, regenerable)
 learning/library/.import-cache/
+
+# Progress safety copies made by the server (the progress JSON files themselves are committed manually by the user)
+learning/progress/*.bak
+learning/progress/*.pre-migration-*.json

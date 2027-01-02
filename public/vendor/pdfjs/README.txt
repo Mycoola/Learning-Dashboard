@@ -1,0 +1,1 @@
+pdfjs-dist 6.5.438 (Apache-2.0), LEGACY build, vendored unmodified from the npm package legacy/build/ directory (works in older browsers and Node; the modern build needs Uint8Array.toHex). Not an npm dependency of this project.
