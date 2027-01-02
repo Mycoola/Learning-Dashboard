@@ -15,12 +15,16 @@ const fail = (msg, code = 400) => Object.assign(new Error(msg), { code });
 const str = (v, n) => (typeof v === 'string' ? v.trim().slice(0, n) : '');
 const dayKey = (t) => new Date(t).toLocaleDateString('sv-SE');
 
-// Retry policy for a feed that just failed. `failures` = consecutive failures including this one, `retryAfterMs` = server hint (0 if none),
+// Retry policy for a feed that just failed. `failures` = consecutive failures including this one, `retryAfter` = server hint in ms (0 if none),
 // `intervalMs` = the normal refresh interval. Returns how long to wait before the next attempt.
-// TODO(human): decide the policy. Trade-offs: how fast to back off, a cap so a recovered feed is noticed within a day, jitter so failing feeds don't
-// retry in lockstep, and whether a feed that has failed for weeks should drop to a slower "probe" cadence. The default below is a plain capped doubling.
-export function backoffMs(failures, retryAfter, intervalMs) {
-  return Math.max(retryAfter, Math.min(intervalMs * 2 ** Math.max(0, failures - 1), DAY));
+//  - doubles from the normal interval (30 min, 1 h, 2 h, ...) and is capped at 24 h, so a feed that recovers is noticed within a day;
+//  - after PROBE_AFTER consecutive failures (about two weeks of a dead feed) it drops to a slow probe every 3 days, which stops wasting requests on abandoned feeds;
+//  - +/-10 % jitter so feeds that failed together (an outage, an imported batch) do not retry in lockstep;
+//  - a server's Retry-After is a floor and is never shortened by the jitter.
+const PROBE_AFTER = 20, PROBE_MS = 3 * DAY;
+export function backoffMs(failures, retryAfter, intervalMs, random = Math.random) {
+  const base = failures >= PROBE_AFTER ? PROBE_MS : Math.min(intervalMs * 2 ** Math.max(0, failures - 1), DAY);
+  return Math.max(retryAfter, Math.round(base * (0.9 + random() * 0.2)));
 }
 
 export function createFeeds({ dir, autoSync = false, intervalMs = 30 * 60e3, concurrency = 6, perHost = 2, fetcher = fetchFeed, fetchOpts = {}, now = Date.now, allowPrivate = false } = {}) {

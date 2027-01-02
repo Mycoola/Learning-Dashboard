@@ -110,10 +110,14 @@ test('failures back off, honour Retry-After and recover', async () => {
   let mode = 'fail', t = Date.parse('2027-01-02T12:00:00Z'); const fetcher = async (url) => { if (mode === 'fail') throw new Error('connection refused'); if (mode === 'limit') return { status: 429, headers: { 'retry-after': '7200' }, body: Buffer.alloc(0), url }; return { status: 200, headers: {}, body: Buffer.from(ATOM), url }; };
   const f = createFeeds({ dir: mkdtempSync(join(tmpdir(), 'feeds-')), fetcher, now: () => t, intervalMs: 3600e3 }); f.importOpml('<opml><body><outline type="rss" text="A" xmlUrl="https://atom.example.com/atom.xml"/></body></opml>');
   const run = async () => { f.refresh(); await f.idle(); return f.subscriptions(q({})).rows[0]; };
-  let r = await run(); assert.equal(r.failures, 1); assert.equal(r.state, 'failing'); assert.equal(f.due().length, 0); t += 3600e3 + 1; assert.equal(f.due().length, 1);
-  mode = 'limit'; r = await run(); assert.equal(r.failures, 2); t += 3600e3; assert.equal(f.due().length, 0, 'Retry-After (2 h) extends the wait past the computed backoff'); t += 3600e3 + 1; assert.equal(f.due().length, 1);
+  let r = await run(); assert.equal(r.failures, 1); assert.equal(r.state, 'failing'); assert.equal(f.due().length, 0); t += 1.25 * 3600e3; assert.equal(f.due().length, 1); // 1 h backoff + up to 10 % jitter
+  mode = 'limit'; r = await run(); assert.equal(r.failures, 2); t += 3600e3; assert.equal(f.due().length, 0, 'Retry-After (2 h) extends the wait past the computed backoff'); t += 1.25 * 3600e3; assert.equal(f.due().length, 1);
   mode = 'ok'; t += 24 * 3600e3; r = await run(); assert.equal(r.failures, 0); assert.equal(r.state, 'ok'); assert.equal(f.articles(q({})).total, 1);
-  assert.ok(backoffMs(1, 0, 1000) >= 1000 && backoffMs(50, 0, 1000) <= 864e5 && backoffMs(1, 5000, 1000) >= 5000);
+  const lo = () => 0, hi = () => 0.999999;
+  assert.equal(backoffMs(1, 0, 1000, lo), 900); assert.ok(backoffMs(1, 0, 1000, hi) <= 1100); assert.equal(backoffMs(3, 0, 1000, () => 0.5), 4000); // doubling
+  assert.ok(backoffMs(15, 0, 3600e3, hi) <= 864e5 * 1.1 && backoffMs(15, 0, 3600e3, lo) >= 864e5 * 0.9, 'capped near 24 h');
+  assert.ok(backoffMs(20, 0, 3600e3, lo) >= 3 * 864e5 * 0.9, 'dead feeds are probed every ~3 days');
+  assert.equal(backoffMs(1, 5000, 1000, hi), 5000, 'Retry-After is a floor'); assert.equal(backoffMs(1, 864e5, 1000, lo), 864e5);
 });
 test('reading state: read/unread, later, bookmarks, favorites, notes, library topics, activity, mark-all-read', async () => {
   const dir = mkdtempSync(join(tmpdir(), 'feeds-')), f = mk(dir); f.importOpml(OPML); f.refresh(); await f.idle();
