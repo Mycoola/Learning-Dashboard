@@ -3763,13 +3763,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "Riptutorial-algorithm.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 327,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Content is released under Creative Commons BY-SA (notice inside the book; contributors are credited at the end of the book). Derived from Stack Overflow Documentation; images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://riptutorial.com/Download/algorithm.pdf",
+     "evidence": "The book itself (page 15) states: \"Text content is released under Creative Commons BY-SA\". The file was fetched from the publisher's own download URL (https://riptutorial.com/Download/algorithm.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "8e6db33737c0027bd0dfa8633e3f0cadbbbf720315a865f3daaaacd9d407eaf5",
+     "bytes": 3791552,
+     "pages": 327
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -18320,13 +18330,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "LinuxTraining-linuxnet.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 294,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "gfdl-1.3",
+    "redistributable": true,
+    "note": "Licensed under the GNU Free Documentation License 1.3 or any later version (notice inside the book; the license text is included in it). Keep the notices and license text when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://linux-training.be/linuxnet.pdf",
+     "evidence": "The book itself (page 2) states: \"GNU Free Documentation License 1.3 or later\". The file was fetched from the publisher's own download URL (https://linux-training.be/linuxnet.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "3bb708a28cf093b221fa46b96e8475c72d5a46590951788d6aee98d08bc3ef70",
+     "bytes": 6095941,
+     "pages": 294
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -26754,13 +26774,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "Riptutorial-arduino.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 92,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Content is released under Creative Commons BY-SA (notice inside the book; contributors are credited at the end of the book). Derived from Stack Overflow Documentation; images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://riptutorial.com/Download/arduino.pdf",
+     "evidence": "The book itself (page 8) states: \"Text content is released under Creative Commons BY-SA\". The file was fetched from the publisher's own download URL (https://riptutorial.com/Download/arduino.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "d058feff9e96171d08ec32621b971bca754836af47e484a20b72d0a0fdd3858a",
+     "bytes": 2575288,
+     "pages": 92
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -27348,13 +27378,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "ProgrammingGroundUp-1-0-booksize.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 326,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "gfdl-1.1",
+    "redistributable": true,
+    "note": "Licensed under the GNU Free Documentation License 1.1 or any later version (notice inside the book; the license text is included in it). Keep the notices and license text when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://savannah.nongnu.org/projects/pgubook/",
+     "evidence": "The book itself (page 2) states: \"GNU Free Documentation License 1.1 or later\". The file was fetched from the publisher's own download URL (https://download-mirror.savannah.gnu.org/releases/pgubook/ProgrammingGroundUp-1-0-booksize.pdf). The Savannah project page also lists \"License: GNU Free Documentation License\".",
+     "sha256": "663bd554622af154a94e0363fbd8b5b3e93137247f6eeada77005c911ec74513",
+     "bytes": 1383853,
+     "pages": 326
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -29823,13 +29863,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "learning_gnu_c.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 68,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "gfdl-1.2",
+    "redistributable": true,
+    "note": "Licensed under the GNU Free Documentation License 1.2 or any later version (notice inside the book; the license text is included in it). Keep the notices and license text when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://download-mirror.savannah.gnu.org/releases/c-prog-book/learning_gnu_c.pdf",
+     "evidence": "The book itself (page 4) states: \"GNU Free Documentation License 1.2 or later\". The file was fetched from the publisher's own download URL (https://download-mirror.savannah.gnu.org/releases/c-prog-book/learning_gnu_c.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "d8b36a9e202a400807e0d4691c0c62c9dc0c8b45b272e7c0bc333aada925e1cd",
+     "bytes": 352355,
+     "pages": 68
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -30628,13 +30678,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "Riptutorial-csharp-language.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 1008,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Content is released under Creative Commons BY-SA (notice inside the book; contributors are credited at the end of the book). Derived from Stack Overflow Documentation; images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://riptutorial.com/Download/csharp-language.pdf",
+     "evidence": "The book itself (page 55) states: \"Text content is released under Creative Commons BY-SA\". The file was fetched from the publisher's own download URL (https://riptutorial.com/Download/csharp-language.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "48159cf698fd81db8eff9d987f8d3ef91be6d4ae6115356c84a7b7e5e79db11c",
+     "bytes": 6688075,
+     "pages": 1008
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -31736,13 +31796,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "Riptutorial-cplusplus.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 897,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Content is released under Creative Commons BY-SA (notice inside the book; contributors are credited at the end of the book). Derived from Stack Overflow Documentation; images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://riptutorial.com/Download/cplusplus.pdf",
+     "evidence": "The book itself (page 44) states: \"Text content is released under Creative Commons BY-SA\". The file was fetched from the publisher's own download URL (https://riptutorial.com/Download/cplusplus.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "5759c8f76e01f00393029930f5f51b48dce84849be96546f699bd52a124de347",
+     "bytes": 5079453,
+     "pages": 897
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -33098,13 +33168,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "Riptutorial-coldfusion.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 51,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Content is released under Creative Commons BY-SA (notice inside the book; contributors are credited at the end of the book). Derived from Stack Overflow Documentation; images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://riptutorial.com/Download/coldfusion.pdf",
+     "evidence": "The book itself (page 8) states: \"Text content is released under Creative Commons BY-SA\". The file was fetched from the publisher's own download URL (https://riptutorial.com/Download/coldfusion.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "37f83a866b7b7da150246c100a76ad933ede05e53a907483ea60e43ee2a4b2b3",
+     "bytes": 1043742,
+     "pages": 51
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -33433,13 +33513,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "Riptutorial-dart.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 42,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Content is released under Creative Commons BY-SA (notice inside the book; contributors are credited at the end of the book). Derived from Stack Overflow Documentation; images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://riptutorial.com/Download/dart.pdf",
+     "evidence": "The book itself (page 6) states: \"Text content is released under Creative Commons BY-SA\". The file was fetched from the publisher's own download URL (https://riptutorial.com/Download/dart.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "e354729f0058718585c89f7dce25ef304e792692e98611c7cdb1edadb76de6f6",
+     "bytes": 998499,
+     "pages": 42
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -34112,13 +34202,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "Riptutorial-elixir-language.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 97,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Content is released under Creative Commons BY-SA (notice inside the book; contributors are credited at the end of the book). Derived from Stack Overflow Documentation; images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://riptutorial.com/Download/elixir-language.pdf",
+     "evidence": "The book itself (page 10) states: \"Text content is released under Creative Commons BY-SA\". The file was fetched from the publisher's own download URL (https://riptutorial.com/Download/elixir-language.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "97cf339aeeb10dfb80737c4311a3c7a6caa55b4cc30359285b55ddc840df7f7a",
+     "bytes": 1227856,
+     "pages": 97
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -36787,13 +36887,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "Riptutorial-graphql.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 12,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Content is released under Creative Commons BY-SA (notice inside the book; contributors are credited at the end of the book). Derived from Stack Overflow Documentation; images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://riptutorial.com/Download/graphql.pdf",
+     "evidence": "The book itself (page 3) states: \"Text content is released under Creative Commons BY-SA\". The file was fetched from the publisher's own download URL (https://riptutorial.com/Download/graphql.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "bfea1ad108fb20fdbfab0e4835af83508d1e4d45be84c32fc49e1b50525a4a20",
+     "bytes": 1086769,
+     "pages": 12
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -39178,13 +39288,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "Riptutorial-sass.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 53,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Content is released under Creative Commons BY-SA (notice inside the book; contributors are credited at the end of the book). Derived from Stack Overflow Documentation; images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://riptutorial.com/Download/sass.pdf",
+     "evidence": "The book itself (page 6) states: \"Text content is released under Creative Commons BY-SA\". The file was fetched from the publisher's own download URL (https://riptutorial.com/Download/sass.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "05a3c8f544189d252ec27e5a19b36d66bad152c98c0e0f8cd92584a296b1599c",
+     "bytes": 1032884,
+     "pages": 53
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -41217,13 +41337,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "Riptutorial-java-language.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 1225,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Content is released under Creative Commons BY-SA (notice inside the book; contributors are credited at the end of the book). Derived from Stack Overflow Documentation; images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://riptutorial.com/Download/java-language.pdf",
+     "evidence": "The book itself (page 69) states: \"Text content is released under Creative Commons BY-SA\". The file was fetched from the publisher's own download URL (https://riptutorial.com/Download/java-language.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "6ef5f0de1a3d0f8e44beb62c65029cd659112a09948258ba0744f80568d7e94b",
+     "bytes": 6550114,
+     "pages": 1225
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -47312,13 +47442,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "Riptutorial-vue-js.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 93,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Content is released under Creative Commons BY-SA (notice inside the book; contributors are credited at the end of the book). Derived from Stack Overflow Documentation; images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://riptutorial.com/Download/vue-js.pdf",
+     "evidence": "The book itself (page 9) states: \"Text content is released under Creative Commons BY-SA\". The file was fetched from the publisher's own download URL (https://riptutorial.com/Download/vue-js.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "18cb83ef63a310e1fbab0fc9489517b91c40ec5b895b3bfe341f7c960db41839",
+     "bytes": 1210084,
+     "pages": 93
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -47453,13 +47593,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "Riptutorial-jenkins.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 39,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Content is released under Creative Commons BY-SA (notice inside the book; contributors are credited at the end of the book). Derived from Stack Overflow Documentation; images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://riptutorial.com/Download/jenkins.pdf",
+     "evidence": "The book itself (page 4) states: \"Text content is released under Creative Commons BY-SA\". The file was fetched from the publisher's own download URL (https://riptutorial.com/Download/jenkins.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "2cc9c8f6fafbdd9b8eb11237cfbeea157b85c9009bdf264e013a2b0425448f11",
+     "bytes": 1610503,
+     "pages": 39
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -47828,13 +47978,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "Riptutorial-kotlin.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 118,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Content is released under Creative Commons BY-SA (notice inside the book; contributors are credited at the end of the book). Derived from Stack Overflow Documentation; images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://riptutorial.com/Download/kotlin.pdf",
+     "evidence": "The book itself (page 12) states: \"Text content is released under Creative Commons BY-SA\". The file was fetched from the publisher's own download URL (https://riptutorial.com/Download/kotlin.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "e47b577b50083dac98eadaf402e5b18145a1f04359b5f954a406586e770458cc",
+     "bytes": 1326242,
+     "pages": 118
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -48717,13 +48877,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "LinuxTraining-linuxfun.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 365,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "gfdl-1.3",
+    "redistributable": true,
+    "note": "Licensed under the GNU Free Documentation License 1.3 or any later version (notice inside the book; the license text is included in it). Keep the notices and license text when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://linux-training.be/linuxfun.pdf",
+     "evidence": "The book itself (page 2) states: \"GNU Free Documentation License 1.3 or later\". The file was fetched from the publisher's own download URL (https://linux-training.be/linuxfun.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "e9f7e1f23006305dcce4dc394eb5273e57f8191606159c7c6f2e6ceb3a357cc7",
+     "bytes": 7022363,
+     "pages": 365
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -48850,13 +49020,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "LinuxTraining-linuxsec.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 129,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "gfdl-1.3",
+    "redistributable": true,
+    "note": "Licensed under the GNU Free Documentation License 1.3 or any later version (notice inside the book; the license text is included in it). Keep the notices and license text when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://linux-training.be/linuxsec.pdf",
+     "evidence": "The book itself (page 2) states: \"GNU Free Documentation License 1.3 or later\". The file was fetched from the publisher's own download URL (https://linux-training.be/linuxsec.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "1f6dfb567349a5ad82ab4f14c990012fef6d7b1440c2e72e627e2f92df5a722e",
+     "bytes": 1268014,
+     "pages": 129
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -48878,13 +49058,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "LinuxTraining-linuxsrv.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 266,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "gfdl-1.3",
+    "redistributable": true,
+    "note": "Licensed under the GNU Free Documentation License 1.3 or any later version (notice inside the book; the license text is included in it). Keep the notices and license text when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://linux-training.be/linuxsrv.pdf",
+     "evidence": "The book itself (page 2) states: \"GNU Free Documentation License 1.3 or later\". The file was fetched from the publisher's own download URL (https://linux-training.be/linuxsrv.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "d7fcd1fcbf2da1cfe4cabff48bb0c952e369c5a7a20783a518d0d9709f9845c5",
+     "bytes": 6174258,
+     "pages": 266
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -48906,13 +49096,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "LinuxTraining-linuxsto.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 278,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "gfdl-1.3",
+    "redistributable": true,
+    "note": "Licensed under the GNU Free Documentation License 1.3 or any later version (notice inside the book; the license text is included in it). Keep the notices and license text when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://linux-training.be/linuxsto.pdf",
+     "evidence": "The book itself (page 2) states: \"GNU Free Documentation License 1.3 or later\". The file was fetched from the publisher's own download URL (https://linux-training.be/linuxsto.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "a38423626df96dff8b360582bcbe11b6e39371458d42035fd69e0d06d1bfe590",
+     "bytes": 1827908,
+     "pages": 278
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -48962,13 +49162,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "LinuxTraining-linuxsys.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 385,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "gfdl-1.3",
+    "redistributable": true,
+    "note": "Licensed under the GNU Free Documentation License 1.3 or any later version (notice inside the book; the license text is included in it). Keep the notices and license text when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://linux-training.be/linuxsys.pdf",
+     "evidence": "The book itself (page 2) states: \"GNU Free Documentation License 1.3 or later\". The file was fetched from the publisher's own download URL (https://linux-training.be/linuxsys.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "6838c2da6f5ba8b74c3f3fdf4be5f9393422eeb4b7c952a4a4ee4c721caae1a7",
+     "bytes": 3225107,
+     "pages": 385
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -50027,13 +50237,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "Riptutorial-lua.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 89,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Content is released under Creative Commons BY-SA (notice inside the book; contributors are credited at the end of the book). Derived from Stack Overflow Documentation; images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://riptutorial.com/Download/lua.pdf",
+     "evidence": "The book itself (page 8) states: \"Text content is released under Creative Commons BY-SA\". The file was fetched from the publisher's own download URL (https://riptutorial.com/Download/lua.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "6d19fcf99e13aac2001af6b164fae792849aa1efd929418b0511c4b2dd31f4c4",
+     "bytes": 1170908,
+     "pages": 89
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -51117,13 +51337,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "Riptutorial-mongodb.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 86,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Content is released under Creative Commons BY-SA (notice inside the book; contributors are credited at the end of the book). Derived from Stack Overflow Documentation; images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://riptutorial.com/Download/mongodb.pdf",
+     "evidence": "The book itself (page 8) states: \"Text content is released under Creative Commons BY-SA\". The file was fetched from the publisher's own download URL (https://riptutorial.com/Download/mongodb.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "6f1f74a87699a3c8709414a5ce53d3eb9c96029b23d591071cf4c989101a64ff",
+     "bytes": 1258569,
+     "pages": 86
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -51301,13 +51531,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "Riptutorial-mysql.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 272,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Content is released under Creative Commons BY-SA (notice inside the book; contributors are credited at the end of the book). Derived from Stack Overflow Documentation; images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://riptutorial.com/Download/mysql.pdf",
+     "evidence": "The book itself (page 21) states: \"Text content is released under Creative Commons BY-SA\". The file was fetched from the publisher's own download URL (https://riptutorial.com/Download/mysql.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "83b84954a65e919637ca174e9cfa8425874aa8443a858b400237ab4ef1592b93",
+     "bytes": 2185288,
+     "pages": 272
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -54620,13 +54860,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "Riptutorial-laravel.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 216,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Content is released under Creative Commons BY-SA (notice inside the book; contributors are credited at the end of the book). Derived from Stack Overflow Documentation; images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://riptutorial.com/Download/laravel.pdf",
+     "evidence": "The book itself (page 17) states: \"Text content is released under Creative Commons BY-SA\". The file was fetched from the publisher's own download URL (https://riptutorial.com/Download/laravel.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "750e097a29f59ce6e895bf9d54d15343013e264cd82e448e0e66c1a34d4b9959",
+     "bytes": 1651818,
+     "pages": 216
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -60124,13 +60374,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "Riptutorial-django-rest-framework.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 40,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Content is released under Creative Commons BY-SA (notice inside the book; contributors are credited at the end of the book). Derived from Stack Overflow Documentation; images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://riptutorial.com/Download/django-rest-framework.pdf",
+     "evidence": "The book itself (page 5) states: \"Text content is released under Creative Commons BY-SA\". The file was fetched from the publisher's own download URL (https://riptutorial.com/Download/django-rest-framework.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "68a313c0a7eb28fc25c660867d551c85217f2fc9f60a81f84942ed360656de30",
+     "bytes": 980093,
+     "pages": 40
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -64583,13 +64843,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "Riptutorial-rust.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 184,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Content is released under Creative Commons BY-SA (notice inside the book; contributors are credited at the end of the book). Derived from Stack Overflow Documentation; images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://riptutorial.com/Download/rust.pdf",
+     "evidence": "The book itself (page 15) states: \"Text content is released under Creative Commons BY-SA\". The file was fetched from the publisher's own download URL (https://riptutorial.com/Download/rust.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "676b193b2ff31e36c7768d2b3fe1765be8db9889ff4307380d26068498f1519e",
+     "bytes": 1528865,
+     "pages": 184
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -67207,13 +67477,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "Riptutorial-sql.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 221,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Content is released under Creative Commons BY-SA (notice inside the book; contributors are credited at the end of the book). Derived from Stack Overflow Documentation; images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://riptutorial.com/Download/sql.pdf",
+     "evidence": "The book itself (page 19) states: \"Text content is released under Creative Commons BY-SA\". The file was fetched from the publisher's own download URL (https://riptutorial.com/Download/sql.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "fe61329302b9202ada35698e2599df57eb8158120240901b72fec4200fd4f500",
+     "bytes": 2054614,
+     "pages": 221
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -67775,13 +68055,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "Riptutorial-microsoft-sql-server.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 361,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Content is released under Creative Commons BY-SA (notice inside the book; contributors are credited at the end of the book). Derived from Stack Overflow Documentation; images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://riptutorial.com/Download/microsoft-sql-server.pdf",
+     "evidence": "The book itself (page 27) states: \"Text content is released under Creative Commons BY-SA\". The file was fetched from the publisher's own download URL (https://riptutorial.com/Download/microsoft-sql-server.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "5703bc157236d1fe7e72a97c86bd39ef381ee8a37c897b5a0e3060ca2dd85d71",
+     "bytes": 2636379,
+     "pages": 361
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -266314,13 +266604,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "RE4B-DE.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 717,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa-4.0",
+    "redistributable": true,
+    "note": "Licensed under Creative Commons Attribution-ShareAlike 4.0 (notice inside the book). Keep attribution and the license notice when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://beginners.re/RE4B-DE.pdf",
+     "evidence": "The book itself (page 2) states: \"Creative Commons Attribution-ShareAlike 4.0\". The file was fetched from the publisher's own download URL (https://beginners.re/RE4B-DE.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "968c81da51d8363dee392b6a4503396e11f5d797f2775e219f331b68fca8aa0f",
+     "bytes": 5360081,
+     "pages": 717
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -272392,13 +272692,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "Riptutorial-amazon-dynamodb-es.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 21,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Content is released under Creative Commons BY-SA (notice inside the book; contributors are credited at the end of the book). Derived from Stack Overflow Documentation; images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://riptutorial.com/Download/amazon-dynamodb-es.pdf",
+     "evidence": "The book itself (page 4) states: \"Text content is released under Creative Commons BY-SA\". The file was fetched from the publisher's own download URL (https://riptutorial.com/Download/amazon-dynamodb-es.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "df25c0283f4b83adb07e234db89d7a01d52ed77c7e778914680ad88671d68030",
+     "bytes": 910033,
+     "pages": 21
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -273976,13 +274286,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "Riptutorial-typescript-es.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 124,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Content is released under Creative Commons BY-SA (notice inside the book; contributors are credited at the end of the book). Derived from Stack Overflow Documentation; images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://riptutorial.com/Download/typescript-es.pdf",
+     "evidence": "The book itself (page 10) states: \"Text content is released under Creative Commons BY-SA\". The file was fetched from the publisher's own download URL (https://riptutorial.com/Download/typescript-es.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "e1968551332d1cbec08eaadacccbfdd74d346956169ea1b05e894a5d39977333",
+     "bytes": 1518660,
+     "pages": 124
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -274062,13 +274382,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "Riptutorial-angular-es.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 39,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Content is released under Creative Commons BY-SA (notice inside the book; contributors are credited at the end of the book). Derived from Stack Overflow Documentation; images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://riptutorial.com/Download/angular-es.pdf",
+     "evidence": "The book itself (page 4) states: \"Text content is released under Creative Commons BY-SA\". The file was fetched from the publisher's own download URL (https://riptutorial.com/Download/angular-es.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "e95dacac0ea809353a4cdabddc87eb505c2fd31ebcf167f6ece6c9f37015e493",
+     "bytes": 1122623,
+     "pages": 39
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -274091,13 +274421,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "Riptutorial-angular-2-es.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 275,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa",
+    "redistributable": true,
+    "note": "Content is released under Creative Commons BY-SA (notice inside the book; contributors are credited at the end of the book). Derived from Stack Overflow Documentation; images may be copyright of their respective owners. Keep attribution when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://riptutorial.com/Download/angular-2-es.pdf",
+     "evidence": "The book itself (page 18) states: \"Text content is released under Creative Commons BY-SA\". The file was fetched from the publisher's own download URL (https://riptutorial.com/Download/angular-2-es.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "08de0ab0b153afdd192817734a72350432a94c10bee7933e345ba2784565bf94",
+     "bytes": 1988487,
+     "pages": 275
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -276464,13 +276804,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "RE4B-FR.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 1376,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa-4.0",
+    "redistributable": true,
+    "note": "Licensed under Creative Commons Attribution-ShareAlike 4.0 (notice inside the book). Keep attribution and the license notice when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://beginners.re/RE4B-FR.pdf",
+     "evidence": "The book itself (page 2) states: \"Creative Commons Attribution-ShareAlike 4.0\". The file was fetched from the publisher's own download URL (https://beginners.re/RE4B-FR.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "daace8f3d48c03fe08be9da018355d402d61ba3d45ba26f5afa8041a145755d5",
+     "bytes": 12119423,
+     "pages": 1376
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -283159,13 +283509,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "RE4B-IT.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 339,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa-4.0",
+    "redistributable": true,
+    "note": "Licensed under Creative Commons Attribution-ShareAlike 4.0 (notice inside the book). Keep attribution and the license notice when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://beginners.re/RE4B-IT.pdf",
+     "evidence": "The book itself (page 2) states: \"Creative Commons Attribution-ShareAlike 4.0\". The file was fetched from the publisher's own download URL (https://beginners.re/RE4B-IT.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "1828b424d3f051b325c732f173c9ffa82db2dc3afec4558eac78c823718b10e9",
+     "bytes": 2264928,
+     "pages": 339
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -287035,13 +287395,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "RE4B-JA.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 591,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa-4.0",
+    "redistributable": true,
+    "note": "Licensed under Creative Commons Attribution-ShareAlike 4.0 (notice inside the book). Keep attribution and the license notice when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://beginners.re/RE4B-JA.pdf",
+     "evidence": "The book itself (page 2) states: \"CC BY-SA 4.0\". The file was fetched from the publisher's own download URL (https://beginners.re/RE4B-JA.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "ccf6aba4aa5167ee36da98b5a1c5beaba9227380f7457bffc73724a469d3d7f3",
+     "bytes": 4454583,
+     "pages": 591
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
@@ -296014,13 +296384,23 @@
    "formats": [
     "pdf"
    ],
-   "files": [],
+   "files": [
+    "RE4B-PL.pdf"
+   ],
    "type": "book",
-   "totalPagesHint": null,
+   "totalPagesHint": 172,
    "license": {
-    "status": "link-only",
-    "redistributable": false,
-    "note": "External link; the linked work's own license is unverified. The list itself is CC-BY-4.0."
+    "status": "cc-by-sa-4.0",
+    "redistributable": true,
+    "note": "Licensed under Creative Commons Attribution-ShareAlike 4.0 (notice inside the book). Keep attribution and the license notice when redistributing.",
+    "verified": {
+     "at": "2027-01-02",
+     "sourceUrl": "https://beginners.re/RE4B-PL.pdf",
+     "evidence": "The book itself (page 2) states: \"Creative Commons Attribution-ShareAlike 4.0\". The file was fetched from the publisher's own download URL (https://beginners.re/RE4B-PL.pdf). The publisher site shows no license text readable without scripts, so the notice inside the book is the evidence.",
+     "sha256": "421540bcec72931e9b254af28bcda24f44f1be1c4497b1c3682b0c70677ee1e8",
+     "bytes": 1134323,
+     "pages": 172
+    }
    },
    "source": {
     "name": "EbookFoundation/free-programming-books",
