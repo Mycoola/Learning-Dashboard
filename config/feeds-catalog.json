@@ -1,0 +1,447 @@
+{
+ "note": "Curated starter directory. Run `node scripts/verify-feed-catalog.mjs --write` to re-verify every URL (fetch + parse) and drop dead ones.",
+ "verified": null,
+ "collections": [
+  {
+   "id": "salesforce-development",
+   "title": "Salesforce Development",
+   "description": "Official and community sources for building on the Salesforce platform.",
+   "topics": [
+    "Salesforce",
+    "Development"
+   ],
+   "feeds": [
+    {
+     "url": "https://developer.salesforce.com/blogs/feed"
+    },
+    {
+     "url": "https://www.salesforceben.com/feed/"
+    },
+    {
+     "url": "https://engineering.salesforce.com/feed/"
+    },
+    {
+     "url": "https://www.apexhours.com/feed/"
+    },
+    {
+     "url": "https://www.sfdc99.com/feed/"
+    },
+    {
+     "url": "https://unofficialsf.com/feed/"
+    },
+    {
+     "url": "https://www.salesforce.com/blog/feed/"
+    },
+    {
+     "url": "https://salesforcedevops.net/index.php/feed/"
+    }
+   ]
+  },
+  {
+   "id": "apex-lightning",
+   "title": "Apex and Lightning",
+   "description": "Apex, Lightning Web Components and platform engineering.",
+   "topics": [
+    "Salesforce",
+    "Apex",
+    "Lightning"
+   ],
+   "feeds": [
+    {
+     "url": "https://developer.salesforce.com/blogs/feed"
+    },
+    {
+     "url": "https://www.jitendrazaa.com/blog/feed/"
+    },
+    {
+     "url": "https://andyinthecloud.com/feed/"
+    },
+    {
+     "url": "https://salesforcecodex.com/feed/"
+    },
+    {
+     "url": "https://bobbuzzard.blogspot.com/feeds/posts/default"
+    },
+    {
+     "url": "https://www.apexhours.com/feed/"
+    },
+    {
+     "url": "https://github.com/forcedotcom/lwc/releases.atom"
+    },
+    {
+     "url": "https://github.com/forcedotcom/salesforcedx-vscode/releases.atom"
+    }
+   ]
+  },
+  {
+   "id": "agentic-ai",
+   "title": "Agentic AI",
+   "description": "Agents, tool use and LLM engineering.",
+   "topics": [
+    "AI",
+    "Agents",
+    "LLM"
+   ],
+   "feeds": [
+    {
+     "url": "https://simonwillison.net/atom/everything/"
+    },
+    {
+     "url": "https://blog.langchain.dev/rss/"
+    },
+    {
+     "url": "https://huggingface.co/blog/feed.xml"
+    },
+    {
+     "url": "https://lilianweng.github.io/index.xml"
+    },
+    {
+     "url": "https://www.latent.space/feed"
+    },
+    {
+     "url": "https://openai.com/news/rss.xml"
+    },
+    {
+     "url": "https://deepmind.google/blog/rss.xml"
+    },
+    {
+     "url": "https://importai.substack.com/feed"
+    }
+   ]
+  },
+  {
+   "id": "claude-code",
+   "title": "Claude Code",
+   "description": "Claude Code releases and Claude-focused writing.",
+   "topics": [
+    "AI",
+    "Claude",
+    "Agents"
+   ],
+   "feeds": [
+    {
+     "url": "https://github.com/anthropics/claude-code/releases.atom"
+    },
+    {
+     "url": "https://simonwillison.net/tags/claude-code.atom"
+    },
+    {
+     "url": "https://simonwillison.net/tags/anthropic.atom"
+    },
+    {
+     "url": "https://github.com/anthropics/anthropic-sdk-python/releases.atom"
+    },
+    {
+     "url": "https://github.com/anthropics/anthropic-sdk-typescript/releases.atom"
+    },
+    {
+     "url": "https://www.anthropic.com/rss.xml"
+    },
+    {
+     "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/releases.atom"
+    }
+   ]
+  },
+  {
+   "id": "python",
+   "title": "Python",
+   "description": "Language news, tutorials and community.",
+   "topics": [
+    "Python",
+    "Programming"
+   ],
+   "feeds": [
+    {
+     "url": "https://realpython.com/atom.xml"
+    },
+    {
+     "url": "https://planetpython.org/rss20.xml"
+    },
+    {
+     "url": "https://blog.python.org/feeds/posts/default"
+    },
+    {
+     "url": "https://pycoders.com/feed"
+    },
+    {
+     "url": "https://talkpython.fm/episodes/rss"
+    },
+    {
+     "url": "https://pyfound.blogspot.com/feeds/posts/default"
+    },
+    {
+     "url": "https://github.com/python/cpython/tags.atom"
+    },
+    {
+     "url": "https://simonwillison.net/tags/python.atom"
+    }
+   ]
+  },
+  {
+   "id": "machine-learning",
+   "title": "Machine Learning",
+   "description": "Research blogs and practical ML.",
+   "topics": [
+    "Machine Learning",
+    "AI",
+    "Research"
+   ],
+   "feeds": [
+    {
+     "url": "https://research.google/blog/rss/"
+    },
+    {
+     "url": "https://bair.berkeley.edu/blog/feed.xml"
+    },
+    {
+     "url": "https://towardsdatascience.com/feed"
+    },
+    {
+     "url": "https://machinelearningmastery.com/feed/"
+    },
+    {
+     "url": "https://rss.arxiv.org/rss/cs.LG"
+    },
+    {
+     "url": "https://magazine.sebastianraschka.com/feed"
+    },
+    {
+     "url": "https://huggingface.co/blog/feed.xml"
+    },
+    {
+     "url": "https://lilianweng.github.io/index.xml"
+    }
+   ]
+  },
+  {
+   "id": "data-science",
+   "title": "Data Science",
+   "description": "Analytics, statistics and data tooling.",
+   "topics": [
+    "Data Science",
+    "Analytics"
+   ],
+   "feeds": [
+    {
+     "url": "https://www.kdnuggets.com/feed"
+    },
+    {
+     "url": "https://towardsdatascience.com/feed"
+    },
+    {
+     "url": "https://www.analyticsvidhya.com/feed/"
+    },
+    {
+     "url": "https://flowingdata.com/feed"
+    },
+    {
+     "url": "https://github.com/pandas-dev/pandas/releases.atom"
+    },
+    {
+     "url": "https://rss.arxiv.org/rss/stat.ML"
+    },
+    {
+     "url": "https://simonwillison.net/tags/datasette.atom"
+    }
+   ]
+  },
+  {
+   "id": "git-github",
+   "title": "Git and GitHub",
+   "description": "Version control, GitHub platform news and workflows.",
+   "topics": [
+    "Git",
+    "GitHub",
+    "DevOps"
+   ],
+   "feeds": [
+    {
+     "url": "https://github.blog/feed/"
+    },
+    {
+     "url": "https://github.blog/changelog/feed/"
+    },
+    {
+     "url": "https://github.com/git/git/tags.atom"
+    },
+    {
+     "url": "https://about.gitlab.com/atom.xml"
+    },
+    {
+     "url": "https://git.github.io/feed.xml"
+    },
+    {
+     "url": "https://github.com/cli/cli/releases.atom"
+    }
+   ]
+  },
+  {
+   "id": "devops",
+   "title": "DevOps",
+   "description": "CI/CD, containers, infrastructure and reliability.",
+   "topics": [
+    "DevOps",
+    "Infrastructure"
+   ],
+   "feeds": [
+    {
+     "url": "https://devops.com/feed/"
+    },
+    {
+     "url": "https://thenewstack.io/feed/"
+    },
+    {
+     "url": "https://kubernetes.io/feed.xml"
+    },
+    {
+     "url": "https://www.cncf.io/feed/"
+    },
+    {
+     "url": "https://www.docker.com/blog/feed/"
+    },
+    {
+     "url": "https://www.hashicorp.com/blog/feed.xml"
+    },
+    {
+     "url": "https://github.blog/changelog/feed/"
+    },
+    {
+     "url": "https://www.lastweekinaws.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "aws",
+   "title": "AWS",
+   "description": "Amazon Web Services announcements and architecture.",
+   "topics": [
+    "AWS",
+    "Cloud"
+   ],
+   "feeds": [
+    {
+     "url": "https://aws.amazon.com/blogs/aws/feed/"
+    },
+    {
+     "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/"
+    },
+    {
+     "url": "https://aws.amazon.com/blogs/architecture/feed/"
+    },
+    {
+     "url": "https://aws.amazon.com/blogs/security/feed/"
+    },
+    {
+     "url": "https://aws.amazon.com/blogs/devops/feed/"
+    },
+    {
+     "url": "https://www.lastweekinaws.com/feed/"
+    }
+   ]
+  },
+  {
+   "id": "software-architecture",
+   "title": "Software Architecture",
+   "description": "Design, scalability and engineering practice.",
+   "topics": [
+    "Architecture",
+    "Engineering"
+   ],
+   "feeds": [
+    {
+     "url": "https://martinfowler.com/feed.atom"
+    },
+    {
+     "url": "https://feed.infoq.com/"
+    },
+    {
+     "url": "http://feeds.feedburner.com/HighScalability"
+    },
+    {
+     "url": "https://netflixtechblog.com/feed"
+    },
+    {
+     "url": "https://blog.pragmaticengineer.com/rss/"
+    },
+    {
+     "url": "https://www.joelonsoftware.com/feed/"
+    },
+    {
+     "url": "https://www.uber.com/blog/engineering/rss/"
+    },
+    {
+     "url": "https://lethain.com/feeds.xml"
+    }
+   ]
+  },
+  {
+   "id": "security",
+   "title": "Security",
+   "description": "Security news, research and practice.",
+   "topics": [
+    "Security"
+   ],
+   "feeds": [
+    {
+     "url": "https://krebsonsecurity.com/feed/"
+    },
+    {
+     "url": "https://www.schneier.com/feed/atom/"
+    },
+    {
+     "url": "https://feeds.feedburner.com/TheHackersNews"
+    },
+    {
+     "url": "https://googleprojectzero.blogspot.com/feeds/posts/default"
+    },
+    {
+     "url": "https://www.troyhunt.com/rss/"
+    },
+    {
+     "url": "https://www.darkreading.com/rss.xml"
+    },
+    {
+     "url": "https://www.bleepingcomputer.com/feed/"
+    },
+    {
+     "url": "https://aws.amazon.com/blogs/security/feed/"
+    }
+   ]
+  },
+  {
+   "id": "career-development",
+   "title": "Career Development",
+   "description": "Growing as an engineer and leader.",
+   "topics": [
+    "Career",
+    "Management"
+   ],
+   "feeds": [
+    {
+     "url": "https://blog.pragmaticengineer.com/rss/"
+    },
+    {
+     "url": "https://stackoverflow.blog/feed/"
+    },
+    {
+     "url": "https://www.askamanager.org/feed"
+    },
+    {
+     "url": "https://www.lennysnewsletter.com/feed"
+    },
+    {
+     "url": "https://staffeng.com/rss.xml"
+    },
+    {
+     "url": "https://charity.wtf/feed/"
+    },
+    {
+     "url": "https://lethain.com/feeds.xml"
+    },
+    {
+     "url": "https://jvns.ca/atom.xml"
+    }
+   ]
+  }
+ ]
+}
