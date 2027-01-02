@@ -46,7 +46,8 @@ test('reader: import, open, navigate, zoom, search, bookmarks, notes, resume, re
 
     // missing file: clear message, no reader, import offered (and an invalid file is refused with a clear message)
     await page.goto(`${app.url()}/#library/py-notes`); await page.getByRole('heading', { name: 'Python Notes' }).waitFor();
-    assert.equal(await page.locator('main a[href^="http"]:visible').count(), 0);                                   // no external URLs in the default view
+    assert.equal(await page.locator('main a[href^="http"]:visible').count(), 0);
+    assert.doesNotMatch(await page.locator('main').innerText(), /null|undefined/);                                 // absent optional parts must not print as text                                   // no external URLs in the default view
     await page.getByText('Missing file (online source)').first().waitFor();
     await page.getByLabel('Choose your copy of this book').setInputFiles({ name: 'fake.pdf', mimeType: 'application/pdf', buffer: Buffer.from('not a pdf') });
     await page.getByText(/Import failed: not a valid PDF/).waitFor();
@@ -135,6 +136,7 @@ test('lessons: completion is stored in the repository, survives restart/new prof
     const old = await browser.newContext(), page = await old.newPage(); await page.goto(`${app.url()}/#overview`); await page.getByRole('heading', { name: 'Overview' }).waitFor();
     await page.evaluate(() => { localStorage.setItem('learning-progress', JSON.stringify(['egm/a.html'])); localStorage.setItem('learning-embed:egm', JSON.stringify({ note: 'kept' })); });
     await page.reload(); await page.getByText('Your progress is still only in this browser.').waitFor();
+    assert.doesNotMatch(await page.locator('main').innerText(), /null|undefined/);
     assert.equal(existsSync(join(app.dir, 'progress', 'lessons.json')), false);                                       // nothing written until the user migrates
     await page.getByRole('button', { name: 'Save browser progress to the repository' }).click(); await page.getByText(/Saved to the repository: 1 lesson/).waitFor();
     const file = () => JSON.parse(readFileSync(join(app.dir, 'progress', 'lessons.json'), 'utf8'));

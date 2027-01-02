@@ -44,7 +44,7 @@ window.LibraryView = async ({ main, el, setCrumbs, toast, bookId, review }) => {
         row('License', `${b.license.status}, ${b.license.redistributable ? 'redistributable' : 'not redistributable'}. ${b.license.note}${b.licenseReview ? ' (license review needed)' : ''}`),
         row('Original online copy', b.url ? el('span', {}, el('a', { href: b.url, target: '_blank', rel: 'noopener', onclick: () => { if (!b.available && status.value === 'not_started') { status.value = 'reading'; save(true); } } }, 'Open link'), b.linkStatus ? ` (last check: ${b.linkStatus === 'dead' ? 'Unavailable (link dead)' : b.linkStatus}${b.linkClass ? `, ${b.linkClass}` : ''})` : '') : null),
         row('Archived copy', b.archiveUrl ? toLink(b.archiveUrl, 'Open archived copy') : null), row('Catalog file name', (b.files || [])[0] || null), row('Catalog id', b.id)].filter(Boolean).flat()));
-    return main.replaceChildren(el('h2', {}, b.title, b.licenseReview ? el('span', { class: 'badge warn' }, 'Needs license review') : null),
+    return main.replaceChildren(...[el('h2', {}, b.title, b.licenseReview ? el('span', { class: 'badge warn' }, 'Needs license review') : null),
       el('p', { class: 'sub' }, [b.author || 'Author unknown', b.category, `${pct}% read`].join(' · '), el('span', { class: `badge${b.available ? ' ok' : ''}` }, AVAIL[b.availability]), el('span', { class: 'badge' }, STATUS[p.status])), bar(pct),
       el('div', { class: 'toolbar', style: 'margin-top:12px' }, b.available ? el('a', { class: 'primary', href: `#read/${b.id}`, style: 'text-decoration:none;padding:5px 12px;border:1px solid var(--baseline);border-radius:8px;background:var(--surface-3);font-weight:600' }, +p.currentPage && p.status !== 'completed' ? `Continue reading (p.${p.currentPage})` : p.status === 'completed' ? 'Read again' : 'Start reading')
         : el('button', { class: 'primary', onclick: () => importer.click() }, 'Import my copy (PDF, Markdown or text)'), importer),
@@ -53,7 +53,7 @@ window.LibraryView = async ({ main, el, setCrumbs, toast, bookId, review }) => {
       d.others.length ? el('p', { class: 'sub' }, el('b', {}, 'Other editions: '), ...d.others.flatMap((x) => [link(x), ' '])) : null,
       el('h3', {}, 'Progress'), el('div', { class: 'toolbar' }, status, 'page', page, 'of', total, p.lastOpenedAt ? el('span', { class: 'sub' }, `last opened ${new Date(p.lastOpenedAt).toLocaleString()}`) : null, p.completedAt ? el('span', { class: 'sub' }, `completed ${new Date(p.completedAt).toLocaleDateString()}`) : null),
       el('h3', {}, 'Bookmarks'), markList, el('div', { class: 'toolbar' }, mp, ml, el('button', { onclick: () => { if (mp.value === '') return; marks.push({ page: Number(mp.value), label: ml.value, at: new Date().toISOString() }); mp.value = ml.value = ''; drawMarks(); } }, 'Add bookmark')),
-      el('h3', {}, 'Notes'), notes, (p.pageNotes || []).length ? el('p', { class: 'sub' }, `${p.pageNotes.length} page note(s) are shown in the reader.`) : null, el('div', { class: 'toolbar', style: 'margin-top:12px' }, el('button', { class: 'primary', onclick: () => save(false) }, 'Save progress')), about);
+      el('h3', {}, 'Notes'), notes, (p.pageNotes || []).length ? el('p', { class: 'sub' }, `${p.pageNotes.length} page note(s) are shown in the reader.`) : null, el('div', { class: 'toolbar', style: 'margin-top:12px' }, el('button', { class: 'primary', onclick: () => save(false) }, 'Save progress')), about].filter(Boolean));
   }
 
   // ---------- list ----------
