@@ -91,7 +91,7 @@ export function createApp(base, { codeRoots = {}, career = null, library = null,
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const jobsUrl = process.env.JOBS_URL || 'http://127.0.0.1:8787', port = Number(process.env.PORT || 4178), base = process.env.LEARNING_DIR || join(homedir(), 'learning'), libDir = process.env.LEARNING_LIBRARY_DIR || join(ROOT, 'learning');
-  const feeds = createFeeds({ dir: libDir, autoSync: process.env.FEEDS_SYNC !== '0', intervalMs: Number(process.env.FEEDS_INTERVAL_MIN || 30) * 60e3 }); feeds.start();
+  const feeds = createFeeds({ dir: libDir, getTracks: () => loadTracks(base), autoSync: process.env.FEEDS_SYNC !== '0', intervalMs: Number(process.env.FEEDS_INTERVAL_MIN || 30) * 60e3 }); feeds.start();
   for (const sig of ['SIGINT', 'SIGTERM']) process.on(sig, () => { feeds.stop(); process.exit(0); }); process.on('exit', () => feeds.flush());
   createApp(base, { manager: createManager({ id: 'learning', port }), library: createLibrary({ dir: libDir }), progress: createProgress({ dir: libDir }), feeds, career: createCareer({ stateDir: process.env.LEARNING_STATE_DIR || join(homedir(), '.learning-dashboard'), skillMapPath: join(ROOT, 'config', 'skill-map.json'), jobsUrl, getTracks: () => loadTracks(base) }), trustedOrigins: [jobsUrl], codeRoots: { 'qa-dashboard': process.env.QA_DASHBOARD_DIR || join(homedir(), 'Documents/repos/qa-dashboard') } }).listen(port, '127.0.0.1', () => console.log(`Learning Dashboard on http://127.0.0.1:${port} (content: ${base})`));
 }

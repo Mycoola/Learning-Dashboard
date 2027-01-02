@@ -29,10 +29,13 @@ test('Feeds tab: OPML import, sync, paging, reading, bookmarks, notes, Library t
     const page = await browser.newPage(), errors = []; page.on('pageerror', (e) => errors.push(e.message));
     await page.goto(`${a.url}/#overview`); assert.ok(await page.locator('#nav a', { hasText: 'Feeds' }).count(), 'Feeds is in the main navigation');
     await page.locator('#nav a', { hasText: 'Feeds' }).click(); await page.getByText('No articles yet').waitFor();
-    // import
-    await page.getByRole('link', { name: /^Subscriptions/ }).click(); await page.getByLabel('OPML file').setInputFiles(opml); await page.getByRole('button', { name: 'Import OPML' }).click();
-    await page.getByText(/Last import/).waitFor(); const cards = await page.locator('.cards .card').allInnerTexts(); assert.match(cards.join('|'), /4\s*\nSubscriptions found.*\|2\s*\nAdded.*\|1\s*\nDuplicates skipped.*\|2\s*\nFolders.*\|1\s*\nFailed/s);
-    await page.getByText(/ftp:\/\/x.example.com\/f/).waitFor(); assert.equal(await page.locator('tbody tr').count(), 2);
+    // import: preview first (nothing is imported yet), then import; same outcome as the old one-step import
+    await page.getByRole('link', { name: /^Manage Feeds/ }).click(); await page.getByLabel('OPML file', { exact: true }).setInputFiles(opml); await page.locator('dialog .cards').waitFor();
+    const pv = await page.locator('dialog .cards .card').allInnerTexts(); assert.match(pv.join('|'), /4\s*\nFeeds found.*\|2\s*\nCategories found.*\|2\s*\nNew subscriptions.*\|1\s*\nAlready subscribed.*\|1\s*\nInvalid entries/s);
+    assert.equal((await (await fetch(`${a.url}/api/feeds/subscriptions`)).json()).total, 0, 'preview imports nothing');
+    await page.locator('dialog').getByRole('button', { name: /^Import 2 new feeds/ }).click(); await page.getByText('Import finished').waitFor();
+    const cards = await page.locator('dialog .cards .card').allInnerTexts(); assert.match(cards.join('|'), /2\s*\nImported.*\|1\s*\nAlready existing.*\|1\s*\nFailed.*\|0\s*\nSkipped/s);
+    await page.getByText(/ftp:\/\/x.example.com\/f/).waitFor(); await page.locator('dialog').getByRole('button', { name: 'Done' }).click(); await page.waitForFunction(() => document.querySelectorAll('tbody tr').length === 2); assert.equal(await page.locator('tbody tr').count(), 2);
     // sync (real HTTP to the fixture server)
     await page.getByRole('button', { name: 'Refresh all' }).first().click(); await page.waitForFunction(() => /Last successful update: (just now|\d+ min)/.test(document.querySelector('.feeds-sync')?.textContent || ''), null, { timeout: 20000 });
     // list: first page of 50, then load more; categories in the rail
